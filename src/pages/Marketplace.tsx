@@ -31,13 +31,6 @@ const CATEGORIES = [
   'Equipment',
 ] as const;
 
-const SORT_OPTIONS = [
-  { value: 'featured', label: 'Sort: Featured' },
-  { value: 'price-asc', label: 'Price: Low to High' },
-  { value: 'price-desc', label: 'Price: High to Low' },
-  { value: 'rating', label: 'Highest Rated' },
-];
-
 /**
  * Editorial Marketplace page with sticky category underline tabs, keyboard-enabled search,
  * desktop filter column / mobile side drawer, staggered grid, skeletons, and typography-only empty state.
@@ -46,6 +39,16 @@ export function Marketplace() {
   const { t } = useTranslation();
   const products = productsData as MarketplaceProduct[];
   const { addItem, openDrawer } = useCart();
+
+  const sortOptions = useMemo(
+    () => [
+      { value: 'featured', label: t('marketplace.sortFeatured') },
+      { value: 'price-asc', label: t('marketplace.sortPriceAsc') },
+      { value: 'price-desc', label: t('marketplace.sortPriceDesc') },
+      { value: 'rating', label: t('marketplace.sortRating') },
+    ],
+    [t]
+  );
 
   const searchInputRef = useRef<HTMLInputElement | null>(null);
 
@@ -152,7 +155,7 @@ export function Marketplace() {
         <div className="editorial-container">
           <div className="editorial-grid items-end gap-y-6">
             <div className="col-span-12 lg:col-span-8 space-y-4">
-              <Label accent>FasalKart Catalog</Label>
+              <Label accent>{t('marketplace.eyebrow')}</Label>
               <Display size="xl">{t('pages.marketplace')}</Display>
             </div>
 
@@ -160,12 +163,11 @@ export function Marketplace() {
               <p className="font-display text-2xl text-ink-900 tabular-nums">
                 {filteredProducts.length}{' '}
                 <span className="font-sans text-sm text-stone-500">
-                  of {products.length} listings
+                  {t('marketplace.listingsSuffix', { total: products.length })}
                 </span>
               </p>
               <Body size="sm" className="lg:text-right">
-                Batch-verified seeds, nutrients, protection, tools, and field
-                equipment.
+                {t('marketplace.subtitle')}
               </Body>
             </div>
           </div>
@@ -195,7 +197,11 @@ export function Marketplace() {
                       : 'text-stone-500 hover:text-ink-900'
                   )}
                 >
-                  <span>{category}</span>
+                  <span>
+                    {t(`marketplace.categories.${category}`, {
+                      defaultValue: category,
+                    })}
+                  </span>
                   {active && (
                     <motion.span
                       layoutId="marketplace-tab-underline"
@@ -231,7 +237,7 @@ export function Marketplace() {
                     }
                   }
                 }}
-                placeholder="Search inputs or sellers..."
+                placeholder={t('marketplace.searchPlaceholder')}
                 aria-label="Search marketplace products"
                 className="w-full min-h-[42px] pl-10 pr-12 py-2 rounded-pill bg-transparent border border-ink-900/20 focus:border-forest-900 focus:outline-none font-sans text-sm text-ink-900 placeholder:text-stone-500/70 transition-colors"
               />
@@ -261,7 +267,7 @@ export function Marketplace() {
               className="lg:hidden min-h-[42px] px-4 rounded-pill border border-ink-900/20 hover:border-forest-900 text-xs font-medium text-ink-900 inline-flex items-center gap-2 shrink-0 cursor-pointer"
             >
               <SlidersHorizontal className="w-3.5 h-3.5" strokeWidth={1.5} />
-              <span>Filters</span>
+              <span>{t('common.filters')}</span>
               {activeFilterCount > 0 && (
                 <span className="text-ochre-500 tabular-nums">
                   ({activeFilterCount})
@@ -275,7 +281,7 @@ export function Marketplace() {
                 aria-label="Sort products"
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                options={SORT_OPTIONS}
+                options={sortOptions}
                 className="min-h-[42px] py-1.5 rounded-pill"
               />
             </div>
@@ -293,10 +299,10 @@ export function Marketplace() {
               className="hidden lg:block lg:col-span-3 sticky top-36 pr-6 border-r border-ink-900/12"
             >
               <div className="flex items-center justify-between mb-6">
-                <Label accent>Refine Selection</Label>
+                <Label accent>{t('marketplace.refineLabel')}</Label>
                 {activeFilterCount > 0 && (
                   <span className="text-xs text-stone-500 tabular-nums">
-                    {activeFilterCount} active
+                    {activeFilterCount} {t('common.active')}
                   </span>
                 )}
               </div>
@@ -323,17 +329,16 @@ export function Marketplace() {
               ) : filteredProducts.length === 0 ? (
                 /* Refined Typography-Only Empty State */
                 <div className="py-20 lg:py-28 border-t border-b border-ink-900/12 max-w-xl">
-                  <Label className="mb-4">Zero Matches</Label>
+                  <Label className="mb-4">{t('marketplace.emptyEyebrow')}</Label>
                   <h2 className="font-display text-3xl sm:text-4xl text-ink-900 tracking-tight leading-tight">
-                    No products match this selection.
+                    {t('marketplace.emptyTitle')}
                   </h2>
                   <Body className="mt-4">
-                    Adjust your maximum price ceiling, rating threshold, or
-                    availability toggle to view the full seasonal catalog.
+                    {t('marketplace.emptyBody')}
                   </Body>
                   <div className="mt-6">
                     <Button variant="text" onClick={resetFilters}>
-                      Reset all filters
+                      {t('common.resetFilters')}
                     </Button>
                   </div>
                 </div>
@@ -359,16 +364,16 @@ export function Marketplace() {
         isOpen={mobileFiltersOpen}
         onClose={() => setMobileFiltersOpen(false)}
         side="right"
-        eyebrow="Catalog Controls"
-        title="Filter Selection"
+        eyebrow={t('marketplace.drawerEyebrow')}
+        title={t('marketplace.drawerTitle')}
       >
         <div className="space-y-8">
           <div className="sm:hidden pb-6 border-b border-ink-900/12">
             <Select
-              label="Sort By"
+              label={t('marketplace.sortBy')}
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
-              options={SORT_OPTIONS}
+              options={sortOptions}
             />
           </div>
 

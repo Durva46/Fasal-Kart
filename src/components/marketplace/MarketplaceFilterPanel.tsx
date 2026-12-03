@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { RangeSlider } from '../ui/RangeSlider';
 import { Checkbox } from '../ui/Checkbox';
 import { Tag } from '../ui/Tag';
@@ -17,10 +18,10 @@ interface MarketplaceFilterPanelProps {
 }
 
 const RATING_OPTIONS = [
-  { value: 0, label: 'All' },
-  { value: 4.8, label: '4.8+' },
-  { value: 4.5, label: '4.5+' },
-  { value: 4.0, label: '4.0+' },
+  { value: 0, labelKey: 'common.all' },
+  { value: 4.8, staticLabel: '4.8+' },
+  { value: 4.5, staticLabel: '4.5+' },
+  { value: 4.0, staticLabel: '4.0+' },
 ];
 
 /**
@@ -37,12 +38,14 @@ export function MarketplaceFilterPanel({
   onCloseMobile,
   isMobile = false,
 }: MarketplaceFilterPanelProps) {
+  const { t } = useTranslation();
+
   return (
     <div className="space-y-8">
       {/* Price Range */}
       <div className="pb-6 border-b border-ink-900/12">
         <RangeSlider
-          label="Maximum Price"
+          label={t('marketplace.maxPrice')}
           min={200}
           max={13000}
           step={100}
@@ -54,7 +57,7 @@ export function MarketplaceFilterPanel({
 
       {/* Minimum Rating */}
       <div className="pb-6 border-b border-ink-900/12 space-y-3">
-        <Label>Minimum Rating</Label>
+        <Label>{t('marketplace.minRating')}</Label>
         <div className="flex flex-wrap gap-2">
           {RATING_OPTIONS.map((opt) => (
             <Tag
@@ -62,7 +65,7 @@ export function MarketplaceFilterPanel({
               active={minRating === opt.value}
               onClick={() => onChangeMinRating(opt.value)}
             >
-              {opt.label}
+              {opt.labelKey ? t(opt.labelKey) : opt.staticLabel}
             </Tag>
           ))}
         </div>
@@ -70,10 +73,10 @@ export function MarketplaceFilterPanel({
 
       {/* Availability */}
       <div className="pb-6 border-b border-ink-900/12 space-y-3">
-        <Label>Availability</Label>
+        <Label>{t('marketplace.availability')}</Label>
         <Checkbox
-          label="In stock only"
-          description="Hide temporarily unavailable listings"
+          label={t('common.inStockOnly')}
+          description={t('marketplace.inStockDesc')}
           checked={inStockOnly}
           onChange={onChangeInStockOnly}
         />
@@ -88,11 +91,11 @@ export function MarketplaceFilterPanel({
             className="w-full"
             onClick={onCloseMobile}
           >
-            Apply Filters
+            {t('marketplace.applyFilters')}
           </Button>
         )}
         <Button variant="text" arrow="none" onClick={onReset}>
-          Reset all filters
+          {t('common.resetFilters')}
         </Button>
       </div>
     </div>

@@ -28,9 +28,9 @@ const SAMPLE_PRODUCE_PHOTO =
   'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=1000&q=85';
 
 const FORM_STEPS = [
-  { num: 1, title: 'Crop Details' },
-  { num: 2, title: 'Pricing & Photography' },
-  { num: 3, title: 'Review & Publish' },
+  { num: 1, titleKey: 'sell.step1Title' },
+  { num: 2, titleKey: 'sell.step2Title' },
+  { num: 3, titleKey: 'sell.step3Title' },
 ];
 
 /**
@@ -73,13 +73,13 @@ export function SellProduce() {
     setError('');
     if (step === 1) {
       if (!crop.trim() || Number(quantity) <= 0) {
-        setError('Please enter a valid crop name and quantity.');
+        setError(t('sell.errorStep1'));
         return;
       }
       setStep(2);
     } else if (step === 2) {
       if (Number(price) <= 0 || !location.trim()) {
-        setError('Please enter an expected rate and village / market location.');
+        setError(t('sell.errorStep2'));
         return;
       }
       setStep(3);
@@ -131,24 +131,21 @@ export function SellProduce() {
             </svg>
 
             <div className="space-y-4 pb-8 border-b border-ink-900/12">
-              <Label accent>Lot Published · #{lotId}</Label>
-              <Display size="lg">Your harvest lot is now live.</Display>
+              <Label accent>
+                {t('sell.publishedEyebrow')} · #{lotId}
+              </Label>
+              <Display size="lg">{t('sell.publishedTitle')}</Display>
               <Body>
-                Verified institutional buyers near <strong>{location}</strong>{' '}
-                can now place direct bids for your{' '}
-                <strong>
-                  {quantity} {unit} of {crop}
-                </strong>
-                .
+                {t('sell.publishedBody', { location, quantity, unit, crop })}
               </Body>
             </div>
 
             <div className="flex flex-wrap items-center gap-4">
               <Button variant="primary" onClick={resetForm}>
-                List Another Lot
+                {t('sell.listAnother')}
               </Button>
               <Button variant="text" to="/market-prices">
-                Check Market Prices
+                {t('sell.checkPrices')}
               </Button>
             </div>
           </div>
@@ -164,7 +161,7 @@ export function SellProduce() {
           {/* Header + Progress Bar */}
           <div className="space-y-8 pb-8 border-b border-ink-900/12">
             <div className="space-y-4">
-              <Label accent>Direct Trade</Label>
+              <Label accent>{t('sell.eyebrow')}</Label>
               <Display size="xl">{t('pages.sellProduce')}</Display>
             </div>
 
@@ -185,7 +182,7 @@ export function SellProduce() {
                         active ? 'text-ink-900 font-medium' : 'text-stone-500'
                       )}
                     >
-                      0{s.num} · {s.title}
+                      0{s.num} · {t(s.titleKey)}
                     </p>
                   </div>
                 );
@@ -198,7 +195,7 @@ export function SellProduce() {
             {step === 1 && (
               <div className="space-y-8">
                 <div className="space-y-3">
-                  <Label>Select Crop</Label>
+                  <Label>{t('sell.selectCrop')}</Label>
                   <div className="flex flex-wrap gap-2">
                     {CROP_PRESETS.map((preset) => (
                       <Tag
@@ -214,23 +211,23 @@ export function SellProduce() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <Input
-                    label="Crop Name & Variety"
+                    label={t('sell.cropNameLabel')}
                     value={crop}
                     onChange={(e) => setCrop(e.target.value)}
                     required
                   />
                   <Select
-                    label="Quality Grade"
+                    label={t('sell.gradeLabel')}
                     value={grade}
                     onChange={(e) => setGrade(e.target.value)}
                     options={[
-                      { value: 'Grade A', label: 'Grade A (Cleaned & Graded)' },
-                      { value: 'Organic Certified', label: 'Organic Certified' },
-                      { value: 'FAQ Standard', label: 'FAQ Standard' },
+                      { value: 'Grade A', label: t('sell.gradeA') },
+                      { value: 'Organic Certified', label: t('sell.gradeOrganic') },
+                      { value: 'FAQ Standard', label: t('sell.gradeFaq') },
                     ]}
                   />
                   <Input
-                    label="Quantity"
+                    label={t('sell.quantityLabel')}
                     type="number"
                     min="1"
                     value={quantity}
@@ -238,13 +235,13 @@ export function SellProduce() {
                     required
                   />
                   <Select
-                    label="Unit"
+                    label={t('sell.unitLabel')}
                     value={unit}
                     onChange={(e) => setUnit(e.target.value)}
                     options={[
-                      { value: 'Quintals', label: 'Quintals (100 kg)' },
-                      { value: 'Tonnes', label: 'Metric Tonnes' },
-                      { value: 'Kg', label: 'Kilograms (Kg)' },
+                      { value: 'Quintals', label: t('sell.unitQuintals') },
+                      { value: 'Tonnes', label: t('sell.unitTonnes') },
+                      { value: 'Kg', label: t('sell.unitKg') },
                     ]}
                   />
                 </div>
@@ -256,7 +253,7 @@ export function SellProduce() {
               <div className="space-y-8">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <Input
-                    label={`Expected Rate (₹ / ${unit})`}
+                    label={t('sell.expectedRate', { unit })}
                     type="number"
                     min="1"
                     value={price}
@@ -264,7 +261,7 @@ export function SellProduce() {
                     required
                   />
                   <Input
-                    label="Village / Nearest Mandi"
+                    label={t('sell.locationLabel')}
                     value={location}
                     onChange={(e) => setLocation(e.target.value)}
                     required
@@ -273,7 +270,7 @@ export function SellProduce() {
 
                 {estimatedTotal > 0 && (
                   <div className="py-5 border-y border-ink-900/12 flex items-baseline justify-between">
-                    <Label>Estimated Lot Value</Label>
+                    <Label>{t('sell.estimatedValue')}</Label>
                     <span className="font-display text-3xl text-ink-900 tabular-nums">
                       ₹{estimatedTotal.toLocaleString('en-IN')}
                     </span>
@@ -282,13 +279,13 @@ export function SellProduce() {
 
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
-                    <Label>Produce Photograph</Label>
+                    <Label>{t('sell.photoLabel')}</Label>
                     <button
                       type="button"
                       onClick={() => setPhotoPreview(SAMPLE_PRODUCE_PHOTO)}
                       className="text-xs font-medium text-forest-900 hover:underline cursor-pointer"
                     >
-                      Use sample photograph
+                      {t('sell.useSamplePhoto')}
                     </button>
                   </div>
 
@@ -312,10 +309,10 @@ export function SellProduce() {
                     <label className="flex flex-col items-center justify-center h-44 rounded-card border border-dashed border-ink-900/25 hover:border-forest-900 cursor-pointer transition-colors p-6 text-center">
                       <Upload className="w-5 h-5 text-stone-500 mb-3" strokeWidth={1.5} />
                       <p className="font-sans text-sm font-medium text-ink-900">
-                        Select a clear daylight crop photo
+                        {t('sell.uploadTitle')}
                       </p>
                       <p className="text-xs text-stone-500 mt-1">
-                        JPG or PNG recommended
+                        {t('sell.uploadHint')}
                       </p>
                       <input
                         type="file"
@@ -332,32 +329,32 @@ export function SellProduce() {
             {/* Step 3: Review & Publish */}
             {step === 3 && (
               <div className="space-y-6">
-                <Heading size="md">Review Harvest Ledger</Heading>
+                <Heading size="md">{t('sell.reviewHeading')}</Heading>
                 <div className="divide-y divide-ink-900/12 border-y border-ink-900/12 text-sm">
                   <div className="py-4 flex justify-between">
-                    <span className="text-stone-500">Crop &amp; Grade</span>
+                    <span className="text-stone-500">{t('sell.cropAndGrade')}</span>
                     <span className="font-medium text-ink-900">
                       {crop} · {grade}
                     </span>
                   </div>
                   <div className="py-4 flex justify-between">
-                    <span className="text-stone-500">Quantity</span>
+                    <span className="text-stone-500">{t('sell.quantityLabel')}</span>
                     <span className="font-medium text-ink-900">
                       {quantity} {unit}
                     </span>
                   </div>
                   <div className="py-4 flex justify-between">
-                    <span className="text-stone-500">Target Rate</span>
+                    <span className="text-stone-500">{t('sell.targetRate')}</span>
                     <span className="font-medium text-ink-900 tabular-nums">
                       ₹{Number(price).toLocaleString('en-IN')} / {unit}
                     </span>
                   </div>
                   <div className="py-4 flex justify-between">
-                    <span className="text-stone-500">Origin Location</span>
+                    <span className="text-stone-500">{t('sell.originLocation')}</span>
                     <span className="font-medium text-ink-900">{location}</span>
                   </div>
                   <div className="py-4 flex justify-between items-baseline">
-                    <span className="text-stone-500">Estimated Total</span>
+                    <span className="text-stone-500">{t('sell.estimatedTotal')}</span>
                     <span className="font-display text-2xl text-forest-900 tabular-nums">
                       ₹{estimatedTotal.toLocaleString('en-IN')}
                     </span>
@@ -381,7 +378,7 @@ export function SellProduce() {
                   arrow="none"
                   onClick={() => setStep((s) => s - 1)}
                 >
-                  Back
+                  {t('common.back')}
                 </Button>
               ) : (
                 <span />
@@ -389,11 +386,11 @@ export function SellProduce() {
 
               {step < 3 ? (
                 <Button type="button" variant="primary" size="lg" onClick={goNext}>
-                  Continue
+                  {t('common.continue')}
                 </Button>
               ) : (
                 <Button type="submit" variant="primary" size="lg">
-                  Publish Harvest Lot
+                  {t('sell.publishLot')}
                 </Button>
               )}
             </div>

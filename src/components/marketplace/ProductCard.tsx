@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Star } from 'lucide-react';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../../lib/motion';
@@ -30,12 +31,16 @@ interface ProductCardProps {
  * Editorial marketplace card with 1px hairline border, slow hover zoom, and clean quick-add.
  */
 export function ProductCard({ product, index, onQuickAdd }: ProductCardProps) {
+  const { t } = useTranslation();
   const shouldReduceMotion = useReducedMotion();
   const [imgError, setImgError] = useState(false);
   const [justAdded, setJustAdded] = useState(false);
 
   const outOfStock = product.stock <= 0;
   const lowStock = product.stock > 0 && product.stock <= 8;
+  const categoryLabel = t(`marketplace.categories.${product.category}`, {
+    defaultValue: product.category,
+  });
 
   const handleAdd = () => {
     if (outOfStock) return;
@@ -73,19 +78,19 @@ export function ProductCard({ product, index, onQuickAdd }: ProductCardProps) {
           ) : (
             <div className="w-full h-full flex items-center justify-center px-6 text-center">
               <span className="font-display text-lg text-forest-900/60">
-                {product.category}
+                {categoryLabel}
               </span>
             </div>
           )}
 
           {outOfStock && (
             <span className="absolute top-3 left-3 px-2.5 py-1 rounded-[4px] bg-ivory-50/95 border border-ink-900/15 font-sans text-[11px] uppercase tracking-[0.1em] text-stone-500">
-              Out of Stock
+              {t('common.outOfStock')}
             </span>
           )}
           {lowStock && (
             <span className="absolute top-3 left-3 px-2.5 py-1 rounded-[4px] bg-ivory-50/95 border border-ochre-500/40 font-sans text-[11px] uppercase tracking-[0.1em] text-ink-900">
-              {product.stock} Left
+              {product.stock} {t('common.leftInStock')}
             </span>
           )}
         </Link>
@@ -93,7 +98,7 @@ export function ProductCard({ product, index, onQuickAdd }: ProductCardProps) {
         {/* Product Details */}
         <div className="p-5 sm:p-6 space-y-2.5">
           <div className="flex items-center justify-between gap-2">
-            <Label>{product.category}</Label>
+            <Label>{categoryLabel}</Label>
             <span className="inline-flex items-center gap-1 font-sans text-xs text-ink-900 tabular-nums">
               <Star className="w-3.5 h-3.5 text-ochre-500 fill-ochre-500" strokeWidth={1.5} />
               <span>{product.rating.toFixed(1)}</span>
@@ -131,7 +136,11 @@ export function ProductCard({ product, index, onQuickAdd }: ProductCardProps) {
             justAdded && 'bg-forest-900 text-ivory-50 border-forest-900'
           )}
         >
-          {outOfStock ? 'Unavailable' : justAdded ? 'Added' : 'Quick Add'}
+          {outOfStock
+            ? t('common.unavailable')
+            : justAdded
+            ? t('common.added')
+            : t('common.quickAdd')}
         </Button>
       </div>
     </motion.article>

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { useAuth } from '../hooks/useAuth';
 import { useLanguage, LANGUAGE_OPTIONS, type LanguageCode } from '../hooks';
 import {
@@ -17,6 +18,7 @@ import {
  * Protected Settings page managing notification toggles, language, and session sign-out.
  */
 export function Settings() {
+  const { t } = useTranslation();
   const { user, updatePreferences, logout } = useAuth();
   const { language, setLanguage } = useLanguage();
   const navigate = useNavigate();
@@ -47,23 +49,23 @@ export function Settings() {
         <div className="editorial-container max-w-3xl space-y-12">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-ink-900/12">
             <div className="space-y-3">
-              <Label accent>Preferences</Label>
-              <Display size="lg">Settings</Display>
+              <Label accent>{t('settings.eyebrow')}</Label>
+              <Display size="lg">{t('settings.title')}</Display>
               <Body size="sm">
-                Configure regional language, mandi alerts, and session security.
+                {t('settings.subtitle')}
               </Body>
             </div>
             <Button variant="text" to="/dashboard">
-              Back to Dashboard
+              {t('common.backToDashboard')}
             </Button>
           </div>
 
           {/* Language Preference */}
           <section className="space-y-4 pb-10 border-b border-ink-900/12">
-            <Heading size="md">Interface Language</Heading>
+            <Heading size="md">{t('settings.languageHeading')}</Heading>
             <div className="max-w-xs">
               <Select
-                label="Preferred Language"
+                label={t('settings.preferredLanguage')}
                 value={language}
                 onChange={(e) => setLanguage(e.target.value as LanguageCode)}
                 options={LANGUAGE_OPTIONS.map((opt) => ({
@@ -77,36 +79,36 @@ export function Settings() {
           {/* Notification Preferences */}
           <section className="space-y-6 pb-10 border-b border-ink-900/12">
             <div className="flex items-baseline justify-between">
-              <Heading size="md">Dispatches &amp; Alerts</Heading>
+              <Heading size="md">{t('settings.alertsHeading')}</Heading>
               {savedNotice && (
                 <span role="status" className="text-xs text-forest-700">
-                  Preference updated
+                  {t('settings.savedNotice')}
                 </span>
               )}
             </div>
 
             <div className="space-y-5">
               <Checkbox
-                label="Daily APMC Mandi Spreads"
-                description="Receive morning price alerts for crops in your registered district."
+                label={t('settings.mandiAlerts')}
+                description={t('settings.mandiAlertsDesc')}
                 checked={prefs.mandiAlerts}
                 onChange={(v) => togglePref('mandiAlerts', v)}
               />
               <Checkbox
-                label="Micro-Climate Rain Advisories"
-                description="Notify 24 hours ahead of rainfall windows impacting foliar sprays."
+                label={t('settings.weatherAlerts')}
+                description={t('settings.weatherAlertsDesc')}
                 checked={prefs.weatherAlerts}
                 onChange={(v) => togglePref('weatherAlerts', v)}
               />
               <Checkbox
-                label="Institutional Buyer Bids"
-                description="Immediate alerts when a buyer submits an offer on an active crop lot."
+                label={t('settings.bidAlerts')}
+                description={t('settings.bidAlertsDesc')}
                 checked={prefs.bidAlerts}
                 onChange={(v) => togglePref('bidAlerts', v)}
               />
               <Checkbox
-                label="SMS Settlement Receipts"
-                description="Send confirmation SMS messages upon IMPS payout release."
+                label={t('settings.smsReceipts')}
+                description={t('settings.smsReceiptsDesc')}
                 checked={prefs.smsReceipts}
                 onChange={(v) => togglePref('smsReceipts', v)}
               />
@@ -117,14 +119,14 @@ export function Settings() {
           <section className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <Heading as="h3" size="sm">
-                Active Session
+                {t('settings.sessionHeading')}
               </Heading>
               <Body size="sm">
-                Signed in as +91 {user?.phone} ({user?.role})
+                +91 {user?.phone} ({user?.role === 'Buyer' ? t('auth.roleBuyer') : t('auth.roleFarmer')})
               </Body>
             </div>
             <Button variant="secondary" arrow="none" onClick={handleSignOut}>
-              Sign out of FasalKart
+              {t('settings.signOutAction')}
             </Button>
           </section>
         </div>

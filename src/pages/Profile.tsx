@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react';
+import { useTranslation } from 'react-i18next';
 import { useAuth, type UserRole } from '../hooks/useAuth';
 import {
   PageTransition,
@@ -14,6 +15,7 @@ import {
  * Protected Profile page with editable farmer/buyer account details.
  */
 export function Profile() {
+  const { t } = useTranslation();
   const { user, updateProfile } = useAuth();
 
   const [form, setForm] = useState({
@@ -42,38 +44,38 @@ export function Profile() {
         <div className="editorial-container max-w-3xl space-y-10">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-ink-900/12">
             <div className="space-y-3">
-              <Label accent>Account Record</Label>
-              <Display size="lg">Profile</Display>
+              <Label accent>{t('profile.eyebrow')}</Label>
+              <Display size="lg">{t('profile.title')}</Display>
               <Body size="sm">
-                Maintain accurate farm coordinates and UPI payout credentials.
+                {t('profile.subtitle')}
               </Body>
             </div>
             <Button variant="text" to="/dashboard">
-              Back to Dashboard
+              {t('common.backToDashboard')}
             </Button>
           </div>
 
           <form onSubmit={handleSave} className="space-y-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <Input
-                label="Full Name"
+                label={t('profile.fullName')}
                 value={form.name}
                 onChange={(e) => setForm({ ...form, name: e.target.value })}
                 required
               />
               <Select
-                label="Role"
+                label={t('profile.role')}
                 value={form.role}
                 onChange={(e) =>
                   setForm({ ...form, role: e.target.value as UserRole })
                 }
                 options={[
-                  { value: 'Farmer', label: 'Farmer' },
-                  { value: 'Buyer', label: 'Buyer' },
+                  { value: 'Farmer', label: t('auth.roleFarmer') },
+                  { value: 'Buyer', label: t('auth.roleBuyer') },
                 ]}
               />
               <Input
-                label="Mobile Number"
+                label={t('profile.phone')}
                 type="tel"
                 maxLength={10}
                 value={form.phone}
@@ -81,34 +83,34 @@ export function Profile() {
                 required
               />
               <Input
-                label="Settlement UPI Handle"
+                label={t('profile.upiId')}
                 value={form.upiId}
                 onChange={(e) => setForm({ ...form, upiId: e.target.value })}
               />
               <Input
-                label="Village / Town"
+                label={t('profile.village')}
                 value={form.village}
                 onChange={(e) => setForm({ ...form, village: e.target.value })}
               />
               <Input
-                label="District"
+                label={t('profile.district')}
                 value={form.district}
                 onChange={(e) => setForm({ ...form, district: e.target.value })}
               />
               <Input
-                label="State"
+                label={t('profile.state')}
                 value={form.state}
                 onChange={(e) => setForm({ ...form, state: e.target.value })}
               />
               <Input
-                label="Acreage / Enterprise"
+                label={t('profile.farmSize')}
                 value={form.farmSize}
                 onChange={(e) => setForm({ ...form, farmSize: e.target.value })}
               />
             </div>
 
             <Input
-              label="Primary Crops"
+              label={t('profile.primaryCrops')}
               value={form.primaryCrops}
               onChange={(e) =>
                 setForm({ ...form, primaryCrops: e.target.value })
@@ -118,13 +120,13 @@ export function Profile() {
             <div className="pt-4 border-t border-ink-900/12 flex items-center justify-between gap-4">
               {saved ? (
                 <p role="status" className="text-xs text-forest-700 font-medium">
-                  Profile changes saved to your local ledger.
+                  {t('profile.savedMessage')}
                 </p>
               ) : (
                 <span />
               )}
               <Button type="submit" variant="primary" size="lg">
-                Save Changes
+                {t('common.saveChanges')}
               </Button>
             </div>
           </form>

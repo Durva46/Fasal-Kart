@@ -92,24 +92,24 @@ export function MarketPrices() {
 
   const cropOptions = useMemo(
     () => [
-      { value: 'All', label: 'All Crops' },
+      { value: 'All', label: t('prices.allCrops') },
       ...Array.from(new Set(rows.map((r) => r.crop))).map((crop) => ({
         value: crop,
         label: crop,
       })),
     ],
-    [rows]
+    [rows, t]
   );
 
   const stateOptions = useMemo(
     () => [
-      { value: 'All', label: 'All States' },
+      { value: 'All', label: t('prices.allStates') },
       ...Array.from(new Set(rows.map((r) => r.state))).map((state) => ({
         value: state,
         label: state,
       })),
     ],
-    [rows]
+    [rows, t]
   );
 
   const filtered = useMemo(() => {
@@ -144,15 +144,15 @@ export function MarketPrices() {
           {/* Page Header */}
           <div className="editorial-grid items-end gap-y-6 pb-8 border-b border-ink-900/12">
             <div className="col-span-12 lg:col-span-8 space-y-4">
-              <Label accent>APMC Ledger · Daily Modal Rates</Label>
+              <Label accent>{t('prices.eyebrow')}</Label>
               <Display size="xl">{t('pages.marketPrices')}</Display>
             </div>
             <div className="col-span-12 lg:col-span-4 space-y-2 lg:text-right">
               <p className="font-display text-2xl text-ink-900 tabular-nums">
-                {filtered.length} Active Mandis
+                {t('prices.activeMandis', { count: filtered.length })}
               </p>
               <Body size="sm">
-                Benchmark modal rates per quintal with seven-day direction.
+                {t('prices.subtitle')}
               </Body>
             </div>
           </div>
@@ -163,25 +163,31 @@ export function MarketPrices() {
               <div className="editorial-grid items-center gap-y-6">
                 <div className="col-span-12 lg:col-span-7 space-y-3">
                   <Label className="text-sage-300" accent>
-                    Best Market to Sell
+                    {t('prices.bestMarketEyebrow')}
                   </Label>
                   <Heading as="h2" size="lg" className="text-ivory-50">
                     {bestMarket.market}, {bestMarket.state}
                   </Heading>
                   <Body size="sm" tone="ivory" className="text-sage-300/90">
-                    Leading modal rate for {bestMarket.crop} ({bestMarket.variety}
-                    ) with {bestMarket.arrivals} reported daily arrival.
+                    {t('prices.bestMarketBody', {
+                      crop: bestMarket.crop,
+                      variety: bestMarket.variety,
+                      arrivals: bestMarket.arrivals,
+                    })}
                   </Body>
                 </div>
 
                 <div className="col-span-12 lg:col-span-5 flex flex-col sm:flex-row lg:justify-end sm:items-center gap-6">
                   <div>
                     <p className="font-sans text-xs uppercase tracking-[0.12em] text-sage-300">
-                      Modal Benchmark
+                      {t('prices.modalBenchmark')}
                     </p>
                     <p className="font-display text-4xl text-ivory-50 tabular-nums mt-1">
                       ₹{bestMarket.modalPrice.toLocaleString('en-IN')}
-                      <span className="font-sans text-sm text-sage-300"> /qtl</span>
+                      <span className="font-sans text-sm text-sage-300">
+                        {' '}
+                        {t('common.quintalUnit')}
+                      </span>
                     </p>
                   </div>
 
@@ -191,7 +197,7 @@ export function MarketPrices() {
                     to="/sell"
                     className="bg-ivory-50 text-forest-900 border-ivory-50 hover:bg-sage-300 hover:border-sage-300 shrink-0"
                   >
-                    List Produce
+                    {t('prices.listProduce')}
                   </Button>
                 </div>
               </div>
@@ -201,7 +207,7 @@ export function MarketPrices() {
           {/* Filter & Search Bar */}
           <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
             <div className="md:col-span-5 space-y-2">
-              <Label>Search Crop or Mandi</Label>
+              <Label>{t('prices.searchLabel')}</Label>
               <div className="relative">
                 <Search
                   aria-hidden="true"
@@ -212,7 +218,7 @@ export function MarketPrices() {
                   type="search"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="e.g. Lasalgaon, Wheat, Maharashtra..."
+                  placeholder={t('prices.searchPlaceholder')}
                   aria-label="Search market prices"
                   className="w-full min-h-[48px] pl-11 pr-10 py-2.5 rounded-card bg-transparent border border-ink-900/20 focus:border-forest-900 focus:outline-none text-sm text-ink-900 placeholder:text-stone-500/70 transition-colors"
                 />
@@ -231,7 +237,7 @@ export function MarketPrices() {
 
             <div className="md:col-span-3">
               <Select
-                label="Crop"
+                label={t('prices.cropLabel')}
                 value={selectedCrop}
                 onChange={(e) => setSelectedCrop(e.target.value)}
                 options={cropOptions}
@@ -240,7 +246,7 @@ export function MarketPrices() {
 
             <div className="md:col-span-4">
               <Select
-                label="State"
+                label={t('prices.stateLabel')}
                 value={selectedState}
                 onChange={(e) => setSelectedState(e.target.value)}
                 options={stateOptions}
@@ -251,14 +257,13 @@ export function MarketPrices() {
           {/* Empty / Desktop Table / Mobile Cards */}
           {filtered.length === 0 ? (
             <div className="py-16 border-y border-ink-900/12 space-y-4 max-w-lg">
-              <Label>No Records</Label>
-              <Heading size="md">No mandis match the current filter.</Heading>
+              <Label>{t('prices.noRecordsLabel')}</Label>
+              <Heading size="md">{t('prices.noRecordsTitle')}</Heading>
               <Body size="sm">
-                Reset crop, state, or search filters to view the full APMC price
-                ledger.
+                {t('prices.noRecordsBody')}
               </Body>
               <Button variant="text" onClick={reset}>
-                Reset all filters
+                {t('common.resetFilters')}
               </Button>
             </div>
           ) : (
@@ -268,12 +273,12 @@ export function MarketPrices() {
                 <table className="w-full text-left border-collapse">
                   <thead>
                     <tr className="border-b border-ink-900/12 font-sans text-[11px] uppercase tracking-[0.12em] text-stone-500">
-                      <th className="py-4 pr-6 font-medium">Crop &amp; Variety</th>
-                      <th className="py-4 px-4 font-medium">Market &amp; State</th>
-                      <th className="py-4 px-4 font-medium">Min – Max (₹)</th>
-                      <th className="py-4 px-4 font-medium">Modal Rate</th>
-                      <th className="py-4 px-4 font-medium">Change</th>
-                      <th className="py-4 pl-4 font-medium">7-Day Trend</th>
+                      <th className="py-4 pr-6 font-medium">{t('prices.colCrop')}</th>
+                      <th className="py-4 px-4 font-medium">{t('prices.colMarket')}</th>
+                      <th className="py-4 px-4 font-medium">{t('prices.colRange')} (₹)</th>
+                      <th className="py-4 px-4 font-medium">{t('prices.colModal')}</th>
+                      <th className="py-4 px-4 font-medium">{t('prices.colChange')}</th>
+                      <th className="py-4 pl-4 font-medium">{t('prices.colTrend')}</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-ink-900/12 text-sm">
@@ -290,7 +295,9 @@ export function MarketPrices() {
                               <span className="font-display text-lg text-ink-900">
                                 {row.crop}
                               </span>
-                              {isBest && <Badge tone="ochre">Highest</Badge>}
+                              {isBest && (
+                                <Badge tone="ochre">{t('prices.highestBadge')}</Badge>
+                              )}
                             </div>
                             <p className="text-xs text-stone-500 mt-0.5">
                               {row.variety} · {row.arrivals}
@@ -375,13 +382,13 @@ export function MarketPrices() {
                       <div className="pt-3 border-t border-ink-900/12 flex items-center justify-between">
                         <div>
                           <p className="text-[11px] uppercase tracking-[0.1em] text-stone-500">
-                            Modal Price
+                            {t('prices.colModal')}
                           </p>
                           <p className="font-display text-2xl text-ink-900 tabular-nums">
                             ₹{row.modalPrice.toLocaleString('en-IN')}
                             <span className="font-sans text-xs text-stone-500">
                               {' '}
-                              /qtl
+                              {t('common.quintalUnit')}
                             </span>
                           </p>
                         </div>

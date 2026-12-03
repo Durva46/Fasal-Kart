@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { motion, useReducedMotion } from 'framer-motion';
 import { useCart } from '../hooks';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../lib/motion';
@@ -45,6 +46,7 @@ function DrawnCheckmark() {
  * Order Confirmation page with drawn-line checkmark animation and order ledger summary.
  */
 export function OrderConfirmation() {
+  const { t } = useTranslation();
   const { lastOrder } = useCart();
 
   const order = lastOrder || {
@@ -76,19 +78,17 @@ export function OrderConfirmation() {
         <div className="editorial-container max-w-3xl space-y-10">
           <div className="space-y-6 pb-8 border-b border-ink-900/12">
             <DrawnCheckmark />
-            <Label accent>Order Confirmed · #{order.orderId}</Label>
-            <Display size="lg">Your order is scheduled for dispatch.</Display>
-            <Body>
-              Sealed cooperative inputs will ship from our regional hub within
-              24–48 hours with SMS tracking dispatched to +91{' '}
-              {order.address.phone}.
-            </Body>
+            <Label accent>
+              {t('order.confirmedLabel')} · #{order.orderId}
+            </Label>
+            <Display size="lg">{t('order.headline')}</Display>
+            <Body>{t('order.body', { phone: order.address.phone })}</Body>
           </div>
 
           {/* Order Details Ledger */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 pb-8 border-b border-ink-900/12 text-sm">
             <div className="space-y-2">
-              <Label>Delivery Destination</Label>
+              <Label>{t('order.destination')}</Label>
               <p className="font-display text-lg text-ink-900">
                 {order.address.fullName}
               </p>
@@ -100,21 +100,21 @@ export function OrderConfirmation() {
             </div>
 
             <div className="space-y-2">
-              <Label>Settlement Summary</Label>
+              <Label>{t('order.settlement')}</Label>
               <p className="font-display text-lg text-ink-900 tabular-nums">
                 ₹{order.total.toLocaleString('en-IN')}
               </p>
               <p className="text-stone-500">
-                Method: {order.paymentMethod}
+                {t('order.methodLabel')}: {order.paymentMethod}
                 <br />
-                Date: {order.placedAt}
+                {t('order.dateLabel')}: {order.placedAt}
               </p>
             </div>
           </div>
 
           {order.items.length > 0 && (
             <div className="space-y-4 pb-8 border-b border-ink-900/12">
-              <Label>Line Items</Label>
+              <Label>{t('order.lineItems')}</Label>
               <div className="divide-y divide-ink-900/10">
                 {order.items.map((item) => (
                   <div
@@ -135,10 +135,10 @@ export function OrderConfirmation() {
 
           <div className="flex flex-wrap items-center gap-4">
             <Button variant="primary" size="lg" to="/marketplace">
-              Continue in Marketplace
+              {t('order.continueShopping')}
             </Button>
             <Button variant="text" to="/">
-              Return Home
+              {t('common.returnHome')}
             </Button>
           </div>
         </div>

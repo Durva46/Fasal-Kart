@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { useCart } from '../hooks';
 import { cn } from '../lib/cn';
 import {
@@ -16,30 +17,30 @@ type PaymentMethod = 'UPI' | 'Card' | 'Cash on Delivery';
 
 const PAYMENT_OPTIONS: {
   id: PaymentMethod;
-  title: string;
-  subtitle: string;
+  titleKey: string;
+  subtitleKey: string;
 }[] = [
   {
     id: 'UPI',
-    title: 'UPI (GPay, PhonePe, BHIM)',
-    subtitle: 'Instant zero-fee settlement via VPA handle',
+    titleKey: 'checkout.upiTitle',
+    subtitleKey: 'checkout.upiSubtitle',
   },
   {
     id: 'Card',
-    title: 'Card (RuPay, Visa, Mastercard)',
-    subtitle: 'Debit, credit, and Kisan RuPay cards supported',
+    titleKey: 'checkout.cardTitle',
+    subtitleKey: 'checkout.cardSubtitle',
   },
   {
     id: 'Cash on Delivery',
-    title: 'Cash on Delivery',
-    subtitle: 'Pay upon sealed-batch inspection at delivery',
+    titleKey: 'checkout.codTitle',
+    subtitleKey: 'checkout.codSubtitle',
   },
 ];
 
 const STEPS = [
-  { num: '01', label: 'Delivery Address' },
-  { num: '02', label: 'Payment Method' },
-  { num: '03', label: 'Confirmation' },
+  { num: '01', labelKey: 'checkout.stepAddress' },
+  { num: '02', labelKey: 'checkout.stepPayment' },
+  { num: '03', labelKey: 'checkout.stepConfirm' },
 ];
 
 /**
@@ -47,6 +48,7 @@ const STEPS = [
  * interface-only UPI/Card/COD selector, and running order summary.
  */
 export function Checkout() {
+  const { t } = useTranslation();
   const navigate = useNavigate();
   const { items, subtotal, clearCart, saveOrder } = useCart();
 
@@ -103,9 +105,7 @@ export function Checkout() {
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     if (!addressReady) {
-      setErrorMsg(
-        'Please complete your name, mobile, village, district, and PIN code.'
-      );
+      setErrorMsg(t('checkout.missingAddressError'));
       return;
     }
 
@@ -134,14 +134,11 @@ export function Checkout() {
       <PageTransition>
         <div className="pt-32 lg:pt-44 pb-section-lg bg-ivory-50">
           <div className="editorial-container max-w-xl space-y-6 border-t border-ink-900/12 pt-10">
-            <Label>Empty Basket</Label>
-            <Display size="lg">Your cart has no items.</Display>
-            <Body>
-              Return to the marketplace to select seeds, fertilizers, or tools
-              before checkout.
-            </Body>
+            <Label>{t('checkout.emptyLabel')}</Label>
+            <Display size="lg">{t('checkout.emptyTitle')}</Display>
+            <Body>{t('checkout.emptyBody')}</Body>
             <Button variant="primary" to="/marketplace">
-              Explore Marketplace
+              {t('common.exploreMarketplace')}
             </Button>
           </div>
         </div>
@@ -157,11 +154,11 @@ export function Checkout() {
           <div className="space-y-8 pb-8 border-b border-ink-900/12">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
               <div className="space-y-3">
-                <Label accent>Order Settlement</Label>
-                <Display size="lg">Checkout</Display>
+                <Label accent>{t('checkout.eyebrow')}</Label>
+                <Display size="lg">{t('checkout.title')}</Display>
               </div>
               <Button variant="text" arrow="none" onClick={fillSample}>
-                Fill sample farmer address
+                {t('checkout.fillSample')}
               </Button>
             </div>
 
@@ -193,7 +190,7 @@ export function Checkout() {
                           active ? 'text-ink-900' : 'text-stone-500'
                         )}
                       >
-                        {step.label}
+                        {t(step.labelKey)}
                       </span>
                     </div>
                   </div>
@@ -211,10 +208,10 @@ export function Checkout() {
             <div className="col-span-12 lg:col-span-7 space-y-12">
               {/* Address Form */}
               <section className="space-y-6">
-                <Heading size="md">01 · Delivery Address</Heading>
+                <Heading size="md">{t('checkout.addressHeading')}</Heading>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <Input
-                    label="Full Name"
+                    label={t('checkout.fullName')}
                     placeholder="Ramesh Kulkarni"
                     value={address.fullName}
                     onChange={(e) =>
@@ -223,9 +220,9 @@ export function Checkout() {
                     required
                   />
                   <Input
-                    label="Mobile Number"
+                    label={t('checkout.phone')}
                     type="tel"
-                    placeholder="10-digit mobile"
+                    placeholder={t('checkout.phonePlaceholder')}
                     value={address.phone}
                     onChange={(e) =>
                       setAddress({ ...address, phone: e.target.value })
@@ -233,7 +230,7 @@ export function Checkout() {
                     required
                   />
                   <Input
-                    label="Village / Post Office"
+                    label={t('checkout.village')}
                     placeholder="Niphad"
                     value={address.village}
                     onChange={(e) =>
@@ -242,7 +239,7 @@ export function Checkout() {
                     required
                   />
                   <Input
-                    label="District"
+                    label={t('checkout.district')}
                     placeholder="Nashik"
                     value={address.district}
                     onChange={(e) =>
@@ -251,14 +248,14 @@ export function Checkout() {
                     required
                   />
                   <Input
-                    label="State"
+                    label={t('checkout.state')}
                     value={address.state}
                     onChange={(e) =>
                       setAddress({ ...address, state: e.target.value })
                     }
                   />
                   <Input
-                    label="PIN Code"
+                    label={t('checkout.pincode')}
                     maxLength={6}
                     placeholder="422303"
                     value={address.pincode}
@@ -273,8 +270,8 @@ export function Checkout() {
               {/* Payment Options (UI only) */}
               <section className="pt-10 border-t border-ink-900/12 space-y-6">
                 <div className="flex items-center justify-between gap-2">
-                  <Heading size="md">02 · Payment Method</Heading>
-                  <Label>Interface Only</Label>
+                  <Heading size="md">{t('checkout.paymentHeading')}</Heading>
+                  <Label>{t('checkout.interfaceOnly')}</Label>
                 </div>
 
                 <div className="space-y-3">
@@ -294,10 +291,10 @@ export function Checkout() {
                         <div className="flex items-center justify-between gap-4">
                           <div>
                             <p className="font-sans text-sm font-medium text-ink-900">
-                              {opt.title}
+                              {t(opt.titleKey)}
                             </p>
                             <p className="text-xs text-stone-500 mt-0.5">
-                              {opt.subtitle}
+                              {t(opt.subtitleKey)}
                             </p>
                           </div>
                           <span
@@ -321,7 +318,7 @@ export function Checkout() {
                             className="mt-4 pt-4 border-t border-ink-900/10"
                           >
                             <Input
-                              label="UPI ID"
+                              label={t('checkout.upiId')}
                               value={upiHandle}
                               onChange={(e) => setUpiHandle(e.target.value)}
                             />
@@ -335,17 +332,17 @@ export function Checkout() {
                           >
                             <Input
                               containerClassName="sm:col-span-2"
-                              label="Card Number"
+                              label={t('checkout.cardNumber')}
                               value={cardLast4}
                               onChange={(e) => setCardLast4(e.target.value)}
                             />
                             <Input
-                              label="Expiry"
+                              label={t('checkout.expiry')}
                               value={cardExpiry}
                               onChange={(e) => setCardExpiry(e.target.value)}
                             />
                             <Input
-                              label="CVV"
+                              label={t('checkout.cvv')}
                               type="password"
                               value={cardCvv}
                               onChange={(e) => setCardCvv(e.target.value)}
@@ -368,7 +365,9 @@ export function Checkout() {
             {/* Right Column: Sticky Order Summary */}
             <aside className="col-span-12 lg:col-span-5 lg:sticky lg:top-28">
               <div className="rounded-card border border-ink-900/12 p-6 sm:p-8 space-y-6">
-                <Label accent>Order Summary ({items.length})</Label>
+                <Label accent>
+                  {t('checkout.summaryTitle')} ({items.length})
+                </Label>
 
                 <div className="divide-y divide-ink-900/12 max-h-72 overflow-y-auto">
                   {items.map((item) => (
@@ -381,7 +380,8 @@ export function Checkout() {
                           {item.name}
                         </p>
                         <p className="text-xs text-stone-500">
-                          Qty {item.qty} × ₹{item.price.toLocaleString('en-IN')}
+                          {t('checkout.qtyLabel')} {item.qty} × ₹
+                          {item.price.toLocaleString('en-IN')}
                         </p>
                       </div>
                       <span className="font-sans font-medium text-ink-900 tabular-nums shrink-0">
@@ -394,7 +394,7 @@ export function Checkout() {
                 {/* Promo Input */}
                 <div className="pt-4 border-t border-ink-900/12 flex items-end gap-3">
                   <Input
-                    label="Promo Code"
+                    label={t('checkout.promoCode')}
                     placeholder="KISAN10"
                     value={promoCode}
                     onChange={(e) => setPromoCode(e.target.value)}
@@ -406,38 +406,40 @@ export function Checkout() {
                     arrow="none"
                     onClick={applyPromo}
                   >
-                    Apply
+                    {t('checkout.apply')}
                   </Button>
                 </div>
                 {appliedPromo && (
                   <p className="text-xs text-forest-700">
-                    KISAN10 applied — 10% cooperative discount.
+                    {t('checkout.promoApplied')}
                   </p>
                 )}
 
                 {/* Totals */}
                 <div className="pt-4 border-t border-ink-900/12 space-y-2.5 text-sm">
                   <div className="flex justify-between text-stone-500">
-                    <span>Subtotal</span>
+                    <span>{t('checkout.subtotal')}</span>
                     <span className="text-ink-900 tabular-nums">
                       ₹{subtotal.toLocaleString('en-IN')}
                     </span>
                   </div>
                   {discount > 0 && (
                     <div className="flex justify-between text-forest-700">
-                      <span>Discount</span>
+                      <span>{t('checkout.discount')}</span>
                       <span className="tabular-nums">-₹{discount}</span>
                     </div>
                   )}
                   <div className="flex justify-between text-stone-500">
-                    <span>Village Delivery</span>
+                    <span>{t('checkout.delivery')}</span>
                     <span className="text-ink-900 tabular-nums">
-                      {deliveryFee === 0 ? 'Complimentary' : `₹${deliveryFee}`}
+                      {deliveryFee === 0
+                        ? t('checkout.complimentary')
+                        : `₹${deliveryFee}`}
                     </span>
                   </div>
                   <div className="pt-4 border-t border-ink-900/12 flex items-baseline justify-between">
                     <span className="font-sans text-sm font-medium text-ink-900">
-                      Total Payable
+                      {t('checkout.totalPayable')}
                     </span>
                     <span className="font-display text-3xl text-ink-900 tabular-nums">
                       ₹{total.toLocaleString('en-IN')}
@@ -446,7 +448,7 @@ export function Checkout() {
                 </div>
 
                 <Button type="submit" variant="primary" size="lg" className="w-full">
-                  Confirm Order
+                  {t('checkout.confirmOrder')}
                 </Button>
               </div>
             </aside>

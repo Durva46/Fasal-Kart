@@ -141,7 +141,7 @@ export function Weather() {
           {/* Header & Region Switch */}
           <div className="editorial-grid items-end gap-y-6 pb-8 border-b border-ink-900/12">
             <div className="col-span-12 lg:col-span-7 space-y-4">
-              <Label accent>Micro-Climate Outlook</Label>
+              <Label accent>{t('weather.eyebrow')}</Label>
               <Display size="xl">{t('pages.weather')}</Display>
             </div>
 
@@ -181,21 +181,21 @@ export function Weather() {
                   {region.current.temp}°C
                 </p>
                 <p className="text-sm text-stone-500">
-                  {region.current.label} · Humidity {region.current.humidity}% · Wind{' '}
-                  {region.current.wind} · Soil {region.current.soilMoisture}
+                  {region.current.label} · {t('weather.humidity')} {region.current.humidity}% · {t('weather.wind')}{' '}
+                  {region.current.wind} · {t('weather.soil')} {region.current.soilMoisture}
                 </p>
               </div>
             </div>
 
             <div className="col-span-12 lg:col-span-6 rounded-card border border-ink-900/12 p-6 sm:p-8 space-y-3">
-              <Label accent>Field Operations Advisory</Label>
+              <Label accent>{t('weather.advisoryEyebrow')}</Label>
               <Body tone="ink">{region.advisoryNote}</Body>
             </div>
           </div>
 
           {/* 7-Day Minimal Forecast Grid */}
           <section className="space-y-6">
-            <Heading size="md">7-Day Forecast</Heading>
+            <Heading size="md">{t('weather.forecastHeading')}</Heading>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">
               {region.forecast.map((day, idx) => (
@@ -226,7 +226,7 @@ export function Weather() {
                       </span>
                     </p>
                     <p className="text-[11px] text-forest-700 tabular-nums">
-                      Rain {day.rainChance}%
+                      {t('weather.rainLabel')} {day.rainChance}%
                     </p>
                   </div>
                 </div>
@@ -238,8 +238,8 @@ export function Weather() {
           <section className="pt-10 border-t border-ink-900/12 space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div className="space-y-2">
-                <Label accent>Precipitation Outlook</Label>
-                <Heading size="md">7-Day Rainfall Probability (%)</Heading>
+                <Label accent>{t('weather.precipEyebrow')}</Label>
+                <Heading size="md">{t('weather.precipHeading')}</Heading>
               </div>
               <span className="text-xs text-stone-500">{region.region}</span>
             </div>

@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Navigate, useLocation, useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { useAuth, type UserRole } from '../hooks/useAuth';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../lib/motion';
@@ -14,6 +15,7 @@ const AUTH_PHOTO =
  * Farmer / Buyer role selector, and Phone + OTP (mock: 1234) flow.
  */
 export function SignIn() {
+  const { t } = useTranslation();
   const { isAuthenticated, loginWithOtp } = useAuth();
   const navigate = useNavigate();
   const location = useLocation();
@@ -41,7 +43,7 @@ export function SignIn() {
     e.preventDefault();
     const digits = phone.replace(/\D/g, '');
     if (digits.length < 10) {
-      setError('Enter a valid 10-digit Indian mobile number.');
+      setError(t('auth.invalidPhone'));
       return;
     }
     setError('');
@@ -59,7 +61,7 @@ export function SignIn() {
     });
 
     if (!res.ok) {
-      setError(res.error || 'Verification failed.');
+      setError(t('auth.verificationFailed'));
       return;
     }
 
@@ -85,11 +87,10 @@ export function SignIn() {
                 <div className="absolute inset-0 bg-forest-900/35" />
                 <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10 bg-gradient-to-t from-forest-900/80 to-transparent text-ivory-50 space-y-2">
                   <Label className="text-sage-300" accent>
-                    Direct Trade Ledger
+                    {t('auth.photoEyebrow')}
                   </Label>
                   <p className="font-display text-2xl sm:text-3xl leading-snug">
-                    One verified account for inputs, mandi pricing, and
-                    harvest settlement.
+                    {t('auth.photoHeadline')}
                   </p>
                 </div>
               </div>
@@ -100,9 +101,11 @@ export function SignIn() {
               {/* Mode Switch */}
               <div className="flex items-baseline justify-between gap-4 pb-6 border-b border-ink-900/12">
                 <div className="space-y-2">
-                  <Label accent>Account Access</Label>
+                  <Label accent>{t('auth.eyebrow')}</Label>
                   <Display size="lg">
-                    {mode === 'signin' ? 'Sign in' : 'Create account'}
+                    {mode === 'signin'
+                      ? t('auth.signInTitle')
+                      : t('auth.signUpTitle')}
                   </Display>
                 </div>
 
@@ -114,16 +117,22 @@ export function SignIn() {
                   }}
                   className="text-xs font-medium text-forest-900 hover:underline shrink-0 cursor-pointer"
                 >
-                  {mode === 'signin' ? 'New grower? Sign up' : 'Existing user? Sign in'}
+                  {mode === 'signin'
+                    ? t('auth.toggleToSignUp')
+                    : t('auth.toggleToSignIn')}
                 </button>
               </div>
 
               {/* Farmer / Buyer Role Selector */}
               <div className="space-y-3">
-                <Label>Account Role</Label>
+                <Label>{t('auth.roleLabel')}</Label>
                 <div className="grid grid-cols-2 gap-3">
                   {(['Farmer', 'Buyer'] as const).map((item) => {
                     const active = role === item;
+                    const roleText =
+                      item === 'Farmer'
+                        ? t('auth.roleFarmer')
+                        : t('auth.roleBuyer');
                     return (
                       <button
                         key={item}
@@ -137,7 +146,7 @@ export function SignIn() {
                             : 'bg-transparent text-ink-900 border-ink-900/20 hover:border-forest-900'
                         )}
                       >
-                        {item}
+                        {roleText}
                       </button>
                     );
                   })}
@@ -162,13 +171,13 @@ export function SignIn() {
                     {mode === 'signup' && (
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <Input
-                          label="Full Name"
+                          label={t('auth.fullName')}
                           placeholder="Ramesh Kulkarni"
                           value={name}
                           onChange={(e) => setName(e.target.value)}
                         />
                         <Input
-                          label="Village / Town"
+                          label={t('auth.village')}
                           placeholder="Niphad"
                           value={village}
                           onChange={(e) => setVillage(e.target.value)}
@@ -177,13 +186,13 @@ export function SignIn() {
                     )}
 
                     <Input
-                      label="Mobile Number (+91)"
+                      label={t('auth.phoneLabel')}
                       type="tel"
                       maxLength={10}
-                      placeholder="10-digit mobile number"
+                      placeholder={t('auth.phonePlaceholder')}
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
-                      helperText="Prototype verification code: 1234"
+                      helperText={t('auth.otpHelper')}
                       required
                     />
 
@@ -194,7 +203,7 @@ export function SignIn() {
                     )}
 
                     <Button type="submit" variant="primary" size="lg" className="w-full">
-                      Send Verification Code
+                      {t('auth.sendOtp')}
                     </Button>
                   </motion.form>
                 ) : (
@@ -212,7 +221,7 @@ export function SignIn() {
                   >
                     <div className="py-3 border-y border-ink-900/12 flex items-center justify-between text-xs">
                       <Body size="sm" tone="ink">
-                        Code dispatched to +91 {phone}
+                        {t('auth.otpSent', { phone })}
                       </Body>
                       <button
                         type="button"
@@ -222,13 +231,13 @@ export function SignIn() {
                         }}
                         className="text-forest-900 font-medium hover:underline cursor-pointer"
                       >
-                        Edit number
+                        {t('auth.editNumber')}
                       </button>
                     </div>
 
                     <div className="space-y-2">
                       <div className="flex items-center justify-between">
-                        <Label>4-Digit OTP</Label>
+                        <Label>{t('auth.otpLabel')}</Label>
                         <button
                           type="button"
                           onClick={() => {
@@ -237,7 +246,7 @@ export function SignIn() {
                           }}
                           className="text-xs text-ochre-500 font-medium hover:underline cursor-pointer"
                         >
-                          Use demo code (1234)
+                          {t('auth.useDemoCode')}
                         </button>
                       </div>
                       <Input
@@ -259,7 +268,12 @@ export function SignIn() {
                     )}
 
                     <Button type="submit" variant="primary" size="lg" className="w-full">
-                      Verify &amp; Continue as {role}
+                      {t('auth.verifyAndContinue', {
+                        role:
+                          role === 'Farmer'
+                            ? t('auth.roleFarmer')
+                            : t('auth.roleBuyer'),
+                      })}
                     </Button>
                   </motion.form>
                 )}

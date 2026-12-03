@@ -94,13 +94,12 @@ export function Advisory() {
           {/* Header */}
           <div className="editorial-grid items-end gap-y-6 pb-8 border-b border-ink-900/12">
             <div className="col-span-12 lg:col-span-7 space-y-4">
-              <Label accent>Seasonal Agronomy</Label>
+              <Label accent>{t('advisory.eyebrow')}</Label>
               <Display size="xl">{t('pages.advisory')}</Display>
             </div>
             <div className="col-span-12 lg:col-span-5">
               <Body size="sm">
-                Select a cropping season and cultivar to inspect six operational
-                milestones from soil preparation to harvest curing.
+                {t('advisory.subtitle')}
               </Body>
             </div>
           </div>
@@ -108,7 +107,7 @@ export function Advisory() {
           {/* Season & Crop Controls */}
           <div className="editorial-grid gap-y-6 pb-10 border-b border-ink-900/12">
             <div className="col-span-12 lg:col-span-4 space-y-3">
-              <Label>01 · Season</Label>
+              <Label>{t('advisory.seasonStep')}</Label>
               <div className="flex flex-wrap gap-2">
                 {SEASONS.map((season) => (
                   <Tag
@@ -116,14 +115,14 @@ export function Advisory() {
                     active={selectedSeason === season}
                     onClick={() => handleSeasonChange(season)}
                   >
-                    {season}
+                    {t(`advisory.seasons.${season}`, { defaultValue: season })}
                   </Tag>
                 ))}
               </div>
             </div>
 
             <div className="col-span-12 lg:col-span-8 space-y-3">
-              <Label>02 · Crop Cultivar</Label>
+              <Label>{t('advisory.cultivarStep')}</Label>
               <div className="flex flex-wrap gap-2">
                 {visibleCrops.map((item) => (
                   <Tag
@@ -131,7 +130,10 @@ export function Advisory() {
                     active={activeCrop.id === item.id}
                     onClick={() => setSelectedId(item.id)}
                   >
-                    {item.crop} · {item.season}
+                    {item.crop} ·{' '}
+                    {t(`advisory.seasons.${item.season}`, {
+                      defaultValue: item.season,
+                    })}
                   </Tag>
                 ))}
               </div>
@@ -141,19 +143,19 @@ export function Advisory() {
           {/* Agronomic Summary Strip */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pb-10 border-b border-ink-900/12">
             <div>
-              <Label>Cycle Duration</Label>
+              <Label>{t('advisory.durationLabel')}</Label>
               <p className="font-display text-2xl text-ink-900 mt-1">
                 {activeCrop.duration}
               </p>
             </div>
             <div>
-              <Label>Target Soil pH</Label>
+              <Label>{t('advisory.soilPhLabel')}</Label>
               <p className="font-display text-2xl text-ink-900 mt-1 tabular-nums">
                 {activeCrop.soilPh}
               </p>
             </div>
             <div>
-              <Label accent>Expected Yield</Label>
+              <Label accent>{t('advisory.yieldLabel')}</Label>
               <p className="font-display text-2xl text-forest-900 mt-1">
                 {activeCrop.expectedYield}
               </p>

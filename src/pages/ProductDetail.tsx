@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Minus, Plus, Star, ZoomIn } from 'lucide-react';
 import productsData from '../data/products.json';
@@ -83,6 +84,7 @@ const INITIAL_REVIEWS: ReviewItem[] = [
  * specification table, farmer reviews, and related products.
  */
 export function ProductDetail() {
+  const { t } = useTranslation();
   const { id } = useParams();
   const navigate = useNavigate();
   const shouldReduceMotion = useReducedMotion();
@@ -181,16 +183,25 @@ export function ProductDetail() {
     setComment('');
   };
 
+  const categoryLabel = t(`marketplace.categories.${product.category}`, {
+    defaultValue: product.category,
+  });
+
   const specs = [
-    { label: 'Catalog SKU', value: product.id.toUpperCase() },
-    { label: 'Category', value: product.category },
-    { label: 'Pack Unit', value: product.unit },
-    { label: 'Verified Seller', value: product.seller },
+    { label: t('product.specSku'), value: product.id.toUpperCase() },
+    { label: t('product.specCategory'), value: categoryLabel },
+    { label: t('product.specUnit'), value: product.unit },
+    { label: t('product.specSeller'), value: product.seller },
     {
-      label: 'Availability',
-      value: outOfStock ? 'Temporarily Out of Stock' : `${product.stock} units ready`,
+      label: t('product.specAvailability'),
+      value: outOfStock
+        ? t('common.outOfStock')
+        : t('product.specStockReady', { count: product.stock }),
     },
-    { label: 'Dispatch Window', value: '24 – 48 Hours from Regional Hub' },
+    {
+      label: t('product.specDispatch'),
+      value: t('product.specDispatchWindow'),
+    },
   ];
 
   return (
@@ -203,10 +214,10 @@ export function ProductDetail() {
             className="flex flex-wrap items-center gap-2 text-xs text-stone-500 pb-6 border-b border-ink-900/12"
           >
             <Link to="/marketplace" className="hover:text-ink-900 transition-colors">
-              Marketplace
+              {t('nav.marketplace')}
             </Link>
             <span>/</span>
-            <span>{product.category}</span>
+            <span>{categoryLabel}</span>
             <span>/</span>
             <span className="text-ink-900 font-medium">{product.name}</span>
           </nav>
@@ -247,7 +258,9 @@ export function ProductDetail() {
 
                   <span className="pointer-events-none absolute bottom-4 right-4 px-3 py-1.5 rounded-[4px] bg-ivory-50/95 border border-ink-900/15 font-sans text-[11px] uppercase tracking-[0.1em] text-ink-900 inline-flex items-center gap-1.5">
                     <ZoomIn className="w-3.5 h-3.5" strokeWidth={1.5} />
-                    <span>{isZoomed ? 'Zoom Active' : 'Hover to Zoom'}</span>
+                    <span>
+                      {isZoomed ? t('product.zoomActive') : t('product.hoverToZoom')}
+                    </span>
                   </span>
                 </div>
 
@@ -283,7 +296,7 @@ export function ProductDetail() {
 
               {/* Specification Table */}
               <section className="space-y-6 pt-8 border-t border-ink-900/12">
-                <Label accent>Technical Specifications</Label>
+                <Label accent>{t('product.specsHeading')}</Label>
                 <div className="divide-y divide-ink-900/12 border-y border-ink-900/12">
                   {specs.map((row) => (
                     <div
@@ -301,8 +314,10 @@ export function ProductDetail() {
               <section className="space-y-8 pt-8 border-t border-ink-900/12">
                 <div className="flex items-baseline justify-between gap-4">
                   <div className="space-y-2">
-                    <Label accent>Field Feedback</Label>
-                    <Heading size="md">Grower Reviews ({reviews.length})</Heading>
+                    <Label accent>{t('product.reviewsEyebrow')}</Label>
+                    <Heading size="md">
+                      {t('product.reviewsHeading')} ({reviews.length})
+                    </Heading>
                   </div>
                   <div className="inline-flex items-center gap-1.5 text-sm font-medium text-ink-900 tabular-nums">
                     <Star className="w-4 h-4 text-ochre-500 fill-ochre-500" strokeWidth={1.5} />
@@ -334,32 +349,32 @@ export function ProductDetail() {
                   onSubmit={handleReviewSubmit}
                   className="p-6 rounded-card border border-ink-900/12 space-y-4"
                 >
-                  <Label>Add Field Note</Label>
+                  <Label>{t('product.addReviewHeading')}</Label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <Input
-                      label="Your Name"
-                      placeholder="e.g. Suresh Yadav"
+                      label={t('product.yourName')}
+                      placeholder={t('product.yourNamePlaceholder')}
                       value={author}
                       onChange={(e) => setAuthor(e.target.value)}
                       required
                     />
                     <Input
-                      label="Village / District"
-                      placeholder="e.g. Baramati, Pune"
+                      label={t('product.villageLabel')}
+                      placeholder={t('product.villagePlaceholder')}
                       value={village}
                       onChange={(e) => setVillage(e.target.value)}
                     />
                   </div>
                   <Input
                     as="textarea"
-                    label="Observations"
-                    placeholder="Share germination or field performance..."
+                    label={t('product.observationsLabel')}
+                    placeholder={t('product.observationsPlaceholder')}
                     value={comment}
                     onChange={(e) => setComment(e.target.value)}
                     required
                   />
                   <Button type="submit" variant="secondary" size="sm">
-                    Submit Review
+                    {t('product.submitReview')}
                   </Button>
                 </form>
               </section>
@@ -369,9 +384,11 @@ export function ProductDetail() {
             <aside className="col-span-12 lg:col-span-5 lg:sticky lg:top-28 space-y-8">
               <div className="rounded-card border border-ink-900/12 bg-ivory-50 p-6 sm:p-8 space-y-6">
                 <div className="flex items-center justify-between gap-2">
-                  <Label accent>{product.category}</Label>
+                  <Label accent>{categoryLabel}</Label>
                   <Badge tone={outOfStock ? 'neutral' : 'sage'} dot>
-                    {outOfStock ? 'Out of Stock' : `${product.stock} in stock`}
+                    {outOfStock
+                      ? t('common.outOfStock')
+                      : t('product.inStockCount', { count: product.stock })}
                   </Badge>
                 </div>
 
@@ -391,7 +408,7 @@ export function ProductDetail() {
 
                 {/* Quantity Selector */}
                 <div className="space-y-2">
-                  <Label>Quantity</Label>
+                  <Label>{t('product.quantity')}</Label>
                   <div className="flex items-center justify-between">
                     <div className="inline-flex items-center rounded-pill border border-ink-900/20">
                       <button
@@ -418,7 +435,7 @@ export function ProductDetail() {
                     </div>
 
                     <span className="font-sans text-sm text-stone-500 tabular-nums">
-                      Total: ₹{(product.price * qty).toLocaleString('en-IN')}
+                      {t('product.totalLabel')}: ₹{(product.price * qty).toLocaleString('en-IN')}
                     </span>
                   </div>
                 </div>
@@ -432,7 +449,9 @@ export function ProductDetail() {
                     disabled={outOfStock}
                     onClick={handleAddToCart}
                   >
-                    {outOfStock ? 'Currently Unavailable' : 'Add to Cart'}
+                    {outOfStock
+                      ? t('product.currentlyUnavailable')
+                      : t('common.addToCart')}
                   </Button>
                   <Button
                     variant="secondary"
@@ -441,19 +460,18 @@ export function ProductDetail() {
                     disabled={outOfStock}
                     onClick={handleBuyNow}
                   >
-                    Buy Now
+                    {t('product.buyNow')}
                   </Button>
                 </div>
 
                 {/* Seller Information */}
                 <div className="pt-6 border-t border-ink-900/12 space-y-2">
-                  <Label>Seller Information</Label>
+                  <Label>{t('product.sellerInfo')}</Label>
                   <p className="font-display text-lg text-ink-900">
                     {product.seller}
                   </p>
                   <p className="text-xs text-stone-500 leading-[1.6]">
-                    Verified FPO / agri-input supplier · Sealed batch warranty ·
-                    Complimentary village delivery on orders above ₹1,500.
+                    {t('product.sellerGuarantee')}
                   </p>
                 </div>
               </div>
@@ -465,11 +483,13 @@ export function ProductDetail() {
             <section className="pt-14 border-t border-ink-900/12 space-y-8">
               <div className="flex items-end justify-between gap-4">
                 <div className="space-y-2">
-                  <Label accent>Related Catalog</Label>
-                  <Heading size="md">More in {product.category}</Heading>
+                  <Label accent>{t('product.relatedEyebrow')}</Label>
+                  <Heading size="md">
+                    {t('product.relatedHeading', { category: categoryLabel })}
+                  </Heading>
                 </div>
                 <Button variant="text" to="/marketplace">
-                  All Products
+                  {t('product.allProducts')}
                 </Button>
               </div>
 

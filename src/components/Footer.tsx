@@ -6,27 +6,27 @@ import { Label } from './ui/Typography';
 
 const LINK_COLUMNS = [
   {
-    heading: 'Marketplace',
+    headingKey: 'footer.colMarketplace',
     links: [
-      { label: 'All Inputs', to: '/marketplace' },
-      { label: 'Market Prices', to: '/market-prices' },
-      { label: 'Sell Produce', to: '/sell' },
+      { labelKey: 'footer.linkAllInputs', to: '/marketplace' },
+      { labelKey: 'footer.linkMarketPrices', to: '/market-prices' },
+      { labelKey: 'footer.linkSellProduce', to: '/sell' },
     ],
   },
   {
-    heading: 'Advisory',
+    headingKey: 'footer.colAdvisory',
     links: [
-      { label: 'Regional Weather', to: '/weather' },
-      { label: 'Crop Calendar', to: '/advisory' },
-      { label: 'About FasalKart', to: '/about' },
+      { labelKey: 'footer.linkRegionalWeather', to: '/weather' },
+      { labelKey: 'footer.linkCropCalendar', to: '/advisory' },
+      { labelKey: 'footer.linkAbout', to: '/about' },
     ],
   },
   {
-    heading: 'Support',
+    headingKey: 'footer.colSupport',
     links: [
-      { label: 'Sign In', to: '/sign-in' },
-      { label: 'Kisan Desk · 1800-123-4567', to: '/about' },
-      { label: 'namaste@fasalkart.in', to: '/about' },
+      { labelKey: 'footer.linkSignIn', to: '/sign-in' },
+      { staticLabel: 'Kisan Desk · 1800-123-4567', to: '/about' },
+      { staticLabel: 'namaste@fasalkart.in', to: '/about' },
     ],
   },
 ];
@@ -102,21 +102,27 @@ export function Footer() {
         <div className="pt-12 border-t border-ivory-50/15 editorial-grid gap-y-10">
           {LINK_COLUMNS.map((col) => (
             <div
-              key={col.heading}
+              key={col.headingKey}
               className="col-span-6 sm:col-span-4 space-y-4"
             >
-              <Label className="text-sage-300">{col.heading}</Label>
+              <Label className="text-sage-300">{t(col.headingKey)}</Label>
               <ul className="space-y-2.5">
-                {col.links.map((item) => (
-                  <li key={item.label}>
-                    <Link
-                      to={item.to}
-                      className="text-sm text-ivory-50/85 hover:text-ochre-500 transition-colors duration-300 inline-block py-0.5"
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
-                ))}
+                {col.links.map((item) => {
+                  const text =
+                    'labelKey' in item && item.labelKey
+                      ? t(item.labelKey)
+                      : item.staticLabel;
+                  return (
+                    <li key={item.labelKey || item.staticLabel}>
+                      <Link
+                        to={item.to}
+                        className="text-sm text-ivory-50/85 hover:text-ochre-500 transition-colors duration-300 inline-block py-0.5"
+                      >
+                        {text}
+                      </Link>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           ))}
@@ -124,16 +130,16 @@ export function Footer() {
 
         {/* Bottom Thin Divider & Legal Links */}
         <div className="pt-8 border-t border-ivory-50/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-sage-300/80">
-          <p>© {new Date().getFullYear()} FasalKart. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} FasalKart. {t('footer.rights')}</p>
           <div className="flex flex-wrap items-center gap-6">
             <Link to="/about" className="hover:text-ivory-50 transition-colors">
-              Privacy Policy
+              {t('footer.privacy')}
             </Link>
             <Link to="/about" className="hover:text-ivory-50 transition-colors">
-              Terms of Trade
+              {t('footer.terms')}
             </Link>
             <Link to="/about" className="hover:text-ivory-50 transition-colors">
-              APMC Compliance
+              {t('footer.compliance')}
             </Link>
           </div>
         </div>

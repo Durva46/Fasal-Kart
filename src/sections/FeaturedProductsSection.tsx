@@ -146,7 +146,7 @@ export function FeaturedProductsSection() {
                       arrow="none"
                       onClick={() => handleQuickAdd(product)}
                     >
-                      {isAdded ? 'Added' : 'Add to Cart'}
+                      {isAdded ? t('common.added') : t('common.addToCart')}
                     </Button>
                   </div>
                 </div>

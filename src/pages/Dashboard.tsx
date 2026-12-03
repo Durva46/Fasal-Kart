@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { animate, useReducedMotion } from 'framer-motion';
 import {
   LayoutDashboard,
@@ -71,6 +72,7 @@ type DashboardTab = 'overview' | 'listings' | 'orders' | 'notifications';
  * thin-line Recharts earnings graph on Ivory 50, orders table, active listings, and notifications.
  */
 export function Dashboard() {
+  const { t } = useTranslation();
   const { user, logout } = useAuth();
   const navigate = useNavigate();
 
@@ -96,27 +98,42 @@ export function Dashboard() {
     icon: typeof LayoutDashboard;
     count?: number;
   }[] = [
-    { id: 'overview', label: 'Overview', icon: LayoutDashboard },
-    { id: 'listings', label: 'Active Listings', icon: Wheat },
-    { id: 'orders', label: 'Recent Orders', icon: Package },
+    { id: 'overview', label: t('dashboard.tabOverview'), icon: LayoutDashboard },
+    { id: 'listings', label: t('dashboard.tabListings'), icon: Wheat },
+    { id: 'orders', label: t('dashboard.tabOrders'), icon: Package },
     {
       id: 'notifications',
-      label: 'Notifications',
+      label: t('dashboard.tabNotifications'),
       icon: Bell,
       count: unreadCount,
     },
   ];
 
   const metrics = [
-    { label: 'Season Earnings', value: 184500, prefix: '₹', note: '+18.4% YoY' },
     {
-      label: 'Active Listings',
+      label: t('dashboard.metricEarnings'),
+      value: 184500,
+      prefix: '₹',
+      note: t('dashboard.metricEarningsNote'),
+    },
+    {
+      label: t('dashboard.metricListings'),
       value: dashboardData.activeListings.length,
       prefix: '',
-      note: '13 institutional bids',
+      note: t('dashboard.metricListingsNote'),
     },
-    { label: 'Orders Settled', value: 28, prefix: '', note: '100% on-time' },
-    { label: 'Pending Settlement', value: 24800, prefix: '₹', note: 'Due in 12h' },
+    {
+      label: t('dashboard.metricSettled'),
+      value: 28,
+      prefix: '',
+      note: t('dashboard.metricSettledNote'),
+    },
+    {
+      label: t('dashboard.metricPending'),
+      value: 24800,
+      prefix: '₹',
+      note: t('dashboard.metricPendingNote'),
+    },
   ];
 
   const showAll = activeTab === 'overview';
@@ -130,7 +147,9 @@ export function Dashboard() {
             <aside className="col-span-12 lg:col-span-3 lg:sticky lg:top-28 lg:pr-6 lg:border-r lg:border-ink-900/12 space-y-8">
               <div className="pb-6 border-b border-ink-900/12 space-y-2">
                 <Badge tone="sage" dot>
-                  {user?.role || 'Farmer'}
+                  {user?.role === 'Buyer'
+                    ? t('auth.roleBuyer')
+                    : t('auth.roleFarmer')}
                 </Badge>
                 <p className="font-display text-2xl text-ink-900">
                   {user?.name}
@@ -184,14 +203,14 @@ export function Dashboard() {
                   className="min-h-[40px] px-3.5 py-2 rounded-[8px] text-sm text-stone-500 hover:text-ink-900 inline-flex items-center gap-2.5 transition-colors"
                 >
                   <User className="w-4 h-4" strokeWidth={1.5} />
-                  <span>Profile</span>
+                  <span>{t('dashboard.profile')}</span>
                 </Link>
                 <Link
                   to="/settings"
                   className="min-h-[40px] px-3.5 py-2 rounded-[8px] text-sm text-stone-500 hover:text-ink-900 inline-flex items-center gap-2.5 transition-colors"
                 >
                   <SettingsIcon className="w-4 h-4" strokeWidth={1.5} />
-                  <span>Settings</span>
+                  <span>{t('dashboard.settings')}</span>
                 </Link>
                 <button
                   type="button"
@@ -199,7 +218,7 @@ export function Dashboard() {
                   className="min-h-[40px] px-3.5 py-2 rounded-[8px] text-sm text-stone-500 hover:text-red-700 inline-flex items-center gap-2.5 transition-colors cursor-pointer text-left"
                 >
                   <LogOut className="w-4 h-4" strokeWidth={1.5} />
-                  <span>Sign out</span>
+                  <span>{t('dashboard.signOut')}</span>
                 </button>
               </div>
             </aside>
@@ -209,13 +228,15 @@ export function Dashboard() {
               {/* Top Greeting */}
               <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-ink-900/12">
                 <div className="space-y-2">
-                  <Label accent>Grower Ledger</Label>
+                  <Label accent>{t('dashboard.eyebrow')}</Label>
                   <Heading as="h2" size="lg">
-                    Welcome back, {user?.name?.split(' ')[0]}
+                    {t('dashboard.welcomeBack', {
+                      name: user?.name?.split(' ')[0] || '',
+                    })}
                   </Heading>
                 </div>
                 <Button variant="primary" size="sm" to="/sell">
-                  List New Produce
+                  {t('dashboard.listNewProduce')}
                 </Button>
               </div>
 
@@ -244,12 +265,14 @@ export function Dashboard() {
                     <div className="xl:col-span-7 rounded-card border border-ink-900/12 bg-ivory-50 p-6 space-y-6">
                       <div className="flex items-baseline justify-between gap-2">
                         <div className="space-y-1">
-                          <Label accent>Revenue Trajectory</Label>
+                          <Label accent>{t('dashboard.chartEyebrow')}</Label>
                           <Heading as="h3" size="sm">
-                            Monthly Harvest Earnings
+                            {t('dashboard.chartHeading')}
                           </Heading>
                         </div>
-                        <span className="text-xs text-stone-500">INR · 6M</span>
+                        <span className="text-xs text-stone-500">
+                          {t('dashboard.chartPeriod')}
+                        </span>
                       </div>
 
                       <div className="w-full h-64">
@@ -313,14 +336,14 @@ export function Dashboard() {
                     )}
                   >
                     <div className="flex items-center justify-between gap-2 pb-3 border-b border-ink-900/12">
-                      <Label accent>Notifications</Label>
+                      <Label accent>{t('dashboard.tabNotifications')}</Label>
                       {unreadCount > 0 && (
                         <button
                           type="button"
                           onClick={markAllRead}
                           className="text-xs font-medium text-forest-900 hover:underline cursor-pointer"
                         >
-                          Mark all read
+                          {t('dashboard.markAllRead')}
                         </button>
                       )}
                     </div>
@@ -353,10 +376,10 @@ export function Dashboard() {
                 <section className="space-y-6">
                   <div className="flex items-baseline justify-between">
                     <Heading as="h3" size="md">
-                      Active Crop Listings
+                      {t('dashboard.activeListingsHeading')}
                     </Heading>
                     <Button variant="text" to="/sell">
-                      Add Listing
+                      {t('dashboard.addListing')}
                     </Button>
                   </div>
 
@@ -391,7 +414,7 @@ export function Dashboard() {
                               ₹{lot.rate.toLocaleString('en-IN')}/qtl
                             </span>
                             <span className="text-forest-700 font-medium">
-                              {lot.bids} Bids
+                              {lot.bids} {t('dashboard.bidsSuffix')}
                             </span>
                           </div>
                         </div>
@@ -405,18 +428,18 @@ export function Dashboard() {
               {(showAll || activeTab === 'orders') && (
                 <section className="space-y-4">
                   <Heading as="h3" size="md">
-                    Recent Orders
+                    {t('dashboard.recentOrdersHeading')}
                   </Heading>
 
                   <div className="border-t border-ink-900/12 overflow-x-auto">
                     <table className="w-full text-left border-collapse">
                       <thead>
                         <tr className="border-b border-ink-900/12 font-sans text-[11px] uppercase tracking-[0.12em] text-stone-500">
-                          <th className="py-3.5 pr-4 font-medium">Order</th>
-                          <th className="py-3.5 px-4 font-medium">Description</th>
-                          <th className="py-3.5 px-4 font-medium">Counterparty</th>
-                          <th className="py-3.5 px-4 font-medium">Amount</th>
-                          <th className="py-3.5 pl-4 font-medium">Status</th>
+                          <th className="py-3.5 pr-4 font-medium">{t('dashboard.colOrder')}</th>
+                          <th className="py-3.5 px-4 font-medium">{t('dashboard.colItem')}</th>
+                          <th className="py-3.5 px-4 font-medium">{t('dashboard.colCounterparty')}</th>
+                          <th className="py-3.5 px-4 font-medium">{t('dashboard.colAmount')}</th>
+                          <th className="py-3.5 pl-4 font-medium">{t('dashboard.colStatus')}</th>
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-ink-900/12 text-sm">

@@ -1,4 +1,5 @@
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Minus, Plus, Trash2 } from 'lucide-react';
 import { useCart } from '../hooks';
@@ -11,6 +12,7 @@ import { Body, Label } from './ui/Typography';
  * Right-side slide-over Cart Drawer with smooth item transitions and running subtotal.
  */
 export function CartDrawer() {
+  const { t } = useTranslation();
   const navigate = useNavigate();
   const shouldReduceMotion = useReducedMotion();
   const {
@@ -32,13 +34,13 @@ export function CartDrawer() {
     <Drawer
       isOpen={isDrawerOpen}
       onClose={closeDrawer}
-      eyebrow="Order Basket"
-      title={`Your Cart (${totalCount})`}
+      eyebrow={t('cart.eyebrow')}
+      title={`${t('cart.title')} (${totalCount})`}
       footer={
         items.length > 0 ? (
           <div className="space-y-4">
             <div className="flex items-baseline justify-between">
-              <Label>Running Subtotal</Label>
+              <Label>{t('cart.subtotal')}</Label>
               <motion.span
                 key={subtotal}
                 initial={shouldReduceMotion ? undefined : { opacity: 0.6 }}
@@ -50,7 +52,7 @@ export function CartDrawer() {
               </motion.span>
             </div>
             <Button variant="primary" className="w-full" onClick={handleCheckout}>
-              Proceed to Checkout
+              {t('cart.checkout')}
             </Button>
           </div>
         ) : undefined
@@ -59,11 +61,10 @@ export function CartDrawer() {
       {items.length === 0 ? (
         <div className="py-12 space-y-5">
           <Body>
-            Your basket is currently empty. Browse certified seeds, nutrients,
-            and equipment in the marketplace.
+            {t('cart.emptyMessage')}
           </Body>
           <Button variant="secondary" to="/marketplace" onClick={closeDrawer}>
-            Browse Marketplace
+            {t('cart.browseMarketplace')}
           </Button>
         </div>
       ) : (
