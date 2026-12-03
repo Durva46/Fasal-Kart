@@ -267,7 +267,7 @@ export function Weather() {
                       tick={{ fill: '#6B6B66', fontSize: 12 }}
                     />
                     <Tooltip
-                      formatter={(val) => [`${val}%`, 'Rain Probability']}
+                      formatter={(val) => [`${val}%`, t('weather.rainTooltip')]}
                       contentStyle={{
                         backgroundColor: '#F7F4EC',
                         border: '1px solid rgba(18,18,18,0.15)',
