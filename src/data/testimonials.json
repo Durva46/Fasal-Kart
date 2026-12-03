@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Ramesh Kulkarni",
+    "village": "Niphad, Nashik",
+    "state": "Maharashtra",
+    "crop": "Onion & Grapes",
+    "rating": 5,
+    "quote": "Checking Lasalgaon mandi rates every morning on FasalKart helped me hold my onion stock for 4 days and earn ₹18,500 extra per trolley.",
+    "avatar": "https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?auto=format&fit=crop&w=240&q=80",
+    "initials": "RK"
+  },
+  {
+    "id": 2,
+    "name": "Sunita Patidar",
+    "village": "Ichhawar, Sehore",
+    "state": "Madhya Pradesh",
+    "crop": "Sharbati Wheat & Soybean",
+    "rating": 5,
+    "quote": "The certified JS-9560 soybean seeds arrived right at our village doorstep before the first monsoon shower. Germination was over 93%!",
+    "avatar": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=240&q=80",
+    "initials": "SP"
+  },
+  {
+    "id": 3,
+    "name": "Harpreet Singh Gill",
+    "village": "Khanna, Ludhiana",
+    "state": "Punjab",
+    "crop": "Basmati Paddy & Wheat",
+    "rating": 5,
+    "quote": "Selling directly to verified bulk buyers without mandi commission saved us 6% on our harvest. Bank payout arrived within 24 hours.",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=80",
+    "initials": "HS"
+  },
+  {
+    "id": 4,
+    "name": "Kishanbhai Solanki",
+    "village": "Gondal, Rajkot",
+    "state": "Gujarat",
+    "crop": "Cotton & Groundnut",
+    "rating": 5,
+    "quote": "The rain alerts in Gujarati saved my cotton picking twice this season, and the solar sprayer kit works effortlessly all day.",
+    "avatar": "https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=240&q=80",
+    "initials": "KS"
+  }
+]

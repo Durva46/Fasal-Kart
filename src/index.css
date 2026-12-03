@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+    background-color: #FFF8E7;
+    color: #5D4037;
+    scrollbar-width: thin;
+    scrollbar-color: #4CAF50 #F7EED7;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #4CAF50;
+    outline-offset: 2px;
+  }
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7EED7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #4CAF50 0%, #1B5E20 100%);
+  border-radius: 9999px;
+  border: 2px solid #F7EED7;
+  transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #388E3C 0%, #144918 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle organic grain overlay utility */
+.bg-grain {
+  background-image:
+    radial-gradient(rgba(93, 64, 55, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(27, 94, 32, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}

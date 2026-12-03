@@ -1,0 +1,206 @@
+[
+  {
+    "id": "wheat-rabi",
+    "crop": "Wheat (HD-2967)",
+    "season": "Rabi",
+    "duration": "135–145 Days",
+    "idealPh": "6.5 – 7.5",
+    "waterNeed": "4–5 Irrigations",
+    "expectedYield": "20–24 qtl / acre",
+    "stages": [
+      {
+        "stage": "Sowing",
+        "window": "Days 1 – 15 (Nov)",
+        "headline": "Seed Treatment & Line Sowing",
+        "summary": "Use 40 kg/acre certified seed treated with Trichoderma or Carboxin before sowing at 5 cm depth.",
+        "tips": [
+          "Maintain 20–22 cm row-to-row spacing with a zero-till seed drill.",
+          "Ensure good pre-sowing soil moisture (Palewa) for 90%+ germination."
+        ]
+      },
+      {
+        "stage": "Irrigation",
+        "window": "Days 21 – 85",
+        "headline": "Critical CRI & Flowering Watering",
+        "summary": "Never miss the Crown Root Initiation (CRI) irrigation at Day 21, followed by tillering and milking stages.",
+        "tips": [
+          "Day 21 (CRI), Day 45 (Tillering), Day 65 (Booting), Day 95 (Milking).",
+          "Avoid waterlogging; drain excess rainwater within 24 hours."
+        ]
+      },
+      {
+        "stage": "Fertilizer",
+        "window": "Days 1 – 50",
+        "headline": "Balanced NPK + Zinc Dose",
+        "summary": "Apply full Phosphorus & Potash at sowing and split Nitrogen (Neem-Coated Urea) after first & second irrigation.",
+        "tips": [
+          "Basal dose: 50 kg DAP + 25 kg MOP + 10 kg Zinc Sulphate per acre.",
+          "Top dress 45 kg Urea at CRI (Day 22) and 45 kg at Day 45."
+        ]
+      },
+      {
+        "stage": "Harvest",
+        "window": "Days 135 – 145 (Mar–Apr)",
+        "headline": "Golden Grain Maturity & Safe Storage",
+        "summary": "Harvest when straw turns golden yellow and grains crack cleanly under teeth (below 14% moisture).",
+        "tips": [
+          "Sun-dry threshed wheat on a 200 GSM tarpaulin to <12% moisture.",
+          "Store in clean neem-leaf-lined or hermetic bags off the floor."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "soybean-kharif",
+    "crop": "Soybean (JS-9560)",
+    "season": "Kharif",
+    "duration": "90–100 Days",
+    "idealPh": "6.0 – 7.0",
+    "waterNeed": "Rainfed + 1–2 Protective",
+    "expectedYield": "9–12 qtl / acre",
+    "stages": [
+      {
+        "stage": "Sowing",
+        "window": "Days 1 – 12 (Late Jun–Jul)",
+        "headline": "Rhizobium Inoculation & Ridge Sowing",
+        "summary": "Sow 30 kg/acre after receiving 75–100 mm monsoon rain using ridge-and-furrow beds.",
+        "tips": [
+          "Treat seeds with Rhizobium + PSB culture for natural nitrogen fixation.",
+          "Keep sowing depth shallow at 3–4 cm for quick emergence."
+        ]
+      },
+      {
+        "stage": "Irrigation",
+        "window": "Days 35 – 75",
+        "headline": "Pod-Filling Moisture Protection",
+        "summary": "Ensure drainage during heavy July rains and give 1 protective irrigation if a 15-day dry spell hits pod filling.",
+        "tips": [
+          "Ridge-furrow layout saves crops during both excess rain and drought.",
+          "Sprinkler irrigation works best during flowering if rains pause."
+        ]
+      },
+      {
+        "stage": "Fertilizer",
+        "window": "Days 1 – 30",
+        "headline": "Sulphur-Rich Basal Nutrition",
+        "summary": "Soybean being an oilseed pulse responds strongly to Phosphorus, Sulphur, and Boron.",
+        "tips": [
+          "Apply 50 kg SSP + 20 kg DAP + 10 kg Bentonite Sulphur at sowing.",
+          "Spray 19:19:19 + Chelated Boron at flowering initiation (Day 32)."
+        ]
+      },
+      {
+        "stage": "Harvest",
+        "window": "Days 90 – 100 (Sep–Oct)",
+        "headline": "Pod Color Change & Low-RPM Threshing",
+        "summary": "Harvest promptly when 85–90% pods turn brown/golden to prevent shattering losses.",
+        "tips": [
+          "Thresh at gentle 350–400 RPM to avoid seed coat splitting.",
+          "Dry pods to 10–11% moisture before bringing to Indore/Latur mandi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "onion-kharif",
+    "crop": "Red Onion (N-53)",
+    "season": "Kharif",
+    "duration": "110–125 Days",
+    "idealPh": "6.0 – 7.2",
+    "waterNeed": "Drip / Light Frequent",
+    "expectedYield": "100–130 qtl / acre",
+    "stages": [
+      {
+        "stage": "Sowing",
+        "window": "Nursery + Transplanting",
+        "headline": "Raised Nursery Beds & Root Dip",
+        "summary": "Transplant 45-day healthy seedlings on raised broad beds (BBF) with 15 × 10 cm spacing.",
+        "tips": [
+          "Trim top 1/3rd shoot tip and dip roots in Trichoderma solution.",
+          "Raised beds prevent purple blotch during monsoon humidity."
+        ]
+      },
+      {
+        "stage": "Irrigation",
+        "window": "Days 1 – 95",
+        "headline": "Light Drip Cycles & Early Stop",
+        "summary": "Maintain even moisture through bulb initiation, then stop watering 15 days before harvest.",
+        "tips": [
+          "Run drip every 2–3 days rather than heavy flood irrigation.",
+          "Stopping irrigation at neck-fall stage improves bulb storage life."
+        ]
+      },
+      {
+        "stage": "Fertilizer",
+        "window": "Days 1 – 60",
+        "headline": "Vermicompost + Sulphur Bulb Boost",
+        "summary": "Combine organic vermicompost with Sulphur and Potash for tight, glossy red bulbs.",
+        "tips": [
+          "Mix 2 tonnes enriched vermicompost per acre during bed preparation.",
+          "Apply 19:19:19 at Day 20 and 0:0:50 + Sulphur during bulb swelling (Day 50)."
+        ]
+      },
+      {
+        "stage": "Harvest",
+        "window": "Days 110 – 125",
+        "headline": "Neck-Fall Curing & Shade Grading",
+        "summary": "Pull bulbs when 50% of green tops bend over naturally; cure in shade with foliage intact for 7 days.",
+        "tips": [
+          "Cut dried tops 2.5 cm above the bulb neck to seal out rot fungi.",
+          "Grade small, medium, and bold bulbs before taking to Lasalgaon APMC."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tomato-zaid",
+    "crop": "Hybrid Tomato (Arka Rakshak)",
+    "season": "Zaid",
+    "duration": "115–130 Days",
+    "idealPh": "6.0 – 7.0",
+    "waterNeed": "Drip + Silver Mulch",
+    "expectedYield": "180–220 qtl / acre",
+    "stages": [
+      {
+        "stage": "Sowing",
+        "window": "Days 1 – 25",
+        "headline": "Pro-Tray Nursery & Mulch Transplanting",
+        "summary": "Raise virus-free seedlings in insect-proof net houses and transplant onto silver-black mulch beds.",
+        "tips": [
+          "Install 20 yellow/blue sticky traps per acre right after transplanting.",
+          "Provide bamboo staking from Day 25 to keep fruit off warm soil."
+        ]
+      },
+      {
+        "stage": "Irrigation",
+        "window": "Days 1 – 115",
+        "headline": "Consistent Drip to Prevent Fruit Cracking",
+        "summary": "Deliver steady daily drip irrigation in summer mornings to avoid blossom-end rot and cracking.",
+        "tips": [
+          "Avoid sudden heavy watering after a dry gap.",
+          "Silver mulch lowers root-zone heat and cuts evaporation by 45%."
+        ]
+      },
+      {
+        "stage": "Fertilizer",
+        "window": "Days 15 – 90",
+        "headline": "Calcium + Boron + Potassium Fertigation",
+        "summary": "Weekly water-soluble fertigation keeps picking flushes heavy through summer.",
+        "tips": [
+          "Spray Calcium Nitrate + Boron during flowering for firm fruit skin.",
+          "Use Seaweed bio-stimulant every 15 days for heat-stress recovery."
+        ]
+      },
+      {
+        "stage": "Harvest",
+        "window": "Days 65 – 125",
+        "headline": "Breaker-Stage Morning Picking",
+        "summary": "Pick fruits early morning at breaker/pink stage for distant mandis and full red for local markets.",
+        "tips": [
+          "Pack in ventilated 20 kg plastic crates lined with clean paper.",
+          "Keep crates in cool shade immediately after picking."
+        ]
+      }
+    ]
+  }
+]

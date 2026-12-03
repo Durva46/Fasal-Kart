@@ -1,0 +1,155 @@
+[
+  {
+    "id": "nashik",
+    "region": "Nashik, Maharashtra",
+    "current": {
+      "temp": 28,
+      "feelsLike": 30,
+      "condition": "partly-rain",
+      "label": "Sun & Light Showers",
+      "humidity": 68,
+      "wind": "14 km/h",
+      "rainChance": 45,
+      "soilMoisture": "Optimal (64%)"
+    },
+    "rainAlert": {
+      "active": true,
+      "title": "Moderate Rainfall Alert (Thu – Fri)",
+      "message": "18–25 mm rainfall expected Thursday afternoon through Friday morning. Pause foliar spraying and clear field drainage bunds.",
+      "window": "Next 48 Hours"
+    },
+    "forecast": [
+      { "day": "Today", "date": "03 Dec", "condition": "partly-rain", "label": "Light Shower", "high": 29, "low": 19, "rainChance": 45, "wind": "14 km/h" },
+      { "day": "Thu", "date": "04 Dec", "condition": "rain", "label": "Rain", "high": 26, "low": 18, "rainChance": 85, "wind": "20 km/h" },
+      { "day": "Fri", "date": "05 Dec", "condition": "rain", "label": "Showers", "high": 27, "low": 18, "rainChance": 70, "wind": "16 km/h" },
+      { "day": "Sat", "date": "06 Dec", "condition": "cloudy", "label": "Cloudy", "high": 29, "low": 17, "rainChance": 25, "wind": "11 km/h" },
+      { "day": "Sun", "date": "07 Dec", "condition": "sunny", "label": "Clear Sun", "high": 31, "low": 17, "rainChance": 5, "wind": "9 km/h" },
+      { "day": "Mon", "date": "08 Dec", "condition": "sunny", "label": "Sunny", "high": 32, "low": 18, "rainChance": 5, "wind": "10 km/h" },
+      { "day": "Tue", "date": "09 Dec", "condition": "partly-rain", "label": "Partly Cloudy", "high": 30, "low": 18, "rainChance": 20, "wind": "12 km/h" }
+    ],
+    "farmingTips": [
+      {
+        "category": "Spraying Window",
+        "status": "Caution",
+        "tip": "Delay fungicide/pesticide spraying until Saturday morning when wind drops below 12 km/h and rain clears."
+      },
+      {
+        "category": "Irrigation",
+        "status": "Good",
+        "tip": "Skip scheduled drip irrigation on Thursday & Friday—natural rainfall will meet crop moisture needs."
+      },
+      {
+        "category": "Harvest & Drying",
+        "status": "Avoid",
+        "tip": "Keep harvested onion bulbs and threshed grains covered under 200 GSM waterproof tarpaulins."
+      },
+      {
+        "category": "Soil & Drainage",
+        "status": "Good",
+        "tip": "Open surface drainage channels in tomato and grape plots before Thursday noon to avoid root stagnation."
+      }
+    ]
+  },
+  {
+    "id": "indore",
+    "region": "Indore, Madhya Pradesh",
+    "current": {
+      "temp": 30,
+      "feelsLike": 31,
+      "condition": "sunny",
+      "label": "Clear Morning Sun",
+      "humidity": 44,
+      "wind": "10 km/h",
+      "rainChance": 10,
+      "soilMoisture": "Moderate (51%)"
+    },
+    "rainAlert": {
+      "active": false,
+      "title": "Favourable Dry Field Window",
+      "message": "Clear skies expected for the next 5 days—ideal for Rabi sowing, grain sun-drying, and fertilizer top dressing.",
+      "window": "Next 5 Days"
+    },
+    "forecast": [
+      { "day": "Today", "date": "03 Dec", "condition": "sunny", "label": "Sunny", "high": 30, "low": 16, "rainChance": 10, "wind": "10 km/h" },
+      { "day": "Thu", "date": "04 Dec", "condition": "sunny", "label": "Clear Sun", "high": 31, "low": 16, "rainChance": 5, "wind": "9 km/h" },
+      { "day": "Fri", "date": "05 Dec", "condition": "cloudy", "label": "Mild Clouds", "high": 29, "low": 15, "rainChance": 15, "wind": "11 km/h" },
+      { "day": "Sat", "date": "06 Dec", "condition": "sunny", "label": "Sunny", "high": 30, "low": 15, "rainChance": 5, "wind": "8 km/h" },
+      { "day": "Sun", "date": "07 Dec", "condition": "sunny", "label": "Clear Sun", "high": 31, "low": 16, "rainChance": 5, "wind": "9 km/h" },
+      { "day": "Mon", "date": "08 Dec", "condition": "partly-rain", "label": "Light Breeze", "high": 28, "low": 16, "rainChance": 25, "wind": "14 km/h" },
+      { "day": "Tue", "date": "09 Dec", "condition": "sunny", "label": "Sunny", "high": 29, "low": 15, "rainChance": 10, "wind": "10 km/h" }
+    ],
+    "farmingTips": [
+      {
+        "category": "Spraying Window",
+        "status": "Good",
+        "tip": "Calm morning winds (8–10 km/h) make 7 AM – 10 AM ideal for micronutrient foliar spray."
+      },
+      {
+        "category": "Irrigation",
+        "status": "Good",
+        "tip": "Apply light crown-root initiation irrigation for young wheat plots over the weekend."
+      },
+      {
+        "category": "Harvest & Drying",
+        "status": "Good",
+        "tip": "Excellent low-humidity sunshine for sun-drying soybean and chickpea seeds down to 10% moisture."
+      },
+      {
+        "category": "Soil & Nutrition",
+        "status": "Good",
+        "tip": "Broadcast neem-coated urea ahead of light evening irrigation for maximum nitrogen uptake."
+      }
+    ]
+  },
+  {
+    "id": "ludhiana",
+    "region": "Ludhiana, Punjab",
+    "current": {
+      "temp": 23,
+      "feelsLike": 23,
+      "condition": "cloudy",
+      "label": "Cool & Partly Cloudy",
+      "humidity": 61,
+      "wind": "12 km/h",
+      "rainChance": 25,
+      "soilMoisture": "Good (58%)"
+    },
+    "rainAlert": {
+      "active": true,
+      "title": "Light Winter Shower Watch (Sunday)",
+      "message": "Light passing showers (8–12 mm) likely on Sunday night—beneficial for Rabi wheat tillering; avoid heavy irrigation.",
+      "window": "Sunday Night"
+    },
+    "forecast": [
+      { "day": "Today", "date": "03 Dec", "condition": "cloudy", "label": "Cloudy", "high": 23, "low": 11, "rainChance": 25, "wind": "12 km/h" },
+      { "day": "Thu", "date": "04 Dec", "condition": "sunny", "label": "Pleasant Sun", "high": 24, "low": 10, "rainChance": 10, "wind": "9 km/h" },
+      { "day": "Fri", "date": "05 Dec", "condition": "sunny", "label": "Clear", "high": 25, "low": 10, "rainChance": 5, "wind": "8 km/h" },
+      { "day": "Sat", "date": "06 Dec", "condition": "cloudy", "label": "Hazy Cloud", "high": 22, "low": 11, "rainChance": 30, "wind": "13 km/h" },
+      { "day": "Sun", "date": "07 Dec", "condition": "rain", "label": "Light Rain", "high": 20, "low": 12, "rainChance": 75, "wind": "17 km/h" },
+      { "day": "Mon", "date": "08 Dec", "condition": "partly-rain", "label": "Clearing", "high": 21, "low": 10, "rainChance": 30, "wind": "12 km/h" },
+      { "day": "Tue", "date": "09 Dec", "condition": "sunny", "label": "Bright Sun", "high": 23, "low": 9, "rainChance": 5, "wind": "9 km/h" }
+    ],
+    "farmingTips": [
+      {
+        "category": "Wheat Tillering",
+        "status": "Good",
+        "tip": "Cool 10–24°C temperatures boost vigorous wheat tillering and root establishment."
+      },
+      {
+        "category": "Irrigation",
+        "status": "Caution",
+        "tip": "Hold off on second flood irrigation until Monday after Sunday's expected rain passes."
+      },
+      {
+        "category": "Weed Control",
+        "status": "Good",
+        "tip": "Apply post-emergence weedicide on Thursday or Friday afternoon on dry foliage."
+      },
+      {
+        "category": "Frost Watch",
+        "status": "Good",
+        "tip": "Night minimums stay safely above 9°C; no frost risk for mustard or potato this week."
+      }
+    ]
+  }
+]

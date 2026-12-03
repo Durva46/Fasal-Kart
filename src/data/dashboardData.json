@@ -1,0 +1,114 @@
+{
+  "earningsHistory": [
+    { "month": "Jul", "earnings": 24500, "inputs": 4200 },
+    { "month": "Aug", "earnings": 31200, "inputs": 3800 },
+    { "month": "Sep", "earnings": 28900, "inputs": 5100 },
+    { "month": "Oct", "earnings": 46800, "inputs": 4600 },
+    { "month": "Nov", "earnings": 53100, "inputs": 3900 },
+    { "month": "Dec", "earnings": 62400, "inputs": 4400 }
+  ],
+  "recentOrders": [
+    {
+      "id": "ORD-8421",
+      "item": "Red Onion (N-53) · 18 qtl",
+      "party": "Sahyadri Fresh Mart, Pune",
+      "type": "Crop Sale",
+      "amount": 40320,
+      "date": "02 Dec 2026",
+      "status": "Payout Sent"
+    },
+    {
+      "id": "ORD-8394",
+      "item": "HD-2967 Wheat Seeds · 3 Bags",
+      "party": "KisanBeej Gold FPO",
+      "type": "Input Buy",
+      "amount": 4350,
+      "date": "29 Nov 2026",
+      "status": "Delivered"
+    },
+    {
+      "id": "ORD-8367",
+      "item": "JS-9560 Soybean · 12 qtl",
+      "party": "Malwa Agro Mills, Indore",
+      "type": "Crop Sale",
+      "amount": 55440,
+      "date": "25 Nov 2026",
+      "status": "Payout Sent"
+    },
+    {
+      "id": "ORD-8312",
+      "item": "16L Solar Sprayer · 1 Unit",
+      "party": "AgriMitra Pro",
+      "type": "Input Buy",
+      "amount": 3299,
+      "date": "18 Nov 2026",
+      "status": "In Transit"
+    }
+  ],
+  "listedCrops": [
+    {
+      "id": "LOT-48102",
+      "crop": "Red Onion (N-53)",
+      "quantity": "25 Quintals",
+      "price": 2240,
+      "bids": 4,
+      "location": "Niphad, Nashik",
+      "status": "Active Bids",
+      "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "LOT-47955",
+      "crop": "Sharbati Wheat",
+      "quantity": "40 Quintals",
+      "price": 2740,
+      "bids": 7,
+      "location": "Sehore, MP",
+      "status": "Top Offer",
+      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "LOT-47819",
+      "crop": "Hybrid Tomato",
+      "quantity": "14 Quintals",
+      "price": 1940,
+      "bids": 2,
+      "location": "Narayangaon, Pune",
+      "status": "Verified",
+      "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "title": "New Bid on Red Onion (₹2,280/qtl)",
+      "detail": "Pune Fresh Mart offered ₹40/qtl above modal rate for your 25 qtl lot.",
+      "time": "12 mins ago",
+      "unread": true,
+      "tone": "green"
+    },
+    {
+      "id": "notif-2",
+      "title": "₹40,320 Payout Credited via UPI",
+      "detail": "Settlement for Order #ORD-8421 arrived in your linked bank account.",
+      "time": "3 hours ago",
+      "unread": true,
+      "tone": "gold"
+    },
+    {
+      "id": "notif-3",
+      "title": "Moderate Rain Alert (Thu – Fri)",
+      "detail": "18–25 mm rain expected in Nashik; hold foliar spraying until Saturday.",
+      "time": "Yesterday",
+      "unread": false,
+      "tone": "soil"
+    },
+    {
+      "id": "notif-4",
+      "title": "Lasalgaon Onion Rate Up +6.4%",
+      "detail": "Modal prices climbed to ₹2,240/qtl today across APMC auctions.",
+      "time": "2 days ago",
+      "unread": false,
+      "tone": "green"
+    }
+  ]
+}
