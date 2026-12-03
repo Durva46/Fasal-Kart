@@ -1,0 +1,52 @@
+[
+  {
+    "id": "seed-hd2967",
+    "category": "Certified Seeds",
+    "name": "HD-2967 Certified Wheat Seed",
+    "price": 1450,
+    "unit": "40 kg bag",
+    "origin": "Karnal Beej Cooperative",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=1100&q=85",
+    "imageAlt": "Certified golden wheat grain harvest"
+  },
+  {
+    "id": "fert-neem-bio",
+    "category": "Soil Nutrition",
+    "name": "Cold-Pressed Neem Bio-Fertilizer",
+    "price": 520,
+    "unit": "25 kg bag",
+    "origin": "Dharti Soil Works, Nagpur",
+    "image": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1100&q=85",
+    "imageAlt": "Rich organic soil and seedlings in natural light"
+  },
+  {
+    "id": "equip-drip-kit",
+    "category": "Irrigation",
+    "name": "One-Acre Inline Drip Irrigation Kit",
+    "price": 6850,
+    "unit": "Complete kit",
+    "origin": "Jalgaon Hydro Works",
+    "image": "https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=1100&q=85",
+    "imageAlt": "Precision irrigated crop rows at sunrise"
+  },
+  {
+    "id": "seed-n53-onion",
+    "category": "Horticulture",
+    "name": "Nashik N-53 Red Onion Seed",
+    "price": 890,
+    "unit": "500 g tin",
+    "origin": "Niphad Seed Guild, Nashik",
+    "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=1100&q=85",
+    "imageAlt": "Freshly harvested red onions in burlap"
+  },
+  {
+    "id": "equip-solar-sprayer",
+    "category": "Equipment",
+    "name": "16L Lithium-Solar Knapsack Sprayer",
+    "price": 3299,
+    "unit": "1 unit",
+    "origin": "AgriMitra Engineering, Ahmedabad",
+    "image": "https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1100&q=85",
+    "imageAlt": "Agricultural field equipment in morning mist"
+  }
+]

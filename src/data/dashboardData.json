@@ -10,105 +10,97 @@
   "recentOrders": [
     {
       "id": "ORD-8421",
-      "item": "Red Onion (N-53) · 18 qtl",
-      "party": "Sahyadri Fresh Mart, Pune",
-      "type": "Crop Sale",
+      "item": "Red Onion N-53 · 18 qtl",
+      "counterparty": "Sahyadri Fresh Mart, Pune",
       "amount": 40320,
       "date": "02 Dec 2026",
-      "status": "Payout Sent"
+      "status": "Settled"
     },
     {
       "id": "ORD-8394",
-      "item": "HD-2967 Wheat Seeds · 3 Bags",
-      "party": "KisanBeej Gold FPO",
-      "type": "Input Buy",
+      "item": "HD-2967 Wheat Seed · 3 Bags",
+      "counterparty": "Karnal Beej Cooperative",
       "amount": 4350,
       "date": "29 Nov 2026",
       "status": "Delivered"
     },
     {
       "id": "ORD-8367",
-      "item": "JS-9560 Soybean · 12 qtl",
-      "party": "Malwa Agro Mills, Indore",
-      "type": "Crop Sale",
+      "item": "Soybean JS-9560 · 12 qtl",
+      "counterparty": "Malwa Agro Mills, Indore",
       "amount": 55440,
       "date": "25 Nov 2026",
-      "status": "Payout Sent"
+      "status": "Settled"
     },
     {
       "id": "ORD-8312",
-      "item": "16L Solar Sprayer · 1 Unit",
-      "party": "AgriMitra Pro",
-      "type": "Input Buy",
+      "item": "16L Solar Knapsack Sprayer",
+      "counterparty": "AgriMitra Engineering",
       "amount": 3299,
       "date": "18 Nov 2026",
       "status": "In Transit"
     }
   ],
-  "listedCrops": [
+  "activeListings": [
     {
       "id": "LOT-48102",
       "crop": "Red Onion (N-53)",
       "quantity": "25 Quintals",
-      "price": 2240,
+      "rate": 2240,
       "bids": 4,
       "location": "Niphad, Nashik",
       "status": "Active Bids",
-      "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=600&q=80"
+      "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "LOT-47955",
       "crop": "Sharbati Wheat",
       "quantity": "40 Quintals",
-      "price": 2740,
+      "rate": 2740,
       "bids": 7,
-      "location": "Sehore, MP",
-      "status": "Top Offer",
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=600&q=80"
+      "location": "Sehore, Madhya Pradesh",
+      "status": "Leading Offer",
+      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "LOT-47819",
       "crop": "Hybrid Tomato",
       "quantity": "14 Quintals",
-      "price": 1940,
+      "rate": 1940,
       "bids": 2,
       "location": "Narayangaon, Pune",
       "status": "Verified",
-      "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=600&q=80"
+      "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=800&q=80"
     }
   ],
   "notifications": [
     {
-      "id": "notif-1",
-      "title": "New Bid on Red Onion (₹2,280/qtl)",
-      "detail": "Pune Fresh Mart offered ₹40/qtl above modal rate for your 25 qtl lot.",
+      "id": "n-1",
+      "title": "New Bid on Red Onion (₹2,280 / qtl)",
+      "detail": "Pune Fresh Mart offered ₹40/qtl above Lasalgaon modal rate for your 25 qtl lot.",
       "time": "12 mins ago",
-      "unread": true,
-      "tone": "green"
+      "unread": true
     },
     {
-      "id": "notif-2",
-      "title": "₹40,320 Payout Credited via UPI",
-      "detail": "Settlement for Order #ORD-8421 arrived in your linked bank account.",
+      "id": "n-2",
+      "title": "₹40,320 Settled via IMPS",
+      "detail": "Proceeds for Order #ORD-8421 credited to your linked bank account.",
       "time": "3 hours ago",
-      "unread": true,
-      "tone": "gold"
+      "unread": true
     },
     {
-      "id": "notif-3",
-      "title": "Moderate Rain Alert (Thu – Fri)",
-      "detail": "18–25 mm rain expected in Nashik; hold foliar spraying until Saturday.",
+      "id": "n-3",
+      "title": "Rainfall Advisory (Thu – Fri)",
+      "detail": "18–24 mm showers expected across Nashik; delay foliar sprays until Saturday.",
       "time": "Yesterday",
-      "unread": false,
-      "tone": "soil"
+      "unread": false
     },
     {
-      "id": "notif-4",
-      "title": "Lasalgaon Onion Rate Up +6.4%",
-      "detail": "Modal prices climbed to ₹2,240/qtl today across APMC auctions.",
+      "id": "n-4",
+      "title": "Lasalgaon Onion Benchmark +6.4%",
+      "detail": "Modal rate reached ₹2,240/qtl in today's morning auction session.",
       "time": "2 days ago",
-      "unread": false,
-      "tone": "green"
+      "unread": false
     }
   ]
 }

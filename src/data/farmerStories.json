@@ -1,0 +1,29 @@
+[
+  {
+    "id": "story-1",
+    "name": "Ramesh Kulkarni",
+    "location": "Niphad, Nashik · Maharashtra",
+    "crop": "Red Onion & Table Grapes · 8 Acres",
+    "quote": "Watching Lasalgaon auction spreads alongside regional weather windows let us time our curing and dispatch—adding eighteen thousand rupees per trolley without a broker.",
+    "portrait": "https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?auto=format&fit=crop&w=900&q=85",
+    "portraitAlt": "Portrait of farmer Ramesh Kulkarni in his Nashik field"
+  },
+  {
+    "id": "story-2",
+    "name": "Sunita Patidar",
+    "location": "Ichhawar, Sehore · Madhya Pradesh",
+    "crop": "Sharbati Wheat & Soybean · 11 Acres",
+    "quote": "Every seed bag arrives sealed with batch germination records. Knowing exactly when institutional mills are bidding gives our household quiet financial certainty.",
+    "portrait": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=900&q=85",
+    "portraitAlt": "Portrait of farmer Sunita Patidar from Sehore"
+  },
+  {
+    "id": "story-3",
+    "name": "Harpreet Singh Gill",
+    "location": "Khanna, Ludhiana · Punjab",
+    "crop": "Basmati 1121 & Wheat · 16 Acres",
+    "quote": "Direct weighbridge settlement in twenty-four hours changed how we plan our Rabi inputs. There is no chasing slips and no hidden mandi deduction.",
+    "portrait": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85",
+    "portraitAlt": "Portrait of farmer Harpreet Singh Gill from Ludhiana"
+  }
+]

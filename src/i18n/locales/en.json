@@ -1,59 +1,55 @@
 {
   "nav": {
-    "home": "Home",
     "marketplace": "Marketplace",
-    "mandiRates": "Mandi Rates",
+    "marketPrices": "Market Prices",
     "weather": "Weather",
     "advisory": "Advisory",
+    "about": "About",
+    "signIn": "Sign in",
     "dashboard": "Dashboard",
-    "login": "Login",
-    "profile": "Profile",
     "cart": "Cart",
-    "tagline": "Seed to Harvest, Direct & Fair",
-    "skipToContent": "Skip to main content"
+    "skipToContent": "Skip to content"
   },
   "hero": {
-    "eyebrow": "India's Direct Agri-Marketplace",
-    "word1": "Grow",
-    "word2": "Smarter.",
-    "word3": "Sell",
-    "word4": "Better.",
-    "subtitle": "Order certified seeds, fertilizers, and farm tools at honest prices, track live APMC mandi rates, and sell your harvest directly with zero middlemen.",
-    "shopInputs": "Shop Inputs",
-    "sellCrop": "Sell Your Crop",
+    "line1": "Grow with confidence.",
+    "line2": "Sell with certainty.",
+    "subtitle": "A digital marketplace and agronomy ledger built for Indian growers—bringing transparent APMC pricing, verified inputs, and direct institutional settlement into one quiet workspace.",
+    "exploreCta": "Explore the Marketplace",
+    "listCta": "List Your Produce",
     "farmers": "Farmers",
     "products": "Products",
-    "mandis": "Mandis",
-    "explore": "Explore FasalKart"
+    "marketsCovered": "Markets covered",
+    "scroll": "Scroll"
   },
   "home": {
-    "offerEyebrow": "What We Offer",
-    "offerTitle": "Everything Your Farm Needs, Under One Roof",
-    "offerSubtitle": "From sowing certified seeds to selling your final harvest at fair prices, FasalKart stands beside every Indian farmer.",
-    "howEyebrow": "How It Works",
-    "howTitle": "Simple 3-Step Journey From Field to Profit",
-    "featuredEyebrow": "Featured Inputs",
-    "featuredTitle": "Farmer-Trusted Seeds, Bio-Care & Tools",
-    "mandiLive": "Live Mandi Ticker",
-    "mandiTitle": "Today's Modal Crop Rates (₹ / Quintal)",
-    "weatherEyebrow": "Hyperlocal Weather",
-    "weatherTitle": "Plan Spraying, Irrigation & Harvesting With Confidence",
-    "testimonialsEyebrow": "Kisan Voices",
-    "testimonialsTitle": "Trusted by Progressive Farmers Across India",
-    "ctaBadge": "Free for All Farmers · Zero Middlemen",
-    "ctaTitle": "Ready for a Better, More Profitable Harvest?",
-    "ctaButton": "Get Started",
-    "ctaSecondary": "Check Today's Mandi Rates"
+    "premiseLabel": "01 · The Premise",
+    "premiseText": "Agriculture deserves the same clarity as modern finance. FasalKart replaces guesswork with verified seed provenance, transparent mandi spreads, and direct settlement for India’s growers.",
+    "pillarsLabel": "02 · Platform Pillars",
+    "pillarsTitle": "Four connected layers from seed to settlement.",
+    "featuredLabel": "03 · Featured Inputs",
+    "featuredTitle": "Curated essentials for the season.",
+    "featuredCta": "View All Marketplace Inputs",
+    "pricesLabel": "04 · Market Prices",
+    "pricesTitle": "Modal APMC benchmarks across major mandis.",
+    "pricesCta": "View Full Price Ledger",
+    "storiesLabel": "05 · Grower Voices",
+    "closingLabel": "06 · Begin Today",
+    "closingTitle": "Cultivate certainty.",
+    "closingBody": "Join India’s growing network of farmers trading inputs and verified harvest lots with institutional clarity."
   },
-  "marketplace": {
-    "eyebrow": "Kisan Input Bazaar",
-    "title": "Quality Seeds, Fertilizers & Farm Gear",
-    "searchPlaceholder": "Search wheat seeds, neem oil, sprayers, seller...",
-    "addToCart": "Add to Cart",
-    "added": "Added!",
-    "filters": "Filters"
+  "pages": {
+    "marketplace": "Marketplace",
+    "marketPrices": "Market Prices",
+    "weather": "Weather",
+    "advisory": "Crop Advisory",
+    "sellProduce": "List Your Produce",
+    "about": "About FasalKart"
   },
-  "loader": {
-    "loading": "Growing your Kisan Bazaar..."
+  "footer": {
+    "tagline": "Digital infrastructure for Indian agriculture—connecting regional mandis, certified inputs, and seasonal agronomy.",
+    "newsletterLabel": "Weekly Mandi Dispatch",
+    "emailPlaceholder": "Enter your email address",
+    "subscribe": "Subscribe",
+    "subscribed": "Subscribed to weekly mandi and weather dispatches."
   }
 }

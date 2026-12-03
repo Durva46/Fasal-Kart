@@ -1,57 +1,27 @@
-# FasalKart 🌱
+# FasalKart
 
-**Grow Smarter. Sell Better.**  
-FasalKart is a frontend-only prototype of a modern, farmer-friendly Indian agri-marketplace built with React, Vite, Tailwind CSS, Framer Motion, Recharts, Lucide Icons, and `react-i18next`. All data is served from local mock JSON files with `localStorage` persistence for cart, language preference, and demo authentication.
-
----
-
-## ✨ Key Features
-
-- **Home Page Motion Experience**:
-  - Dawn-to-day gradient sky, rising animated SVG sun, drifting clouds, floating leaves, and 60fps mouse/scroll parallax hills with a moving SVG tractor.
-  - Word-by-word headline reveal, animated stat counters (`10,000+ Farmers`, `500+ Products`, `50+ Mandis`), and scroll-down indicator.
-  - 7 scroll-animated sections: *What We Offer* (3D tilt cards), *How It Works* (scroll-drawn timeline), *Featured Products* (drag & snap carousel), *Live Mandi Ticker* (auto-scrolling marquee), *Weather Preview* (interactive animated sun/rain SVG), *Kisan Testimonials* slider, and final *CTA Banner*.
-- **Marketplace (`/marketplace`)**:
-  - 24 mock products across **Seeds**, **Fertilizers**, **Pesticides**, **Tools**, and **Equipment**.
-  - Animated category chips, instant search, sort dropdown (`popularity`, `price`, `rating`), desktop filter sidebar + mobile bottom-sheet filters, skeleton loaders, illustrated empty state, and **fly-to-cart** animation.
-- **Product Details (`/product/:id`)**:
-  - 4-image gallery with interactive cursor/tap zoom, quantity selector, **Add to Cart** & **Buy Now**, seller verification card, farmer reviews + review submission form, and related products.
-- **Slide-In Cart Drawer, Checkout & Order Success**:
-  - Persistent `React Context + localStorage` cart, right-side slide-in drawer with free-delivery progress (`₹1,500`), mock Checkout (`/checkout`) supporting **UPI / COD / Card** UI and promo codes (`KISAN10`, `FARM50`), and `/order-success` with a confetti burst and drawn SVG checkmark.
-- **Mandi Rates (`/mandi-rates`)**:
-  - Searchable crop/mandi/state table with Recharts 7-day sparklines and a dynamic **"Best Place to Sell"** highlight.
-- **Agri-Weather (`/weather`)**:
-  - Regional selector, rain alert banner, animated 7-day weather cards, and weather-based farming tips.
-- **Crop Advisory (`/advisory`)**:
-  - Season & crop selector with an animated step-by-step growth timeline (*Sowing → Irrigation → Fertilizer → Harvest*).
-- **Sell Your Crop (`/sell`)**:
-  - Produce listing form with crop quick-chips, live payout calculator, photo upload preview, and animated confirmation.
-- **Mock Auth, Protected Dashboard (`/dashboard`) & Profile (`/profile`)**:
-  - Split-layout `/login` with animated farm illustration, **Farmer / Buyer** role toggle, and Phone + OTP flow (demo OTP: **`1234`**).
-  - Protected Farmer Dashboard with sidebar nav, animated KPI counters, Recharts earnings chart, recent orders table, listed crops, notifications panel, and editable `/profile`.
-- **Polish & Accessibility**:
-  - Multi-language switcher (**English**, **हिंदी**, **मराठी**, **ગુજરાતી**) powered by `react-i18next`.
-  - Lazy-loaded routes (`React.lazy` + `Suspense`) with an animated growing-plant loader, lazy-loaded images, keyboard skip-link, `prefers-reduced-motion` support, and a lost-scarecrow **404** page.
+**Grow with confidence. Sell with certainty.**  
+FasalKart is an editorial digital marketplace and agronomy advisory platform for Indian farmers. Built as a frontend-only prototype backed by mock JSON datasets and `localStorage` persistence, it combines restrained editorial typography (`Fraunces` + `Inter`), high-contrast natural palettes, Lenis smooth scrolling, GSAP ScrollTrigger storytelling, and Framer Motion transitions.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- **Framework**: React 18 + Vite 6 + React Router v6
-- **Styling**: Tailwind CSS (`#1B5E20` deep green, `#4CAF50` fresh green, `#F9A825` harvest gold, `#5D4037` soil brown, `#FFF8E7` cream) + Google Fonts (`Poppins` & `Inter`)
-- **Animations**: Framer Motion
-- **Charts & Icons**: Recharts + Lucide React
-- **Localization**: `i18next` + `react-i18next`
+- **Core**: React 18, TypeScript, Vite 6, React Router v6
+- **Styling**: Tailwind CSS (`#0E2418` Forest 900, `#1F4D36` Forest 700, `#B7C4B0` Sage 300, `#F7F4EC` Ivory 50, `#121212` Ink 900, `#6B6B66` Stone 500, `#B8923E` Ochre 500)
+- **Motion & Smooth Scroll**: GSAP + ScrollTrigger, Lenis, Framer Motion
+- **Data Visualization & Icons**: Recharts, Lucide React (`1.5px` stroke)
+- **Localization**: `i18next` + `react-i18next` (`EN`, `HI`, `MR`, `GU`)
 
 ---
 
-## 🚀 Getting Started
+## Setup & Terminal Commands
 
 ### Prerequisites
 - Node.js `v18+`
 - npm
 
-### Run Locally
+### Local Development
 ```bash
 # 1. Enter project directory
 cd FasalKart
@@ -59,38 +29,70 @@ cd FasalKart
 # 2. Install dependencies
 npm install
 
-# 3. Start development server
+# 3. Start Vite dev server
 npm run dev
 ```
 
-> **Windows PowerShell note:** If `npm` is blocked by execution policy, use `npm.cmd install` and `npm.cmd run dev`.
+> **Windows PowerShell note:** If `npm` is blocked by PowerShell script execution policy, use `npm.cmd install`, `npm.cmd run dev`, and `npm.cmd run build`.
 
-### Production Build & Preview
+### Verification & Production Build
 ```bash
-npm run build
-npm run preview
+npm run typecheck   # Strict TypeScript check (tsc --noEmit)
+npm run build       # Typecheck + Vite production bundle
+npm run preview     # Preview dist/ build locally
 ```
 
 ---
 
-## 🧪 Demo Credentials & Shortcuts
+## Prototype Credentials & Shortcuts
 
-- **Login / Dashboard OTP**: Enter any 10-digit mobile number and OTP **`1234`** (or click **Auto-fill Demo OTP**).
-- **Checkout Coupon Codes**: **`KISAN10`** (10% off) or **`FARM50`** (₹50 off).
+- **Mock Sign-In / Dashboard OTP (`/sign-in`)**: Enter any 10-digit mobile number and OTP **`1234`** (or click **Use demo code (1234)**).
+- **Checkout Promo Code (`/checkout`)**: Enter **`KISAN10`** for a 10% cooperative discount.
+- **Hidden Design System Route**: Visit `/design-system` to inspect color tokens, typography scale, magnetic buttons, form controls, editorial cards, overlays, and scroll-progress hooks.
 
 ---
 
-## 📁 Project Structure
+## Feature & Route Inventory
+
+- **Home (`/`)**:
+  - Full-viewport golden-hour hero with GSAP scroll parallax + subtle zoom-out, line-by-line masked serif reveal, quiet count-up metrics, and animated hairline scroll indicator.
+  - Scroll-scrubbed intro statement, pinned 4-pillar storytelling section (*Inputs, Market Intelligence, Advisory, Direct Selling*), GSAP horizontal featured products gallery, live market prices ticker, grower stories crossfade, and closing Forest 900 call to action.
+- **Marketplace (`/marketplace`)**:
+  - 25 mock products across *Seeds*, *Fertilizers*, *Crop Protection*, *Tools*, and *Equipment*.
+  - Sticky text category tabs with animated underline, `/` keyboard-triggered instant search, desktop filter column + mobile slide-over drawer, skeleton loaders, and typography-only empty state.
+- **Product Detail (`/product/:id`)**:
+  - Zoomable multi-frame gallery, sticky purchase panel with quantity stepper, verified seller info, technical specification table, grower reviews + submission form, and related products.
+- **Cart Drawer, Checkout (`/checkout`) & Order Confirmation (`/order-confirmation`)**:
+  - Persistent `React Context + localStorage` cart drawer with smooth item transitions and running subtotal, two-column checkout with 3-step progress bar and UPI/Card/COD UI, and drawn-line SVG checkmark confirmation.
+- **Market Prices (`/market-prices`)**:
+  - Searchable/filterable table by crop, market, and state with inline Recharts sparklines and dynamic *"Best Market to Sell"* summary.
+- **Weather (`/weather`)**:
+  - Regional selector, 7-day minimal forecast grid with thin-line animated weather SVGs, Recharts rainfall probability bar chart, and field operations advisory.
+- **Crop Advisory (`/advisory`)**:
+  - Season and crop cultivar selector driving a 6-stage vertical timeline (*Land Preparation, Sowing, Irrigation, Nutrition, Protection, Harvest*) whose spine draws itself on scroll.
+- **List Your Produce (`/sell`)**:
+  - Multi-step form with hairline progress indicator, image upload preview, review ledger, and drawn-checkmark confirmation.
+- **Protected Farmer Dashboard (`/dashboard`), Profile (`/profile`) & Settings (`/settings`)**:
+  - Guarded by `ProtectedRoute` + `AuthProvider`, featuring slim sidebar navigation, count-up metrics, thin-line Recharts earnings chart on Ivory 50, orders table, active listings, notifications panel, editable profile, and persisted language/alert preferences.
+- **About (`/about`) & Editorial 404 (`*`)**:
+  - Cooperative standards, Kisan support desk, and typography-only 404 page.
+- **Global Polish**:
+  - Transparent-to-ivory adaptive header with scroll progress line, full-screen Forest 900 mobile menu, Forest 900 curtain route wipes, desktop custom cursor, branded wordmark + progress-line loader, lazy-loaded routes and images, `prefers-reduced-motion` support, and persisted `EN / HI / MR / GU` localization.
+
+---
+
+## Folder Structure
 
 ```text
 src/
 ├── assets/          # Static assets
-├── components/      # Shared Layout, Navbar, Footer, CartDrawer, Hero, Home & Marketplace UI
-│   ├── home/
-│   ├── marketplace/
-│   └── ui/          # Button, Card, Badge, SectionHeading, Input, Modal
-├── data/            # Mock JSON datasets (products, mandi rates, weather, advisory, testimonials)
-├── hooks/           # Contexts & hooks (useAuth, useCart, useLanguage)
-├── i18n/            # i18next config & EN/HI/MR/GU locale files
-└── pages/           # Lazy-loaded route pages (Home, Marketplace, ProductDetails, Checkout, etc.)
+├── components/      # Header, MobileMenu, Footer, CartDrawer, BrandedLoader, CustomCursor, Layout
+│   ├── marketplace/ # ProductCard, MarketplaceFilterPanel
+│   └── ui/          # Button, Typography, Input, Select, Checkbox, RangeSlider, Card, Tag, Badge, Modal, Drawer, Tooltip, Skeleton, Section
+├── data/            # Mock JSON datasets
+├── hooks/           # useAuth, useCart, useLanguage, useLenis, useReveal, useMagnetic, useScrollProgress
+├── i18n/            # react-i18next config & en/hi/mr/gu locales
+├── lib/             # cn(), motion constants & GSAP registration
+├── pages/           # Lazy-loaded route pages
+└── sections/        # Homepage storytelling sections
 ```

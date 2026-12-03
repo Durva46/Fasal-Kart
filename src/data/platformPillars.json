@@ -1,0 +1,46 @@
+[
+  {
+    "id": "inputs",
+    "index": "01",
+    "title": "Inputs",
+    "headline": "Certified seeds, nutrients, and precision tools.",
+    "summary": "Batch-verified agricultural inputs sourced directly from FPO cooperatives and accredited manufacturers—delivered to your village with clear germination and composition guarantees.",
+    "ctaLabel": "Browse Marketplace",
+    "ctaTo": "/marketplace",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=1400&q=85",
+    "imageAlt": "Golden wheat ears inspected by hand in natural daylight"
+  },
+  {
+    "id": "market-intelligence",
+    "index": "02",
+    "title": "Market Intelligence",
+    "headline": "Daily APMC benchmarks across fifty-four mandis.",
+    "summary": "Track modal price movements, seven-day arrival trends, and regional spread before loading a single trolley—so every selling decision is backed by verifiable market data.",
+    "ctaLabel": "View Market Prices",
+    "ctaTo": "/market-prices",
+    "image": "https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?auto=format&fit=crop&w=1400&q=85",
+    "imageAlt": "Farmer reviewing harvest quality in open sunlit field"
+  },
+  {
+    "id": "advisory",
+    "index": "03",
+    "title": "Advisory",
+    "headline": "Micro-climate alerts and stage-wise agronomy.",
+    "summary": "Hyperlocal rainfall windows paired with practical sowing, drip fertigation, and harvest-curing schedules calibrated for Kharif, Rabi, and Zaid seasons.",
+    "ctaLabel": "Explore Advisory",
+    "ctaTo": "/advisory",
+    "image": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1400&q=85",
+    "imageAlt": "Cultivated green crop rows stretching across morning farmland"
+  },
+  {
+    "id": "direct-selling",
+    "index": "04",
+    "title": "Direct Selling",
+    "headline": "Institutional buyer bids with twenty-four-hour settlement.",
+    "summary": "List graded harvest lots in minutes, compare verified institutional offers without intermediary brokerage, and receive direct bank payouts upon weighbridge confirmation.",
+    "ctaLabel": "List Your Produce",
+    "ctaTo": "/sell",
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1400&q=85",
+    "imageAlt": "Freshly harvested grain and soil held in farmer hands"
+  }
+]

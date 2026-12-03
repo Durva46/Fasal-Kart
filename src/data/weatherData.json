@@ -1,0 +1,68 @@
+[
+  {
+    "id": "nashik",
+    "region": "Nashik, Maharashtra",
+    "current": {
+      "temp": 28,
+      "condition": "partly-rain",
+      "label": "Sun & Passing Showers",
+      "humidity": 68,
+      "wind": "14 km/h",
+      "soilMoisture": "64%"
+    },
+    "advisoryNote": "Moderate rainfall (18–24 mm) expected Thursday afternoon through Friday morning. Pause foliar spraying until Saturday morning and clear field drainage bunds around onion and vineyard plots.",
+    "forecast": [
+      { "day": "Today", "date": "03 Dec", "condition": "partly-rain", "label": "Light Shower", "high": 29, "low": 19, "rainChance": 45, "wind": "14 km/h" },
+      { "day": "Thu", "date": "04 Dec", "condition": "rain", "label": "Rain", "high": 26, "low": 18, "rainChance": 85, "wind": "20 km/h" },
+      { "day": "Fri", "date": "05 Dec", "condition": "rain", "label": "Showers", "high": 27, "low": 18, "rainChance": 70, "wind": "16 km/h" },
+      { "day": "Sat", "date": "06 Dec", "condition": "cloudy", "label": "Overcast", "high": 29, "low": 17, "rainChance": 25, "wind": "11 km/h" },
+      { "day": "Sun", "date": "07 Dec", "condition": "sunny", "label": "Clear Sun", "high": 31, "low": 17, "rainChance": 5, "wind": "9 km/h" },
+      { "day": "Mon", "date": "08 Dec", "condition": "sunny", "label": "Sunny", "high": 32, "low": 18, "rainChance": 5, "wind": "10 km/h" },
+      { "day": "Tue", "date": "09 Dec", "condition": "cloudy", "label": "Mild Cloud", "high": 30, "low": 18, "rainChance": 20, "wind": "12 km/h" }
+    ]
+  },
+  {
+    "id": "indore",
+    "region": "Indore, Madhya Pradesh",
+    "current": {
+      "temp": 30,
+      "condition": "sunny",
+      "label": "Clear Morning Sun",
+      "humidity": 44,
+      "wind": "10 km/h",
+      "soilMoisture": "51%"
+    },
+    "advisoryNote": "Dry, low-humidity mornings over the next five days provide ideal conditions for crown-root wheat irrigation, morning micronutrient foliar sprays (7 AM – 10 AM), and sun-curing harvested soybean lots.",
+    "forecast": [
+      { "day": "Today", "date": "03 Dec", "condition": "sunny", "label": "Sunny", "high": 30, "low": 16, "rainChance": 10, "wind": "10 km/h" },
+      { "day": "Thu", "date": "04 Dec", "condition": "sunny", "label": "Clear Sun", "high": 31, "low": 16, "rainChance": 5, "wind": "9 km/h" },
+      { "day": "Fri", "date": "05 Dec", "condition": "cloudy", "label": "Mild Cloud", "high": 29, "low": 15, "rainChance": 15, "wind": "11 km/h" },
+      { "day": "Sat", "date": "06 Dec", "condition": "sunny", "label": "Sunny", "high": 30, "low": 15, "rainChance": 5, "wind": "8 km/h" },
+      { "day": "Sun", "date": "07 Dec", "condition": "sunny", "label": "Clear Sun", "high": 31, "low": 16, "rainChance": 5, "wind": "9 km/h" },
+      { "day": "Mon", "date": "08 Dec", "condition": "partly-rain", "label": "Light Breeze", "high": 28, "low": 16, "rainChance": 25, "wind": "14 km/h" },
+      { "day": "Tue", "date": "09 Dec", "condition": "sunny", "label": "Sunny", "high": 29, "low": 15, "rainChance": 10, "wind": "10 km/h" }
+    ]
+  },
+  {
+    "id": "ludhiana",
+    "region": "Ludhiana, Punjab",
+    "current": {
+      "temp": 23,
+      "condition": "cloudy",
+      "label": "Cool & Partly Cloudy",
+      "humidity": 61,
+      "wind": "12 km/h",
+      "soilMoisture": "58%"
+    },
+    "advisoryNote": "Cool 10–24 °C temperatures support vigorous Rabi wheat tillering. A light Sunday night shower (8–12 mm) is likely; hold scheduled flood irrigation until Monday and complete post-emergence weeding by Friday.",
+    "forecast": [
+      { "day": "Today", "date": "03 Dec", "condition": "cloudy", "label": "Cloudy", "high": 23, "low": 11, "rainChance": 25, "wind": "12 km/h" },
+      { "day": "Thu", "date": "04 Dec", "condition": "sunny", "label": "Clear", "high": 24, "low": 10, "rainChance": 10, "wind": "9 km/h" },
+      { "day": "Fri", "date": "05 Dec", "condition": "sunny", "label": "Clear Sun", "high": 25, "low": 10, "rainChance": 5, "wind": "8 km/h" },
+      { "day": "Sat", "date": "06 Dec", "condition": "cloudy", "label": "Overcast", "high": 22, "low": 11, "rainChance": 30, "wind": "13 km/h" },
+      { "day": "Sun", "date": "07 Dec", "condition": "rain", "label": "Light Rain", "high": 20, "low": 12, "rainChance": 75, "wind": "17 km/h" },
+      { "day": "Mon", "date": "08 Dec", "condition": "partly-rain", "label": "Clearing", "high": 21, "low": 10, "rainChance": 30, "wind": "12 km/h" },
+      { "day": "Tue", "date": "09 Dec", "condition": "sunny", "label": "Sunny", "high": 23, "low": 9, "rainChance": 5, "wind": "9 km/h" }
+    ]
+  }
+]

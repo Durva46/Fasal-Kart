@@ -1,0 +1,10 @@
+[
+  { "crop": "Sharbati Wheat", "mandi": "Sehore", "price": 2740, "delta": "+1.7%", "direction": "up" },
+  { "crop": "Red Onion N-53", "mandi": "Lasalgaon", "price": 2240, "delta": "+6.4%", "direction": "up" },
+  { "crop": "Soybean JS-9560", "mandi": "Indore", "price": 4620, "delta": "-1.4%", "direction": "down" },
+  { "crop": "Cotton Shankar-6", "mandi": "Rajkot", "price": 7380, "delta": "+1.3%", "direction": "up" },
+  { "crop": "Basmati 1121", "mandi": "Karnal", "price": 4190, "delta": "+2.9%", "direction": "up" },
+  { "crop": "Tur Pink Bold", "mandi": "Kalaburagi", "price": 10120, "delta": "+1.8%", "direction": "up" },
+  { "crop": "Desi Chana", "mandi": "Bikaner", "price": 6120, "delta": "-0.6%", "direction": "down" },
+  { "crop": "Mustard 42%", "mandi": "Kota", "price": 5690, "delta": "+1.4%", "direction": "up" }
+]
