@@ -38,12 +38,15 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   const setLanguage = useCallback(
     (code: LanguageCode) => {
-      void i18n.changeLanguage(code);
+      void i18n.changeLanguage(code.toLowerCase());
     },
     [i18n]
   );
 
-  const language = (i18n.language as LanguageCode) || 'EN';
+  const rawLang = (i18n.language || 'en').slice(0, 2).toUpperCase();
+  const language: LanguageCode = (
+    ['EN', 'HI', 'MR', 'GU'].includes(rawLang) ? rawLang : 'EN'
+  ) as LanguageCode;
 
   const value = useMemo(
     () => ({

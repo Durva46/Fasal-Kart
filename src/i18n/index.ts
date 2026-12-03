@@ -8,19 +8,16 @@ import gu from './locales/gu.json';
 
 export const LANG_STORAGE_KEY = 'fasalkart_editorial_lang';
 
-const HTML_LANG_MAP: Record<string, string> = {
-  EN: 'en',
-  HI: 'hi',
-  MR: 'mr',
-  GU: 'gu',
-};
+const SUPPORTED_LNGS = ['en', 'hi', 'mr', 'gu'] as const;
 
 function readInitialLanguage(): string {
   try {
-    const saved = localStorage.getItem(LANG_STORAGE_KEY);
-    return saved && ['EN', 'HI', 'MR', 'GU'].includes(saved) ? saved : 'EN';
+    const saved = localStorage.getItem(LANG_STORAGE_KEY)?.toLowerCase();
+    return saved && (SUPPORTED_LNGS as readonly string[]).includes(saved)
+      ? saved
+      : 'en';
   } catch {
-    return 'EN';
+    return 'en';
   }
 }
 
@@ -28,28 +25,30 @@ const initialLng = readInitialLanguage();
 
 i18n.use(initReactI18next).init({
   resources: {
-    EN: { translation: en },
-    HI: { translation: hi },
-    MR: { translation: mr },
-    GU: { translation: gu },
+    en: { translation: en },
+    hi: { translation: hi },
+    mr: { translation: mr },
+    gu: { translation: gu },
   },
   lng: initialLng,
-  fallbackLng: 'EN',
+  fallbackLng: 'en',
+  supportedLngs: ['en', 'hi', 'mr', 'gu'],
   interpolation: {
     escapeValue: false,
   },
 });
 
 if (typeof document !== 'undefined') {
-  document.documentElement.lang = HTML_LANG_MAP[initialLng] || 'en';
+  document.documentElement.lang = initialLng;
 }
 
 i18n.on('languageChanged', (lng) => {
+  const normalized = lng.toLowerCase();
   if (typeof document !== 'undefined') {
-    document.documentElement.lang = HTML_LANG_MAP[lng] || 'en';
+    document.documentElement.lang = normalized;
   }
   try {
-    localStorage.setItem(LANG_STORAGE_KEY, lng);
+    localStorage.setItem(LANG_STORAGE_KEY, normalized.toUpperCase());
   } catch {
     // Ignore storage failures
   }
