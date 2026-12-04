@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Header } from './Header';
 import { Footer } from './Footer';
 import { CartDrawer } from './CartDrawer';
+import { FasalKartAssistant } from './assistant';
 import { ScrollToTop } from './PageTransition';
 
 /**
@@ -29,6 +30,7 @@ export function Layout({ children }: { children: ReactNode }) {
       </main>
 
       <Footer />
+      <FasalKartAssistant />
     </div>
   );
 }

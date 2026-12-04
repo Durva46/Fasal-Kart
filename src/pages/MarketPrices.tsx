@@ -159,7 +159,10 @@ export function MarketPrices() {
 
           {/* Best Market to Sell Summary */}
           {bestMarket && (
-            <div className="rounded-card bg-forest-900 text-ivory-50 p-6 sm:p-8 lg:p-10">
+            <div
+              data-tour-id="tour-market-prices"
+              className="rounded-card bg-forest-900 text-ivory-50 p-6 sm:p-8 lg:p-10"
+            >
               <div className="editorial-grid items-center gap-y-6">
                 <div className="col-span-12 lg:col-span-7 space-y-3">
                   <Label className="text-sage-300" accent>

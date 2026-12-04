@@ -97,7 +97,10 @@ export function SignIn() {
             </div>
 
             {/* Right Minimal Form */}
-            <div className="col-span-12 lg:col-span-5 lg:col-start-8 flex flex-col justify-center space-y-8 py-4">
+            <div
+              data-tour-id="tour-dashboard"
+              className="col-span-12 lg:col-span-5 lg:col-start-8 flex flex-col justify-center space-y-8 py-4"
+            >
               {/* Mode Switch */}
               <div className="flex items-baseline justify-between gap-4 pb-6 border-b border-ink-900/12">
                 <div className="space-y-2">

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { Search, SlidersHorizontal, X } from 'lucide-react';
@@ -51,8 +52,26 @@ export function Marketplace() {
   );
 
   const searchInputRef = useRef<HTMLInputElement | null>(null);
+  const [searchParams, setSearchParams] = useSearchParams();
 
-  const [selectedCategory, setSelectedCategory] = useState<string>('All');
+  const resolveCategoryParam = (raw: string | null): string => {
+    if (!raw) return 'All';
+    const match = CATEGORIES.find(
+      (cat) => cat.toLowerCase() === raw.trim().toLowerCase()
+    );
+    return match ?? 'All';
+  };
+
+  const [selectedCategory, setSelectedCategory] = useState<string>(() =>
+    resolveCategoryParam(searchParams.get('category'))
+  );
+
+  useEffect(() => {
+    const paramCat = resolveCategoryParam(searchParams.get('category'));
+    if (searchParams.has('category') && paramCat !== selectedCategory) {
+      setSelectedCategory(paramCat);
+    }
+  }, [searchParams, selectedCategory]);
   const [searchQuery, setSearchQuery] = useState('');
   const [maxPrice, setMaxPrice] = useState(13000);
   const [minRating, setMinRating] = useState(0);
@@ -175,7 +194,10 @@ export function Marketplace() {
       </section>
 
       {/* Sticky Filter Bar: Category Tabs + Search + Sort */}
-      <div className="sticky top-[62px] z-30 bg-ivory-50/90 backdrop-blur-md border-y border-ink-900/12">
+      <div
+        data-tour-id="tour-marketplace"
+        className="sticky top-[62px] z-30 bg-ivory-50/90 backdrop-blur-md border-y border-ink-900/12"
+      >
         <div className="editorial-container py-3 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           {/* Quiet Text Tabs with Animated Underline */}
           <nav
@@ -188,7 +210,13 @@ export function Marketplace() {
                 <button
                   key={category}
                   type="button"
-                  onClick={() => setSelectedCategory(category)}
+                  onClick={() => {
+                    setSelectedCategory(category);
+                    const next = new URLSearchParams(searchParams);
+                    if (category === 'All') next.delete('category');
+                    else next.set('category', category);
+                    setSearchParams(next, { replace: true });
+                  }}
                   aria-current={active ? 'true' : undefined}
                   className={cn(
                     'relative py-2 font-sans text-sm whitespace-nowrap transition-colors duration-300 cursor-pointer shrink-0',

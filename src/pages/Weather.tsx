@@ -169,7 +169,10 @@ export function Weather() {
           </div>
 
           {/* Current Conditions + Farming Advisory Note */}
-          <div className="editorial-grid gap-y-10 items-start pb-12 border-b border-ink-900/12">
+          <div
+            data-tour-id="tour-weather"
+            className="editorial-grid gap-y-10 items-start pb-12 border-b border-ink-900/12"
+          >
             <div className="col-span-12 lg:col-span-6 flex items-center gap-6">
               <div className="rounded-card border border-ink-900/12 p-5 shrink-0">
                 <ThinWeatherIcon condition={region.current.condition} size="lg" />

@@ -413,5 +413,162 @@
     "eyebrow": "404 · Page Not Found",
     "title": "This page could not be found.",
     "body": "The page you are looking for does not exist or has been moved. Return home or explore the marketplace."
+  },
+  "assistant": {
+    "roleSubtitle": "AI Farm Guide",
+    "statusOnline": "Online",
+    "greetingBubble": "Namaste! Need help?",
+    "openAssistant": "Open {{name}} assistant",
+    "closePanel": "Close assistant panel",
+    "dismissGreeting": "Dismiss greeting",
+    "collapseCharacter": "Hide character",
+    "expandCharacter": "Show character",
+    "selectLanguage": "Select language",
+    "inputPlaceholder": "Ask about crops, mandi prices, or weather...",
+    "inputLabel": "Message for {{name}}",
+    "sendMessage": "Send message",
+    "voiceInput": "Speak your question",
+    "voiceListening": "Listening... speak now",
+    "voiceUnsupported": "Voice input is not supported in this browser. Please type your question.",
+    "typingLabel": "{{name}} is thinking...",
+    "welcomeMessage": "Namaste! I am {{name}}, your FasalKart guide. Ask me about today's mandi prices, crop selection, fertilizers, or the weekly weather.",
+    "chipsLabel": "Suggested questions",
+    "chips": {
+      "tour": "Take a tour",
+      "prices": "Today's crop prices",
+      "crop": "Which crop should I grow?",
+      "fertilizers": "Show me fertilizers",
+      "weather": "Weather this week"
+    },
+    "responses": {
+      "prices": "Today's modal mandi highlights: Sharbati Wheat (MP-306) at Sehore APMC is ₹2,740/qtl (+1.7%), Khanna Wheat (HD-2967) is ₹2,530/qtl (+0.8%), and Red Onion at Lasalgaon APMC is ₹2,240/qtl (+6.4%).",
+      "pricesCta": "View all market prices",
+      "crop": "For the Rabi season on irrigated plains (soil pH 6.5–7.5), HD-2967 Wheat delivers 20–24 qtl/acre with timely CRI irrigation at Day 21. For lower-moisture plots, Chickpea is a strong option, while JS-9560 Soybean suits short-duration Kharif cycles.",
+      "cropCta": "Open Crop Advisory",
+      "fertilizers": "Popular verified inputs in stock: Screened Vermicompost Granules (₹390 / 50 kg bag), Cold-Pressed Neem Bio-Fertilizer (₹520 / 25 kg bag), Crystalline NPK 19:19:19 (₹1,320 / 25 kg bag), and Chelated Zinc & Boron Complex (₹460 / 1 kg pack).",
+      "fertilizersCta": "Browse Marketplace",
+      "weather": "This week's regional outlook: Nashik (28 °C) expects 18–24 mm rain Thursday–Friday—pause foliar sprays until Saturday. Indore (30 °C) has clear, dry mornings ideal for irrigation. Ludhiana (23 °C) stays cool and favorable for wheat tillering.",
+      "weatherCta": "View 7-day Weather",
+      "fallback": "I can help with live APMC mandi prices, seasonal crop advisories, verified seeds and fertilizers, or 7-day regional weather forecasts. Tap any quick question below or visit the marketplace.",
+      "fallbackCta": "Explore the Marketplace"
+    },
+    "preview": {
+      "eyebrow": "Assistant Studio · /assistant-preview",
+      "subtitle": "Preview every illustrated pose and Framer Motion state for {{name}} across FasalKart surfaces.",
+      "activeStateLabel": "Active State",
+      "motionNote": "Slow breathing (1.6% scale) · natural idle blinking · subtle floating shadow",
+      "stateControls": "Pose States",
+      "autoCycle": "Auto cycle",
+      "stopCycle": "Stop cycle",
+      "surfaceLabel": "Surface Backdrop",
+      "surfaces": {
+        "ivory": "Ivory 50",
+        "sage": "Sage 300",
+        "forest": "Forest 900"
+      },
+      "sizeLabel": "Display Size",
+      "sizes": {
+        "sm": "SM",
+        "md": "MD",
+        "xl": "XL"
+      },
+      "allPosesEyebrow": "Complete Pose Sheet",
+      "allPosesTitle": "All six interactive states",
+      "states": {
+        "idle": {
+          "label": "Idle",
+          "description": "Calm resting posture with breathing and natural blinking"
+        },
+        "greeting": {
+          "label": "Greeting",
+          "description": "Warm raised hand to welcome the farmer"
+        },
+        "listening": {
+          "label": "Listening",
+          "description": "Slight attentive head tilt while receiving input"
+        },
+        "thinking": {
+          "label": "Thinking",
+          "description": "Hand lightly on chin while preparing guidance"
+        },
+        "speaking": {
+          "label": "Speaking",
+          "description": "Alternates mouth open and closed in speech cadence"
+        },
+        "pointing": {
+          "label": "Pointing",
+          "description": "Arm extended right to highlight an action or route"
+        }
+      }
+    },
+    "actions": {
+      "openMarketPrices": "Open Market Prices",
+      "openMarketplace": "Open Marketplace",
+      "openWeather": "Open Weather",
+      "openAdvisory": "Open Crop Advisory",
+      "openSell": "Open List Your Produce",
+      "openDashboard": "Open Dashboard",
+      "openAbout": "Learn more about FasalKart",
+      "openSignIn": "Go to Sign In",
+      "filterCategory": "Show {{category}} in Marketplace",
+      "highlightElement": "Highlight on page",
+      "confirmedNavigate": "Navigated to {{target}}.",
+      "confirmedFilter": "Filtered Marketplace to {{category}}.",
+      "confirmedHighlight": "Highlighted that section on the page."
+    },
+    "tour": {
+      "inviteTitle": "First time on FasalKart?",
+      "inviteBody": "Let {{name}} walk you through all seven sections in a quick guided tour.",
+      "inviteAccept": "Take a tour",
+      "inviteDismiss": "Maybe later",
+      "completedMessage": "You have completed the FasalKart tour! Feel free to ask me anytime if you need help with prices, crops, or inputs.",
+      "stepIndicator": "{{current}} of {{total}}",
+      "next": "Next",
+      "back": "Back",
+      "skip": "Skip",
+      "finish": "Finish",
+      "steps": {
+        "home": {
+          "title": "Welcome to FasalKart",
+          "body": "Start here to explore verified farming inputs or jump straight to listing your harvest for direct buyer bids."
+        },
+        "marketplace": {
+          "title": "Input Marketplace",
+          "body": "Browse seeds, fertilizers, crop protection, tools, and equipment using quick category tabs, search, and price filters."
+        },
+        "marketPrices": {
+          "title": "Live Sample Mandi Prices",
+          "body": "Compare today's sample APMC rates, seven-day trends, and the best-paying market before hauling your harvest."
+        },
+        "weather": {
+          "title": "Regional Weather & Spray Alerts",
+          "body": "Check temperature, humidity, soil moisture, and 7-day sample rain advisories so you time irrigation and sprays safely."
+        },
+        "advisory": {
+          "title": "Seasonal Crop Advisory",
+          "body": "Pick your season and crop to follow a six-stage calendar from land prep to harvest—always confirm local doses with your Krishi Vigyan Kendra."
+        },
+        "sell": {
+          "title": "List Your Produce",
+          "body": "Share your crop variety, quantity in quintals, and expected price in three simple steps to receive direct buyer bids."
+        },
+        "dashboard": {
+          "title": "Farmer Dashboard",
+          "body": "Track seasonal earnings, active crop listings, buyer bids, and settled payouts all from one calm workspace.",
+          "guestBody": "Sign in with mobile + demo OTP 1234 to open your Farmer Dashboard—track earnings, active crop listings, buyer bids, and payouts."
+        }
+      }
+    },
+    "voice": {
+      "stopSpeaking": "Stop speaking",
+      "stopLabel": "Stop",
+      "muteAudio": "Mute assistant voice",
+      "unmuteAudio": "Unmute assistant voice",
+      "unsupportedBrowser": "Voice input is not supported in this browser. Chrome or Edge works best—please type your question below.",
+      "permissionDenied": "Microphone permission was denied. Please allow mic access in your browser settings or type your question.",
+      "noSpeech": "No speech detected. Tap the microphone and speak clearly, or type below.",
+      "recognitionError": "Could not hear clearly. Please try again or type your question.",
+      "missingLanguageVoice": "A voice for this language is not installed on your device, so replies are spoken using an English voice."
+    }
   }
 }

@@ -105,7 +105,10 @@ export function Advisory() {
           </div>
 
           {/* Season & Crop Controls */}
-          <div className="editorial-grid gap-y-6 pb-10 border-b border-ink-900/12">
+          <div
+            data-tour-id="tour-advisory"
+            className="editorial-grid gap-y-6 pb-10 border-b border-ink-900/12"
+          >
             <div className="col-span-12 lg:col-span-4 space-y-3">
               <Label>{t('advisory.seasonStep')}</Label>
               <div className="flex flex-wrap gap-2">

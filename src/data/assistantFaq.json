@@ -1,0 +1,750 @@
+[
+  {
+    "id": "faq-01-mandi-prices",
+    "keywords": ["price", "prices", "mandi", "rate", "rates", "today", "apmc", "भाव", "मंडी", "बाजार भाव", "दर", "મંડી", "ભાવ"],
+    "action": { "type": "navigate", "target": "/market-prices" },
+    "question": {
+      "en": "What are today's crop prices?",
+      "hi": "आज के फसल मंडी भाव क्या हैं?",
+      "mr": "आजचे पिकांचे बाजार भाव काय आहेत?",
+      "gu": "આજના પાકના મંડી ભાવ શું છે?"
+    },
+    "answer": {
+      "en": "You can check sample daily rates for wheat, onion, soybean, cotton, and more on the Market Prices page. Please note that prices shown on FasalKart are sample data—confirm actual rates with your local APMC mandi before selling.",
+      "hi": "आप मंडी भाव पेज पर गेहूं, प्याज़, सोयाबीन और कपास जैसे फसलों के नमूना भाव देख सकते हैं। कृपया ध्यान दें कि यहाँ दिखाए गए भाव सैंपल डेटा हैं—बेचने से पहले अपनी नजदीकी मंडी में असली भाव ज़रूर जांच लें।",
+      "mr": "बाजार भाव पानावर तुम्ही गहू, कांदा, सोयाबीन आणि कापूस यांचे नमुना दर पाहू शकता. येथे दाखवलेले दर हे सॅम्पल डेटा आहेत—माल विकण्यापूर्वी तुमच्या स्थानिक बाजार समितीत प्रत्यक्ष भाव तपासा.",
+      "gu": "તમે મંડી ભાવ પેજ પર ઘઉં, ડુંગળી, સોયાબીન અને કપાસ જેવા પાકોના નમૂના ભાવ જોઈ શકો છો. અહીં બતાવેલા ભાવ સેમ્પલ ડેટા છે—વેચાણ પહેલાં તમારી નજીકની એપીએમસી મંડીમાં સાચા ભાવ ચોક્કસ તપાસો."
+    }
+  },
+  {
+    "id": "faq-02-wheat-price",
+    "keywords": ["wheat price", "sharbati", "gehu", "गहू", "गेहूं भाव", "ઘઉં", "sehore", "khanna"],
+    "action": { "type": "navigate", "target": "/market-prices" },
+    "question": {
+      "en": "What is the current wheat price?",
+      "hi": "अभी गेहूं का भाव क्या चल रहा है?",
+      "mr": "सध्या गव्हाचा दर काय आहे?",
+      "gu": "હાલમાં ઘઉંનો ભાવ શું ચાલી રહ્યો છે?"
+    },
+    "answer": {
+      "en": "Our Market Prices section shows sample wheat listings from Sehore APMC and Khanna Mandi with 7-day trends. Remember these are sample figures for demonstration, so check your nearest mandi for today's exact rate.",
+      "hi": "हमारे मंडी भाव अनुभाग में सीहोर और खन्ना मंडी के गेहूं के सैंपल भाव और 7 दिन का रुख दिखता है। यह जानकारी केवल सैंपल डेटा है, इसलिए आज के पक्के भाव के लिए अपनी नजदीकी मंडी से पूछें।",
+      "mr": "आमच्या बाजार भाव विभागात सिहोर आणि खन्ना येथील गव्हाचे नमुना दर व 7 दिवसांचा कल दिसतो. ही माहिती फक्त नमुना स्वरूपातील आहे, त्यामुळे आजच्या अचूक भावासाठी जवळच्या बाजार समितीशी संपर्क साधा.",
+      "gu": "અમારા મંડી ભાવ વિભાગમાં સિહોર અને ખન્ના મંડીના ઘઉંના સેમ્પલ ભાવ અને 7 દિવસનો ટ્રેન્ડ દેખાય છે. આ સેમ્પલ ડેટા છે, તેથી આજના ચોક્કસ ભાવ માટે નજીકની મંડીમાં તપાસ કરો."
+    }
+  },
+  {
+    "id": "faq-03-onion-price",
+    "keywords": ["onion", "lasalgaon", "pyaz", "kanda", "प्याज", "कांदा", "ડુંગળી"],
+    "action": { "type": "navigate", "target": "/market-prices" },
+    "question": {
+      "en": "How are onion prices trending?",
+      "hi": "प्याज़ के भाव का रुख कैसा है?",
+      "mr": "कांद्याचे बाजार भाव कसे आहेत?",
+      "gu": "ડુંગળીના ભાવ કેવા ચાલી રહ્યા છે?"
+    },
+    "answer": {
+      "en": "You can view sample Nashik N-53 red onion rates and weekly charts on our Market Prices page. Since rates on the site are sample data, always check Lasalgaon or your local mandi arrivals before transporting your load.",
+      "hi": "आप मंडी भाव पेज पर नाशिक N-53 लाल प्याज़ के सैंपल भाव और साप्ताहिक चार्ट देख सकते हैं। साइट के भाव सैंपल डेटा हैं, इसलिए माल ले जाने से पहले स्थानीय मंडी की आवक और भाव ज़रूर पता करें।",
+      "mr": "बाजार भाव पानावर नाशिक N-53 लाल कांद्याचे नमुना दर आणि साप्ताहिक तक्ता उपलब्ध आहे. हे दर नमुना डेटा असल्याने माल नेण्यापूर्वी स्थानिक बाजार समितीतील आवक व दर तपासून घ्या.",
+      "gu": "તમે મંડી ભાવ પેજ પર નાશિક N-53 લાલ ડુંગળીના સેમ્પલ ભાવ અને સાપ્તાહિક ચાર્ટ જોઈ શકો છો. સાઇટ પરના ભાવ સેમ્પલ ડેટા હોવાથી, માલ મોકલતા પહેલાં સ્થાનિક મંડીના ભાવ જરૂર ચકાસો."
+    }
+  },
+  {
+    "id": "faq-04-which-crop",
+    "keywords": ["which crop", "grow", "sow", "plant", "recommend", "कौन सी फसल", "कोणते पीक", "કયો પાક"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "Which crop should I grow this season?",
+      "hi": "इस मौसम में कौन सी फसल बोनी चाहिए?",
+      "mr": "या हंगामात कोणते पीक घ्यावे?",
+      "gu": "આ સીઝનમાં કયો પાક ઉગાડવો જોઈએ?"
+    },
+    "answer": {
+      "en": "Crop choice depends on your irrigation, soil type, and season—for example, wheat or chickpea in Rabi, and soybean or paddy in Kharif. Visit our Crop Advisory section for stage-wise guides, and confirm the best variety for your soil with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "फसल का चुनाव आपके पानी, मिट्टी और मौसम पर निर्भर करता है—जैसे रबी में गेहूं या चना और खरीफ में सोयाबीन या धान। पूरी सलाह के लिए फसल सलाह पेज देखें और अपनी मिट्टी के अनुसार सही किस्म की पुष्टि कृषि अधिकारी या कृषि विज्ञान केंद्र से करें।",
+      "mr": "पिकाची निवड तुमच्या पाण्याची सोय, माती आणि हंगामावर ठरते—रब्बीत गहू किंवा हरभरा तर खरीपात सोयाबीन किंवा भात चांगले येते. मार्गदर्शनासाठी पीक सल्ला पहा आणि तुमच्या जमिनीसाठी योग्य वाण कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून निश्चित करा.",
+      "gu": "પાકની પસંદગી તમારા પાણી, જમીન અને ઋતુ પર આધારિત છે—જેમ કે રવિમાં ઘઉં કે ચણા અને ખરીફમાં સોયાબીન કે ડાંગર. વધુ માહિતી માટે પાક સલાહ જુઓ અને તમારી જમીન મુજબ યોગ્ય જાતની ખાતરી કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી કરો."
+    }
+  },
+  {
+    "id": "faq-05-rabi-crops",
+    "keywords": ["rabi", "winter crop", "रबी", "रब्बी", "રવિ"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "What are good crops for the Rabi season?",
+      "hi": "रबी मौसम के लिए अच्छी फसलें कौन सी हैं?",
+      "mr": "रब्बी हंगामासाठी चांगली पिके कोणती आहेत?",
+      "gu": "રવિ સીઝન માટે કયા પાક સારા છે?"
+    },
+    "answer": {
+      "en": "Common Rabi crops include wheat where irrigation is available, and chickpea or mustard where water is limited. Check the Crop Advisory page for sample calendars, and confirm sowing dates and varieties with your Krishi Vigyan Kendra.",
+      "hi": "सिंचित क्षेत्रों में गेहूं और कम पानी वाले खेतों में चना व सरसों रबी की प्रमुख फसलें हैं। फसल सलाह पेज पर बुवाई कैलेंडर देखें और सही बुवाई समय व किस्म की पुष्टि अपने कृषि विज्ञान केंद्र से करें।",
+      "mr": "ओलिताच्या भागात गहू तर कमी पाण्याच्या शेतात हरभरा आणि मोहरी ही रब्बीची प्रमुख पिके आहेत. पीक सल्ला पानावर सविस्तर माहिती पहा आणि पेरणीची वेळ कृषी विज्ञान केंद्राकडून तपासून घ्या.",
+      "gu": "પિયત વિસ્તારોમાં ઘઉં અને ઓછા પાણીવાળી જમીનમાં ચણા તથા રાયડો રવિ સીઝનના મુખ્ય પાકો છે. પાક સલાહ પેજ પર વિગતવાર માર્ગદર્શન જુઓ અને વાવણીનો સમય કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ખાતરી કરો."
+    }
+  },
+  {
+    "id": "faq-06-kharif-crops",
+    "keywords": ["kharif", "monsoon crop", "खरीफ", "खरीप", "ખરીફ"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "Which crops grow well in Kharif?",
+      "hi": "खरीफ मौसम में कौन सी फसलें अच्छी होती हैं?",
+      "mr": "खरीप हंगामात कोणती पिके चांगली येतात?",
+      "gu": "ખરીફ સીઝનમાં કયા પાકો સારા થાય છે?"
+    },
+    "answer": {
+      "en": "Soybean, paddy, cotton, maize, and red onion are widely grown during the monsoon Kharif season depending on rainfall and drainage. Open Crop Advisory for stage-by-stage notes, and verify suitable hybrids with your local agriculture officer.",
+      "hi": "मानसून यानी खरीफ में बारिश और जल निकासी के हिसाब से सोयाबीन, धान, कपास, मक्का और लाल प्याज़ उगाए जाते हैं। चरणबद्ध जानकारी के लिए फसल सलाह देखें और सही किस्म की पुष्टि अपने स्थानीय कृषि अधिकारी से करें।",
+      "mr": "पावसाळ्यातील खरीप हंगामात पाऊस आणि निचऱ्यानुसार सोयाबीन, भात, कापूस, मका आणि लाल कांदा घेतला जातो. अधिक माहितीसाठी पीक सल्ला पहा आणि स्थानिक कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "gu": "ચોમાસાની ખરીફ સીઝનમાં વરસાદ અને પાણીના નિકાલ મુજબ સોયાબીન, ડાંગર, કપાસ, મકાઈ અને લાલ ડુંગળી ઉગાડાય છે. પાક સલાહ પેજ જુઓ અને સ્થાનિક કૃષિ અધિકારીની સલાહ અવશ્ય લો."
+    }
+  },
+  {
+    "id": "faq-07-zaid-crops",
+    "keywords": ["zaid", "summer crop", "moong", "जायद", "उन्हाळी", "ઉનાળુ"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "What can I grow in the summer Zaid season?",
+      "hi": "गर्मी यानी जायद के मौसम में क्या बोया जा सकता है?",
+      "mr": "उन्हाळी हंगामात कोणती पिके घेता येतात?",
+      "gu": "ઉનાળુ સીઝનમાં કયો પાક વાવી શકાય?"
+    },
+    "answer": {
+      "en": "Short-duration pulses like green gram (moong) and seasonal vegetables work well in Zaid if steady irrigation is available. Visit Crop Advisory for general planning and confirm local water-saving varieties with your Krishi Vigyan Kendra.",
+      "hi": "अगर सिंचाई की नियमित सुविधा हो तो जायद में मूंग जैसी कम अवधि की दालें और मौसमी सब्ज़ियाँ अच्छी रहती हैं। फसल सलाह देखें और अपने कृषि विज्ञान केंद्र से उपयुक्त किस्म की पुष्टि करें।",
+      "mr": "पाण्याची नियमित सोय असल्यास उन्हाळी हंगामात मूग यांसारखी कमी कालावधीची कडधान्ये आणि भाजीपाला चांगला येतो. पीक सल्ला पहा आणि कृषी विज्ञान केंद्राकडून योग्य वाणाची खात्री करा.",
+      "gu": "નિયમિત પિયતની સગવડ હોય તો ઉનાળુ સીઝનમાં મગ જેવા ટૂંકા ગાળાના કઠોળ અને શાકભાજી સારા થાય છે. પાક સલાહ જુઓ અને કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી યોગ્ય જાતની ખાતરી કરો."
+    }
+  },
+  {
+    "id": "faq-08-seeds-browse",
+    "keywords": ["seed", "seeds", "beej", "बीज", "बियाणे", "બિયારણ"],
+    "action": { "type": "filter", "category": "seeds" },
+    "question": {
+      "en": "Where can I buy certified seeds?",
+      "hi": "प्रमाणित बीज कहाँ से खरीद सकते हैं?",
+      "mr": "प्रमाणित बियाणे कुठून खरेदी करता येईल?",
+      "gu": "પ્રમાણિત બિયારણ ક્યાંથી ખરીદી શકાય?"
+    },
+    "answer": {
+      "en": "You can browse certified wheat, soybean, onion, paddy, and vegetable seeds in the Seeds section of our Marketplace. Always check the germination certificate and confirm suitability for your block with your local agriculture officer.",
+      "hi": "आप हमारे बाज़ार के बीज अनुभाग में गेहूं, सोयाबीन, प्याज़, धान और सब्ज़ियों के प्रमाणित बीज देख सकते हैं। खरीदने से पहले अंकुरण प्रमाणपत्र जांचें और अपने क्षेत्र के लिए किस्म की पुष्टि कृषि अधिकारी से करें।",
+      "mr": "तुम्ही आमच्या बाजारपेठेतील बियाणे विभागात गहू, सोयाबीन, कांदा, भात आणि भाजीपाल्याचे प्रमाणित बियाणे पाहू शकता. पेरणीपूर्वी उगवण क्षमता तपासा आणि कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "gu": "તમે અમારા બજારના બિયારણ વિભાગમાં ઘઉં, સોયાબીન, ડુંગળી, ડાંગર અને શાકભાજીના પ્રમાણિત બિયારણ જોઈ શકો છો. ખરીદી પહેલાં ઉગાવો ચકાસો અને કૃષિ અધિકારીની સલાહ લો."
+    }
+  },
+  {
+    "id": "faq-09-seed-treatment",
+    "keywords": ["seed treatment", "germination", "बीज उपचार", "बीजप्रक्रिया", "બીજ માવજત"],
+    "action": { "type": "filter", "category": "crop protection" },
+    "question": {
+      "en": "Why is seed treatment important before sowing?",
+      "hi": "बुवाई से पहले बीज उपचार क्यों ज़रूरी है?",
+      "mr": "पेरणीपूर्वी बीजप्रक्रिया का महत्त्वाची आहे?",
+      "gu": "વાવણી પહેલાં બીજ માવજત કેમ જરૂરી છે?"
+    },
+    "answer": {
+      "en": "Seed treatment helps protect young seedlings from early soil-borne fungal rot and improves uniform emergence. You can browse bio-fungicides in Crop Protection, and please confirm exact treatment method and dosage with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "बीज उपचार से अंकुरण के समय मिट्टी से लगने वाले फफूंद रोगों से बचाव होता है और पौधे एकसमान उगते हैं। आप बाज़ार में फसल सुरक्षा उत्पाद देख सकते हैं, पर सही मात्रा की पुष्टि कृषि अधिकारी या कृषि विज्ञान केंद्र से ही करें।",
+      "mr": "बीजप्रक्रियेमुळे रोपांचे जमिनीतील बुरशीजन्य रोगांपासून रक्षण होते आणि उगवण एकसमान होते. तुम्ही बाजारपेठेत पीक संरक्षण विभाग पाहू शकता, पण अचूक प्रमाणाची खात्री कृषी विज्ञान केंद्राकडून करून घ्या.",
+      "gu": "બીજ માવજતથી નાના છોડનું જમીનજન્ય ફૂગના રોગોથી રક્ષણ થાય છે અને એકસરખો ઉગાવો મળે છે. તમે બજારમાં પાક સંરક્ષણ વિભાગ જોઈ શકો છો, પરંતુ ચોક્કસ પ્રમાણની ખાતરી કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી કરો."
+    }
+  },
+  {
+    "id": "faq-10-fertilizers-list",
+    "keywords": ["fertilizer", "fertilizers", "khad", "खाद", "उर्वरक", "खत", "खते", "ખાતર"],
+    "action": { "type": "filter", "category": "fertilizers" },
+    "question": {
+      "en": "Show me fertilizers in the marketplace.",
+      "hi": "बाज़ार में उपलब्ध खाद और उर्वरक दिखाएं।",
+      "mr": "बाजारपेठेतील खते दाखवा.",
+      "gu": "બજારમાં ઉપલબ્ધ ખાતર બતાવો."
+    },
+    "answer": {
+      "en": "I have filtered the Marketplace to show organic compost, neem bio-fertilizer, water-soluble NPK, and micronutrients. Before applying any fertilizer, get a soil test and confirm exact doses with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "मैंने बाज़ार को खाद अनुभाग पर फ़िल्टर कर दिया है जहाँ जैविक वर्मीकम्पोस्ट, नीम उर्वरक, NPK और सूक्ष्म पोषक तत्व दिखेंगे। किसी भी खाद के उपयोग से पहले मिट्टी की जांच कराएं और सही मात्रा की पुष्टि कृषि अधिकारी या कृषि विज्ञान केंद्र से करें।",
+      "mr": "मी बाजारपेठेत खते विभाग निवडला आहे, जिथे गांडूळ खत, निम खत, NPK आणि सूक्ष्म अन्नद्रव्ये दिसतील. कोणतेही खत वापरण्यापूर्वी माती परीक्षण करून कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून अचूक प्रमाण तपासून घ्या.",
+      "gu": "મેં બજારમાં ખાતર વિભાગ પસંદ કર્યો છે જ્યાં વર્મીકમ્પોસ્ટ, લીમડાનું ખાતર, NPK અને સૂક્ષ્મ પોષકતત્વો દેખાશે. કોઈપણ ખાતર વાપરતા પહેલાં જમીન ચકાસણી કરાવી કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ચોક્કસ માત્રાની ખાતરી કરો."
+    }
+  },
+  {
+    "id": "faq-11-soil-testing",
+    "keywords": ["soil test", "soil health", "ph", "मिट्टी जांच", "माती परीक्षण", "જમીન ચકાસણી"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "How often should I test my farm soil?",
+      "hi": "खेत की मिट्टी की जांच कितने समय में करानी चाहिए?",
+      "mr": "शेतातील मातीचे परीक्षण कधी करावे?",
+      "gu": "ખેતરની જમીનની ચકાસણી કેટલા સમયે કરાવવી જોઈએ?"
+    },
+    "answer": {
+      "en": "Testing soil every 2 to 3 years (or before changing major crops) helps you check pH and nutrient gaps so you avoid wasting fertilizer. Contact your nearest Krishi Vigyan Kendra or Soil Health Card lab for sample collection steps and dose recommendations.",
+      "hi": "हर 2 से 3 साल में या बड़ी फसल बदलने से पहले मिट्टी की जांच कराना फायदेमंद रहता है, इससे सही pH और पोषक तत्वों की कमी का पता चलता है। नमूना लेने और सही खाद की मात्रा के लिए अपने नजदीकी कृषि विज्ञान केंद्र या मिट्टी जांच प्रयोगशाला से संपर्क करें।",
+      "mr": "दर 2 ते 3 वर्षांनी किंवा मुख्य पीक बदलण्यापूर्वी माती परीक्षण केल्यास pH आणि अन्नद्रव्यांची कमतरता कळते व खतांचा अनावश्यक खर्च टळतो. नमुना तपासणी व अचूक खत मात्रेसाठी कृषी विज्ञान केंद्राशी संपर्क साधा.",
+      "gu": "દર 2 થી 3 વર્ષે અથવા મુખ્ય પાક બદલતા પહેલાં જમીન ચકાસણી કરાવવાથી pH અને પોષકતત્વોની ઉણપ જાણી શકાય છે અને ખાતરનો બગાડ અટકે છે. નમૂના તપાસ માટે નજીકના કૃષિ વિજ્ઞાન કેન્દ્રનો સંપર્ક કરો."
+    }
+  },
+  {
+    "id": "faq-12-vermicompost",
+    "keywords": ["vermicompost", "organic manure", "compost", "वर्मीकम्पोस्ट", "गांडूळ खत", "વર્મીકમ્પોસ્ટ", "છાણિયું"],
+    "action": { "type": "filter", "category": "fertilizers" },
+    "question": {
+      "en": "How does vermicompost help my soil?",
+      "hi": "वर्मीकम्पोस्ट से मिट्टी को क्या फायदा होता है?",
+      "mr": "गांडूळ खताचा जमिनीला काय फायदा होतो?",
+      "gu": "વર્મીકમ્પોસ્ટથી જમીનને શું ફાયદો થાય છે?"
+    },
+    "answer": {
+      "en": "Well-decomposed vermicompost improves soil structure, moisture retention, and helpful microbes during land preparation. You can view screened vermicompost in Fertilizers, and confirm the right per-acre quantity for your crop with your local agriculture officer.",
+      "hi": "अच्छी तरह तैयार वर्मीकम्पोस्ट मिट्टी की बनावट, नमी रोकने की क्षमता और लाभकारी सूक्ष्मजीवों को बढ़ाता है। आप बाज़ार में खाद अनुभाग देख सकते हैं और प्रति एकड़ सही मात्रा की पुष्टि कृषि अधिकारी या कृषि विज्ञान केंद्र से करें।",
+      "mr": "चांगल्या दर्जाचे गांडूळ खत जमिनीचा पोत, ओलावा टिकवण्याची क्षमता आणि उपयुक्त जिवाणू वाढवते. बाजारपेठेतील खते विभागात ते उपलब्ध आहे; प्रति एकर योग्य प्रमाणासाठी कृषी अधिकाऱ्यांचा सल्ला घ्या.",
+      "gu": "સારી રીતે તૈયાર થયેલું વર્મીકમ્પોસ્ટ જમીનની રચના, ભેજ જાળવવાની શક્તિ અને ઉપયોગી જીવાણુઓ વધારે છે. તમે બજારમાં ખાતર વિભાગ જોઈ શકો છો અને એકર દીઠ ચોક્કસ માત્રા કૃષિ અધિકારી પાસેથી જાણી લો."
+    }
+  },
+  {
+    "id": "faq-13-urea-nitrogen",
+    "keywords": ["urea", "nitrogen", "top dressing", "यूरिया", "नाइट्रोजन", "नत्र", "યુરિયા"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "When should nitrogen or urea be applied?",
+      "hi": "यूरिया या नाइट्रोजन कब डालना चाहिए?",
+      "mr": "युरिया किंवा नत्र खत केव्हा द्यावे?",
+      "gu": "યુરિયા કે નાઇટ્રોજન ખાતર ક્યારે આપવું જોઈએ?"
+    },
+    "answer": {
+      "en": "Splitting nitrogen across early vegetative and active growth stages usually reduces leaching compared to one heavy dose. Because crop need depends on your soil test, always confirm exact timing and quantity with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "एक साथ ज़्यादा मात्रा डालने के बजाय शुरुआती बढ़वार के समय दो-तीन किस्तों में नाइट्रोजन देना बेहतर माना जाता है। आपकी मिट्टी की जांच के अनुसार सही समय और मात्रा की पुष्टि स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से ज़रूर करें।",
+      "mr": "एकदाच जास्त खत देण्याऐवजी पिकाच्या वाढीच्या टप्प्यांनुसार विभागून नत्र दिल्यास नासाडी टळते. तुमच्या माती परीक्षणानुसार अचूक वेळ व मात्रा कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून निश्चित करा.",
+      "gu": "એકસાથે વધુ ખાતર નાખવાને બદલે પાકના વિકાસના તબક્કા મુજબ વહેંચીને નાઇટ્રોજન આપવાથી બગાડ અટકે છે. તમારી જમીનની ચકાસણી મુજબ ચોક્કસ સમય અને માત્રા કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ખાતરી કરો."
+    }
+  },
+  {
+    "id": "faq-14-npk-19",
+    "keywords": ["npk", "19:19:19", "drip", "fertigation", "एनपीके", "ડ્રિપ"],
+    "action": { "type": "filter", "category": "fertilizers" },
+    "question": {
+      "en": "What is balanced NPK 19:19:19 used for?",
+      "hi": "संतुलित NPK 19:19:19 का उपयोग किस लिए होता है?",
+      "mr": "संतुलित NPK 19:19:19 चा वापर कशासाठी केला जातो?",
+      "gu": "સંતુલિત NPK 19:19:19 નો ઉપયોગ શેના માટે થાય છે?"
+    },
+    "answer": {
+      "en": "Water-soluble balanced NPK provides equal Nitrogen, Phosphorus, and Potassium during active vegetative growth through drip or foliar feeding. Always verify compatibility, concentration, and safe timing with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "पानी में घुलनशील संतुलित NPK पौधे की शुरुआती बढ़वार के समय ड्रिप या छिड़काव से नाइट्रोजन, फॉस्फोरस और पोटाश देता है। उपयोग से पहले सही घोल और मात्रा की पुष्टि कृषि अधिकारी या कृषि विज्ञान केंद्र से ज़रूर करें।",
+      "mr": "पाण्यात विरघळणारे NPK पिकाच्या वाढीच्या काळात ठिबक किंवा फवारणीद्वारे संतुलित अन्नद्रव्ये पुरवते. वापरण्यापूर्वी योग्य प्रमाण व मिश्रणाची खात्री कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून करून घ्या.",
+      "gu": "પાણીમાં દ્રાવ્ય NPK પાકના વિકાસના તબક્કે ટપક પિયત કે છંટકાવ દ્વારા સંતુલિત પોષણ આપે છે. ઉપયોગ પહેલાં ચોક્કસ માત્રા અને પદ્ધતિની ખાતરી કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી કરો."
+    }
+  },
+  {
+    "id": "faq-15-zinc-boron",
+    "keywords": ["zinc", "boron", "micronutrient", "yellow leaf", "ज़िंक", "बोरॉन", "झिंक", "ઝિંક"],
+    "action": { "type": "filter", "category": "fertilizers" },
+    "question": {
+      "en": "How do I know if my crop needs zinc or boron?",
+      "hi": "कैसे पता चलेगा कि फसल को ज़िंक या बोरॉन की ज़रूरत है?",
+      "mr": "पिकाला झिंक किंवा बोरॉनची गरज आहे हे कसे ओळखावे?",
+      "gu": "પાકને ઝિંક કે બોરોનની જરૂર છે તે કેવી રીતે ખબર પડે?"
+    },
+    "answer": {
+      "en": "Pale patches on young leaves, stunted growth, or poor flower and pod setting can sometimes point to micronutrient deficiency. Have your field inspected and confirm any micronutrient spray dose with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "नई पत्तियों का पीला पड़ना, पौधे का छोटा रहना या फूल-फली कम बनना सूक्ष्म पोषक तत्वों की कमी के संकेत हो सकते हैं। किसी भी छिड़काव से पहले अपने कृषि अधिकारी या कृषि विज्ञान केंद्र को फसल दिखाकर सही मात्रा की पुष्टि करें।",
+      "mr": "कोवळ्या पानांवर पिवळसरपणा, वाढ खुंटणे किंवा फुले-शेंगा कमी धरणे ही सूक्ष्म अन्नद्रव्यांच्या कमतरतेची लक्षणे असू शकतात. कोणतीही फवारणी करण्यापूर्वी कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून खात्री करून घ्या.",
+      "gu": "નવા પાંદડા પીળા પડવા, છોડની વૃદ્ધિ અટકવી કે ફૂલ-શિંગ ઓછા બેસવા એ સૂક્ષ્મ પોષકતત્વોની ઉણપ હોઈ શકે છે. કોઈપણ છંટકાવ પહેલાં કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્રની સલાહ લો."
+    }
+  },
+  {
+    "id": "faq-16-pest-protection",
+    "keywords": ["pest", "insect", "aphid", "thrips", "whitefly", "कीट", "कीड", "જીવાત", "spray"],
+    "action": { "type": "filter", "category": "crop protection" },
+    "question": {
+      "en": "How should I manage sucking pests like aphids or whiteflies?",
+      "hi": "माहू या सफेद मक्खी जैसे रस चूसने वाले कीटों से कैसे बचाव करें?",
+      "mr": "मावा किंवा पांढरी माशी यांसारख्या रस शोषक किडींचे नियंत्रण कसे करावे?",
+      "gu": "મોલોમશી કે સફેદ માખી જેવી ચૂસિયાં જીવાતોનું નિયંત્રણ કેવી રીતે કરવું?"
+    },
+    "answer": {
+      "en": "Start with yellow or blue sticky traps to monitor pest buildup and keep field borders weed-free before considering botanical neem sprays. Always confirm exact chemical choices, dilution, and safety intervals with your local agriculture officer or Krishi Vigyan Kendra before spraying.",
+      "hi": "शुरुआती निगरानी के लिए पीले-नीले चिपचिपे ट्रैप लगाएं, मेड़ों को खरपतवार से साफ रखें और ज़रूरत होने पर ही जैविक या अन्य उपचार सोचें। किसी भी दवा के छिड़काव से पहले उसकी सही मात्रा और सावधानियों की पुष्टि कृषि अधिकारी या कृषि विज्ञान केंद्र से अवश्य करें।",
+      "mr": "सुरुवातीच्या निरीक्षणासाठी पिवळे-निळे चिकट सापळे लावा आणि बांध स्वच्छ ठेवा. कोणत्याही कीटकनाशकाची फवारणी करण्यापूर्वी योग्य औषध, प्रमाण आणि सुरक्षिततेची माहिती कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून नक्की तपासा.",
+      "gu": "શરૂઆતની દેખરેખ માટે પીળા-ભૂરા ચીકણા ટ્રેપ લગાવો અને ખેતરના શેઢા સ્વચ્છ રાખો. કોઈપણ દવાનો છંટકાવ કરતા પહેલાં ચોક્કસ દવા, માત્રા અને સલામતીની ખાતરી કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી કરો."
+    }
+  },
+  {
+    "id": "faq-17-neem-oil",
+    "keywords": ["neem oil", "azadirachtin", "organic pest", "नीम तेल", "निंबोळी अर्क", "લીમડાનું તેલ"],
+    "action": { "type": "filter", "category": "crop protection" },
+    "question": {
+      "en": "Is neem oil helpful for early pest control?",
+      "hi": "क्या शुरुआती कीट नियंत्रण में नीम का तेल उपयोगी है?",
+      "mr": "सुरुवातीच्या कीड नियंत्रणासाठी निंबोळी तेल उपयुक्त ठरते का?",
+      "gu": "શરૂઆતના જીવાત નિયંત્રણ માટે લીમડાનું તેલ ઉપયોગી છે?"
+    },
+    "answer": {
+      "en": "Botanical neem oil is commonly used in integrated pest management to discourage early-stage sucking pests, ideally sprayed during cool morning or evening hours. Confirm the right PPM strength and mixing instructions for your crop with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "एकीकृत कीट प्रबंधन में शुरुआती रस चूसने वाले कीटों को रोकने के लिए सुबह या शाम के समय नीम के तेल का उपयोग किया जाता है। अपनी फसल के लिए सही क्षमता और मिश्रण की पुष्टि स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से कर लें।",
+      "mr": "एकात्मिक कीड व्यवस्थापनात सुरुवातीच्या टप्प्यात सकाळी किंवा संध्याकाळी निंबोळी तेलाचा वापर केला जातो. तुमच्या पिकासाठी योग्य तीव्रता व प्रमाणाची खात्री कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून करून घ्या.",
+      "gu": "સંકલિત જીવાત નિયંત્રણમાં શરૂઆતના તબક્કે સવારે કે સાંજે લીમડાના તેલનો ઉપયોગ થાય છે. તમારા પાક માટે યોગ્ય PPM અને મિશ્રણના પ્રમાણની ખાતરી કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી કરો."
+    }
+  },
+  {
+    "id": "faq-18-fungal-rot",
+    "keywords": ["fungus", "rot", "wilt", "rust", "blight", "फफूंद", "रोग", "बुरशी", "ફૂગ"],
+    "action": { "type": "filter", "category": "crop protection" },
+    "question": {
+      "en": "How can I prevent root rot and fungal diseases?",
+      "hi": "जड़ सड़न और फफूंद रोगों से बचाव कैसे करें?",
+      "mr": "मूळकुज आणि बुरशीजन्य रोगांपासून बचाव कसा करावा?",
+      "gu": "મૂળનો સડો અને ફૂગના રોગોથી બચાવ કેવી રીતે કરવો?"
+    },
+    "answer": {
+      "en": "Good field drainage, avoiding over-irrigation, crop rotation, and clean seed treatment help lower fungal disease risk. If you notice yellowing or wilting, confirm diagnosis and any treatment doses with your local agriculture officer or Krishi Vigyan Kendra before applying.",
+      "hi": "खेत में पानी न रुकने देना, ज़रूरत से ज़्यादा सिंचाई से बचना, फसल चक्र अपनाना और बीज उपचार करना फफूंद रोगों को कम करता है। पीलापन या मुरझाना दिखने पर किसी भी दवा से पहले कृषि अधिकारी या कृषि विज्ञान केंद्र से जांच कराकर सही मात्रा पूछें।",
+      "mr": "शेतात पाण्याचा चांगला निचरा ठेवणे, अति पाणी टाळणे, पीक फेरपालट आणि बीजप्रक्रिया यामुळे बुरशीजन्य रोग कमी होतात. रोगाची लक्षणे दिसल्यास कोणताही उपचार करण्यापूर्वी कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून निदान व डोसची खात्री करा.",
+      "gu": "ખેતરમાં પાણી ભરાવા ન દેવું, વધુ પડતું પિયત ટાળવું, પાક ફેરબદલી અને બીજ માવજતથી ફૂગના રોગો ઘટે છે. રોગના લક્ષણો દેખાય તો કોઈપણ દવા વાપરતા પહેલાં કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી નિદાન અને માત્રાની ખાતરી કરો."
+    }
+  },
+  {
+    "id": "faq-19-weed-management",
+    "keywords": ["weed", "weeds", "herbicide", "खरपतवार", "तण", "निंदण", "નિંદામણ"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "When is the best time to manage weeds?",
+      "hi": "खरपतवार हटाने का सबसे सही समय क्या होता है?",
+      "mr": "तण नियंत्रण करण्याची योग्य वेळ कोणती असते?",
+      "gu": "નિંદામણ દૂર કરવાનો શ્રેષ્ઠ સમય કયો હોય છે?"
+    },
+    "answer": {
+      "en": "Keeping fields clean during the first 25 to 40 days after sowing protects crop moisture and nutrients, and manual or mechanical weeding is safest when soil has workable moisture. If considering any herbicide, always confirm exact product and dose with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "बुवाई के शुरुआती 25 से 40 दिनों में खेत साफ रखने से फसल को पूरा पोषण और नमी मिलती है; हल्की नमी पर निराई-गुड़ाई सबसे सुरक्षित रहती है। किसी खरपतवारनाशी के उपयोग से पहले सही दवा व मात्रा की पुष्टि कृषि अधिकारी या कृषि विज्ञान केंद्र से ज़रूर करें।",
+      "mr": "पेरणीपासून पहिल्या 25 ते 40 दिवसांत शेत तणमुक्त ठेवल्यास पिकाला अन्नद्रव्ये व ओलावा मिळतो; हलक्या ओलाव्यावर कोळपणी किंवा खुरपणी करणे सुरक्षित ठरते. तणनाशकाचा वापर करायचा असल्यास कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून अचूक सल्ला घ्या.",
+      "gu": "વાવણી પછીના પ્રથમ 25 થી 40 દિવસ ખેતર નિંદામણ મુક્ત રાખવાથી પાકને પૂરતું પોષણ અને ભેજ મળે છે; હાથથી કે સાધનથી નિંદામણ સૌથી સુરक्षित છે. જો નિંદામણનાશક વાપરવું હોય તો કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ચોક્કસ માત્રાની ખાતરી કરો."
+    }
+  },
+  {
+    "id": "faq-20-weather-week",
+    "keywords": ["weather", "forecast", "rain", "week", "temperature", "मौसम", "बारिश", "हवामान", "पाऊस", "હવામાન", "વરસાદ"],
+    "action": { "type": "navigate", "target": "/weather" },
+    "question": {
+      "en": "What is the weather forecast this week?",
+      "hi": "इस सप्ताह मौसम कैसा रहेगा?",
+      "mr": "या आठवड्याचा हवामान अंदाज काय आहे?",
+      "gu": "આ અઠવાડિયાનું હવામાન કેવું રહેશે?"
+    },
+    "answer": {
+      "en": "You can check sample 7-day regional forecasts, humidity, and rain alerts on the Weather page for Nashik, Indore, and Ludhiana. Note that these forecasts are sample data—verify local IMD or district weather bulletins before scheduling spraying or harvest.",
+      "hi": "आप मौसम पेज पर नाशिक, इंदौर और लुधियाना के 7 दिन के सैंपल मौसम, नमी और बारिश की चेतावनी देख सकते हैं। यह सैंपल डेटा है, इसलिए छिड़काव या कटाई से पहले अपने जिले के आधिकारिक मौसम बुलेटिन की जांच ज़रूर करें।",
+      "mr": "हवामान पानावर नाशिक, इंदूर आणि लुधियाना साठी 7 दिवसांचा नमुना हवामान अंदाज, आर्द्रता आणि पावसाच्या सूचना पाहता येतात. हा नमुना डेटा आहे—फवारणी किंवा कापणीपूर्वी स्थानिक हवामान विभागाची माहिती तपासा.",
+      "gu": "તમે હવામાન પેજ પર નાશિક, ઇન્દોર અને લુધિયાણા માટે 7 દિવસનો સેમ્પલ હવામાન અંદાજ, ભેજ અને વરસાદની ચેતવણી જોઈ શકો છો. આ સેમ્પલ ડેટા છે—છંટકાવ કે કાપણી પહેલાં સ્થાનિક હવામાન વિભાગની માહિતી તપાસો."
+    }
+  },
+  {
+    "id": "faq-21-rain-spraying",
+    "keywords": ["before rain", "spray rain", "spraying", "छिड़काव", "फवारणी", "છંટકાવ"],
+    "action": { "type": "navigate", "target": "/weather" },
+    "question": {
+      "en": "Should I spray my crop if rain is expected?",
+      "hi": "अगर बारिश की संभावना हो तो क्या छिड़काव करना चाहिए?",
+      "mr": "पावसाची शक्यता असल्यास फवारणी करावी का?",
+      "gu": "વરસાદની શક્યતા હોય તો પાક પર છંટકાવ કરવો જોઈએ?"
+    },
+    "answer": {
+      "en": "It is best to pause foliar spraying when rain is expected within 24 hours, because rain washes off the spray and wastes input cost. Check our Weather section for sample advisories and confirm local forecasts before resuming field work.",
+      "hi": "यदि अगले 24 घंटों में बारिश की संभावना हो तो पत्तियों पर छिड़काव रोक देना बेहतर होता है, क्योंकि बारिश से दवा धुल सकती है। आप मौसम अनुभाग देख सकते हैं और स्थानीय पूर्वानुमान देखकर ही छिड़काव करें।",
+      "mr": "पुढील 24 तासांत पावसाची शक्यता असल्यास फवारणी थांबवणे योग्य ठरते, कारण पावसामुळे औषध वाहून जाऊ शकते. हवामान विभागात सूचना पहा आणि स्थानिक अंदाज पाहूनच फवारणीचे नियोजन करा.",
+      "gu": "જો આગામી 24 કલાકમાં વરસાદની શક્યતા હોય તો છંટકાવ મોકૂફ રાખવો સારો છે, કારણ કે વરસાદથી દવા ધોવાઈ શકે છે. હવામાન વિભાગ જુઓ અને સ્થાનિક આગાહી તપાસીને જ છંટકાવ કરો."
+    }
+  },
+  {
+    "id": "faq-22-wheat-irrigation",
+    "keywords": ["irrigation", "water", "cri", "crown root", "सिंचाई", "पानी", "पाणी", "सिंचन", "પિયત"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "When is the most critical irrigation stage for wheat?",
+      "hi": "गेहूं में सबसे महत्वपूर्ण सिंचाई किस अवस्था में होती है?",
+      "mr": "गव्हासाठी सर्वात महत्त्वाची पाण्याची पाळी कोणती असते?",
+      "gu": "ઘઉંમાં સૌથી મહત્વનું પિયત કઈ અવસ્થામાં આપવું જોઈએ?"
+    },
+    "answer": {
+      "en": "In wheat, the Crown Root Initiation (CRI) stage around 20–25 days after sowing is widely considered the most critical irrigation window, followed by tillering and grain-filling stages. Confirm the ideal schedule for your soil and variety with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "गेहूं में बुवाई के लगभग 20–25 दिन बाद (ताज जड़ बनते समय / CRI अवस्था) पहली सिंचाई सबसे अहम मानी जाती है, इसके बाद कल्ले फूटने और दाना भरते समय पानी दिया जाता है। अपनी मिट्टी और किस्म के हिसाब से सही समय की पुष्टि कृषि विज्ञान केंद्र से करें।",
+      "mr": "गव्हामध्ये पेरणीनंतर साधारण 20–25 दिवसांनी (मुकुटमुळे फुटण्याच्या अवस्थेत) दिलेले पाणी सर्वात महत्त्वाचे मानले जाते, त्यानंतर फुटवे येताना व दाणे भरताना पाणी दिले जाते. तुमच्या जमिनीनुसार योग्य वेळापत्रक कृषी विज्ञान केंद्राकडून तपासून घ्या.",
+      "gu": "ઘઉંમાં વાવણીના આશરે 20–25 દિવસ પછી (મુગટમૂળ અવસ્થા) આપવામાં આવતું પ્રથમ પિયત સૌથી મહત્વનું ગણાય છે, ત્યારબાદ ફૂટ અને દાણા ભરાવાની અવસ્થાએ પિયત અપાય છે. તમારી જમીન મુજબ ચોક્કસ સમય કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી જાણી લો."
+    }
+  },
+  {
+    "id": "faq-23-drip-irrigation",
+    "keywords": ["drip", "sprinkler", "water saving", "ड्रिप", "टपक", "ठिबक", "ટપક"],
+    "action": { "type": "filter", "category": "equipment" },
+    "question": {
+      "en": "Are drip irrigation or sprayers available on FasalKart?",
+      "hi": "क्या फ़सलकार्ट पर ड्रिप या स्प्रेयर उपकरण मिलते हैं?",
+      "mr": "फसलकार्टवर ठिबक सिंचन किंवा फवारणी यंत्रे मिळतात का?",
+      "gu": "શું ફસલકાર્ટ પર ટપક પિયત કે સ્પ્રેયર સાધનો મળે છે?"
+    },
+    "answer": {
+      "en": "Yes, you can explore sprayers, irrigation fittings, and farm tools in the Equipment and Tools categories of the Marketplace. Contact your district agriculture office if you also want to check local micro-irrigation subsidy schemes.",
+      "hi": "जी हाँ, आप बाज़ार के उपकरण और औज़ार अनुभाग में स्प्रेयर व सिंचाई सामग्री देख सकते हैं। सूक्ष्म सिंचाई पर सरकारी सब्सिडी की जानकारी के लिए अपने जिला कृषि कार्यालय से भी संपर्क कर सकते हैं।",
+      "mr": "होय, तुम्ही बाजारपेठेतील उपकरणे आणि अवजारे विभागात फवारणी पंप व सिंचन साहित्य पाहू शकता. सूक्ष्म सिंचन अनुदानाच्या माहितीसाठी तुमच्या तालुका कृषी कार्यालयाशी संपर्क साधा.",
+      "gu": "હા, તમે બજારના સાધનો અને ઓજારો વિભાગમાં સ્પ્રેયર અને પિયત સામગ્રી જોઈ શકો છો. સૂક્ષ્મ પિયત સહાય યોજનાની માહિતી માટે જિલ્લા કૃષિ કચેરીનો સંપર્ક કરી શકો છો."
+    }
+  },
+  {
+    "id": "faq-24-farm-tools",
+    "keywords": ["tool", "tools", "equipment", "sprayer", "sickle", "औजार", "उपकरण", "अवजारे", "ઓજારો"],
+    "action": { "type": "filter", "category": "tools" },
+    "question": {
+      "en": "What farm tools can I find here?",
+      "hi": "यहाँ खेती के कौन से औज़ार उपलब्ध हैं?",
+      "mr": "येथे शेतीची कोणती अवजारे उपलब्ध आहेत?",
+      "gu": "અહીં ખેતીના કયા ઓજારો ઉપલબ્ધ છે?"
+    },
+    "answer": {
+      "en": "I have filtered the Marketplace to Tools so you can browse hand tools, pruning gear, and everyday field implements. Switch the tab to Equipment if you need larger sprayers or irrigation kits.",
+      "hi": "मैंने बाज़ार को औज़ार अनुभाग पर फ़िल्टर कर दिया है जहाँ आप हाथ के औज़ार और खेती के दैनिक उपकरण देख सकते हैं। बड़े स्प्रेयर या सिंचाई किट के लिए आप उपकरण टैब चुन सकते हैं।",
+      "mr": "मी बाजारपेठेत अवजारे विभाग निवडला आहे, जिथे तुम्ही हाताने वापरण्याची शेती अवजारे पाहू शकता. मोठ्या फवारणी पंपासाठी तुम्ही उपकरणे टॅब पाहू शकता.",
+      "gu": "મેં બજારમાં ઓજારો વિભાગ પસંદ કર્યો છે જ્યાં તમે ખેતીના હાથના ઓજારો જોઈ શકો છો. મોટા સ્પ્રેયર કે પિયત કિટ માટે તમે સાધનો ટેબ પસંદ કરી શકો છો."
+    }
+  },
+  {
+    "id": "faq-25-sell-produce",
+    "keywords": ["sell", "list produce", "bid", "buyer", "बेचना", "उपज", "विक्री", "माल नोंदवा", "વેચવું"],
+    "action": { "type": "navigate", "target": "/sell" },
+    "question": {
+      "en": "How do I sell my harvest on FasalKart?",
+      "hi": "मैं फ़सलकार्ट पर अपनी उपज कैसे बेच सकता हूँ?",
+      "mr": "मी माझा शेतमाल फसलकार्टवर कसा विकू शकतो?",
+      "gu": "હું ફસલકાર્ટ પર મારો પાક કેવી રીતે વેચી શકું?"
+    },
+    "answer": {
+      "en": "Go to the List Your Produce page to enter your crop name, variety, quantity in quintals, harvest date, and expected price. Verified buyers can then view your lot and place bids directly.",
+      "hi": "अपनी उपज दर्ज करें पेज पर जाकर फसल का नाम, किस्म, क्विंटल में मात्रा, कटाई की तारीख और अपेक्षित भाव भरें। इसके बाद सत्यापित खरीदार आपकी उपज देखकर सीधे बोली लगा सकते हैं।",
+      "mr": "तुमचा माल नोंदवा पानावर जाऊन पिकाचे नाव, वाण, क्विंटलमध्ये प्रमाण, कापणीची तारीख आणि अपेक्षित दर भरा. त्यानंतर नोंदणीकृत खरेदीदार तुमच्या मालावर थेट बोली लावू शकतात.",
+      "gu": "તમારો પાક નોંધાવો પેજ પર જઈને પાકનું નામ, જાત, ક્વિન્ટલમાં જથ્થો, કાપણીની તારીખ અને અપેक्षित ભાવ ભરો. ત્યારબાદ ચકાસાયેલા ખરીદદારો તમારા પાક પર સીધી બોલી લગાવી શકશે."
+    }
+  },
+  {
+    "id": "faq-26-upi-payout",
+    "keywords": ["payout", "payment", "upi", "bank", "भुगतान", "पैसे", "मोबदला", "ચુકવણી"],
+    "action": { "type": "navigate", "target": "/about" },
+    "question": {
+      "en": "How do farmer payouts work?",
+      "hi": "किसानों को उपज का भुगतान कैसे मिलता है?",
+      "mr": "शेतकऱ्यांना मालाचे पैसे कसे मिळतात?",
+      "gu": "ખેડૂતોને પાકની ચુકવણી કેવી રીતે મળે છે?"
+    },
+    "answer": {
+      "en": "On FasalKart, buyer payouts are designed to settle directly to your UPI ID or bank account after weighbridge confirmation. You can keep your payout UPI ID updated inside your Profile once signed in.",
+      "hi": "फ़सलकार्ट पर तौल की पुष्टि के बाद खरीदार का भुगतान सीधे आपके यूपीआई आईडी या बैंक खाते में आता है। साइन इन करने के बाद आप अपनी प्रोफ़ाइल में यूपीआई आईडी अपडेट रख सकते हैं।",
+      "mr": "फसलकार्टवर वजनकाटा खात्री झाल्यानंतर खरेदीदाराचे पैसे थेट तुमच्या यूपीआय आयडी किंवा बँक खात्यात जमा केले जातात. साइन इन केल्यानंतर तुम्ही प्रोफाइलमध्ये तुमचा यूपीआय आयडी अद्ययावत ठेवू शकता.",
+      "gu": "ફસલકાર્ટ પર વજનની ખાતરી થયા પછી ખરીદદારની ચુકવણી સીધી તમારા યુપીઆઈ આઈડી કે બેંક ખાતામાં આવે છે. સાઇન ઇન કર્યા પછી તમે પ્રોફાઇલમાં તમારો યુપીઆઈ આઈડી અપડેટ રાખી શકો છો."
+    }
+  },
+  {
+    "id": "faq-27-dashboard",
+    "keywords": ["dashboard", "orders", "bids", "earnings", "डैशबोर्ड", "डॅशबोर्ड", "ડેશબોર્ડ"],
+    "action": { "type": "navigate", "target": "/dashboard" },
+    "question": {
+      "en": "Where can I see my listings, bids, and orders?",
+      "hi": "मैं अपनी दर्ज उपज, बोलियाँ और ऑर्डर कहाँ देख सकता हूँ?",
+      "mr": "माझी नोंदवलेली पिके, बोल्या आणि ऑर्डर्स कुठे पाहता येतील?",
+      "gu": "હું મારી નોંધાયેલી ઉપજ, બોલીઓ અને ઓર્ડર ક્યાં જોઈ શકું?"
+    },
+    "answer": {
+      "en": "Your Farmer Dashboard brings together active crop listings, buyer bids, recent orders, and seasonal earnings summaries in one place. Sign in to view your dashboard or manage your farm profile.",
+      "hi": "आपके किसान डैशबोर्ड में सक्रिय फसल लिस्टिंग, खरीदारों की बोलियाँ, हाल के ऑर्डर और कमाई का सारांश एक साथ दिखता है। अपना डैशबोर्ड देखने के लिए साइन इन करें।",
+      "mr": "तुमच्या शेतकरी डॅशबोर्डमध्ये सक्रिय पिकांची यादी, खरेदीदारांच्या बोल्या, अलीकडील ऑर्डर्स आणि उत्पन्नाचा सारांश एकाच ठिकाणी दिसतो. डॅशबोर्ड पाहण्यासाठी साइन इन करा.",
+      "gu": "તમારા ખેડૂત ડેશબોર્ડમાં સક્રિય પાકની યાદી, ખરીદદારોની બોલીઓ, તાજેતરના ઓર્ડર અને કમાણીનો સારાંશ એક જ જગ્યાએ દેખાય છે. ડેશબોર્ડ જોવા માટે સાઇન ઇન કરો."
+    }
+  },
+  {
+    "id": "faq-28-language-change",
+    "keywords": ["language", "hindi", "marathi", "gujarati", "english", "भाषा", "हिंदी", "मराठी", "ગુજરાતી"],
+    "action": null,
+    "question": {
+      "en": "Can I use FasalKart in Hindi, Marathi, or Gujarati?",
+      "hi": "क्या मैं फ़सलकार्ट को हिंदी, मराठी या गुजराती में चला सकता हूँ?",
+      "mr": "मी फसलकार्ट मराठी, हिंदी किंवा गुजराती भाषेत वापरू शकतो का?",
+      "gu": "શું હું ફસલકાર્ટ ગુજરાતી, હિન્દી કે મરાઠીમાં વાપરી શકું?"
+    },
+    "answer": {
+      "en": "Yes! FasalKart supports English, Hindi, Marathi, and Gujarati across every page and in this assistant. You can switch languages anytime using the globe selector in my header or the top navigation bar.",
+      "hi": "जी हाँ! फ़सलकार्ट और यह सहायक अंग्रेज़ी, हिंदी, मराठी और गुजराती चारों भाषाओं में काम करते हैं। आप ऊपर दिए गए भाषा बटन से कभी भी अपनी भाषा बदल सकते हैं।",
+      "mr": "होय! फसलकार्ट आणि हा मदतनीस इंग्रजी, हिंदी, मराठी आणि गुजराती या चारही भाषांमध्ये उपलब्ध आहेत. तुम्ही वरच्या भाषा पर्यायातून कधीही भाषा बदलू शकता.",
+      "gu": "હા! ફસલકાર્ટ અને આ સહાયક અંગ્રેજી, હિન્દી, મરાઠી અને ગુજરાતી ચારેય ભાષાઓમાં ઉપલબ્ધ છે. તમે ઉપરના ભાષા બટનથી ગમે ત્યારે ભાષા બદલી શકો છો."
+    }
+  },
+  {
+    "id": "faq-29-cart-checkout",
+    "keywords": ["cart", "buy", "order", "checkout", "कार्ट", "खरीदना", "खरेदी", "ખરીદી"],
+    "action": { "type": "navigate", "target": "/marketplace" },
+    "question": {
+      "en": "How do I order seeds or fertilizers from the Marketplace?",
+      "hi": "बाज़ार से बीज या खाद कैसे ऑर्डर करें?",
+      "mr": "बाजारपेठेतून बियाणे किंवा खते ऑर्डर कशी करावीत?",
+      "gu": "બજારમાંથી બિયારણ કે ખાતર કેવી રીતે ઓર્ડર કરવું?"
+    },
+    "answer": {
+      "en": "Browse the Marketplace, click 'Add to cart' on any product you need, and open the bag icon at the top to review quantities and proceed to checkout. You can also open any product card to read full details before ordering.",
+      "hi": "बाज़ार में जाकर ज़रूरी उत्पाद पर 'कार्ट में जोड़ें' दबाएं, फिर ऊपर बैग आइकन खोलकर मात्रा जांचें और चेकआउट पर आगे बढ़ें। ऑर्डर करने से पहले आप किसी भी उत्पाद का पूरा विवरण भी पढ़ सकते हैं।",
+      "mr": "बाजारपेठेत जाऊन हव्या असलेल्या उत्पादनावर 'कार्टमध्ये जोडा' क्लिक करा, नंतर वरच्या बॅग आयकॉनवरून प्रमाण तपासून चेकआउट करा. ऑर्डर करण्यापूर्वी तुम्ही उत्पादनाची संपूर्ण माहितीही पाहू शकता.",
+      "gu": "બજારમાં જઈને જરૂરી વસ્તુ પર 'કાર્ટમાં ઉમેરો' ક્લિક કરો, પછી ઉપરના બેગ આઇકનથી જથ્થો તપાસીને ચેકઆઉટ પર જાઓ. ઓર્ડર કરતા પહેલાં તમે વસ્તુની પૂરી વિગત પણ વાંચી શકો છો."
+    }
+  },
+  {
+    "id": "faq-30-soybean",
+    "keywords": ["soybean", "js-9560", "सोयाबीन", "સોયાબીન"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "What should I keep in mind when growing soybean?",
+      "hi": "सोयाबीन की खेती में किन बातों का ध्यान रखना चाहिए?",
+      "mr": "सोयाबीन लागवडीमध्ये कोणती काळजी घ्यावी?",
+      "gu": "સોયાબીનની ખેતીમાં કઈ બાબતોનું ધ્યાન રાખવું જોઈએ?"
+    },
+    "answer": {
+      "en": "Soybean grows best in well-drained black or medium soils without standing water, and timely weeding in the first month supports healthy pod fill. Check Crop Advisory for general schedules and confirm seed treatment and pest doses with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "सोयाबीन के लिए अच्छी जल निकासी वाली काली या मध्यम मिट्टी उपयुक्त होती है और पहले महीने में खरपतवार नियंत्रण से फलियां अच्छी भरती हैं। सामान्य जानकारी के लिए फसल सलाह देखें और बीज उपचार व दवा की मात्रा की पुष्टि कृषि विज्ञान केंद्र से करें।",
+      "mr": "सोयाबीनसाठी पाण्याचा चांगला निचरा होणारी काळी किंवा मध्यम जमीन उत्तम असते आणि पहिल्या महिन्यात तण नियंत्रणामुळे शेंगा चांगल्या भरतात. मार्गदर्शनासाठी पीक सल्ला पहा आणि बीजप्रक्रिया व मात्रेची खात्री कृषी विज्ञान केंद्राकडून करा.",
+      "gu": "સોયાબીન માટે પાણીના સારા નિકાલવાળી કાળી કે મધ્યમ જમીન અનુકૂળ રહે છે અને પ્રથમ મહિનામાં નિંદામણ નિયંત્રણથી શિંગો સારી ભરાય છે. પાક સલાહ જુઓ અને બીજ માવજત તથા દવાની માત્રા કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ખાતરી કરો."
+    }
+  },
+  {
+    "id": "faq-31-chickpea",
+    "keywords": ["chickpea", "chana", "gram", "चना", "हरभरा", "ચણા"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "Is chickpea suitable for limited irrigation farms?",
+      "hi": "क्या कम पानी वाले खेतों के लिए चना उपयुक्त है?",
+      "mr": "कमी पाण्याच्या शेतासाठी हरभरा योग्य पीक आहे का?",
+      "gu": "શું ઓછા પાણીવાળી જમીન માટે ચણા યોગ્ય પાક છે?"
+    },
+    "answer": {
+      "en": "Yes, chickpea (chana) is a hardy Rabi pulse that performs well with conserved soil moisture or one to two light irrigations at branching and pod formation. Watch for wilt or pod borer and confirm any control steps with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "हाँ, चना रबी की मज़बूत दलहनी फसल है जो खेत की नमी या शाखा व फली बनते समय एक-दो हल्की सिंचाई में अच्छी हो जाती है। उकठा या फली छेदक से बचाव के लिए स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से पुष्टि ज़रूर करें।",
+      "mr": "होय, हरभरा हे रब्बीतील टिकाऊ पीक असून जमिनीतील ओलाव्यावर किंवा फांद्या व घाटे भरताना एक-दोन हलक्या पाण्यात चांगले येते. मर रोग किंवा घाटे अळीसाठी कृषी अधिकारी किंवा कृषी विज्ञान केंद्राचा सल्ला घ्या.",
+      "gu": "હા, ચણા રવિ સીઝનનો મજબૂત કઠોળ પાક છે જે જમીનના ભેજ અથવા ડાળીઓ અને પોપટા બનતી વખતે એક-બે હળવા પિયતમાં સારો થાય છે. સુકારો કે પોપટા કોરી ખાનાર ઈયળ માટે કૃષિ વિજ્ઞાન કેન્દ્રની સલાહ લો."
+    }
+  },
+  {
+    "id": "faq-32-paddy",
+    "keywords": ["paddy", "rice", "basmati", "धान", "भात", "ડાંગર"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "What are key care tips for paddy cultivation?",
+      "hi": "धान की खेती में मुख्य देखभाल क्या रखनी चाहिए?",
+      "mr": "भात शेतीमध्ये कोणती मुख्य काळजी घ्यावी?",
+      "gu": "ડાંગરની ખેતીમાં કઈ મુખ્ય કાળજી રાખવી જોઈએ?"
+    },
+    "answer": {
+      "en": "Healthy nursery seedlings, proper transplanting spacing, and keeping bunds intact without deep stagnant water at late stages help paddy tiller strongly. Confirm fertilizer splits and pest sprays for your region with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "स्वस्थ नर्सरी पौध, रोपाई में सही दूरी और मेड़ों को मज़बूत रखना धान में अच्छे कल्ले लाने में मदद करता है। अपने क्षेत्र के लिए खाद की किस्तें और कीट नियंत्रण की मात्रा कृषि अधिकारी या कृषि विज्ञान केंद्र से पुष्टि करके ही अपनाएं।",
+      "mr": "निरोगी रोपवाटिका, लागवडीतील योग्य अंतर आणि बांधबंदिस्ती यामुळे भाताला चांगले फुटवे येतात. तुमच्या विभागासाठी खतांचे हप्ते आणि कीड नियंत्रणाची अचूक माहिती कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून तपासून घ्या.",
+      "gu": "તંદુરસ્ત ધરુવાડિયું, રોપણીમાં યોગ્ય અંતર અને મજબૂત પાળા રાખવાથી ડાંગરમાં સારી ફૂટ થાય છે. તમારા વિસ્તાર મુજબ ખાતરના હપ્તા અને દવાની માત્રા કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ખાતરી કરો."
+    }
+  },
+  {
+    "id": "faq-33-onion-curing",
+    "keywords": ["onion storage", "curing", "bulb", "प्याज भंडारण", "कांदा साठवण", "ડુંગળી સંગ્રહ"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "How should harvested onions be cured before storage or sale?",
+      "hi": "कटाई के बाद प्याज़ को बेचने या रखने से पहले कैसे सुखाना चाहिए?",
+      "mr": "काढणीनंतर कांदा साठवण्यापूर्वी किंवा विकण्यापूर्वी कसा वाळवावा?",
+      "gu": "કાપણી પછી ડુંગળી વેચવા કે સંગ્રહ કરતા પહેલાં કેવી રીતે સૂકવવી?"
+    },
+    "answer": {
+      "en": "Stop irrigation 10 to 15 days before harvest and cure harvested onion bulbs in shade with good airflow for a few days so outer skins dry evenly and neck rot stays low. Confirm ideal harvest readiness and storage practices with your Krishi Vigyan Kendra.",
+      "hi": "कटाई से 10–15 दिन पहले सिंचाई बंद करें और निकाले गए प्याज़ को हवादार छाया में कुछ दिन सुखाएं ताकि ऊपरी छिलका मज़बूत हो और सड़न न लगे। भंडारण और कटाई की सही तकनीक के लिए अपने कृषि विज्ञान केंद्र से सलाह लें।",
+      "mr": "काढणीपूर्वी 10–15 दिवस पाणी बंद करा आणि काढलेला कांदा हवेशीर सावलीत काही दिवस सुकवा, ज्यामुळे वरची साले मजबूत होतात व सड कमी होते. साठवणूक पद्धतीसाठी कृषी विज्ञान केंद्राचे मार्गदर्शन घ्या.",
+      "gu": "કાપણીના 10–15 દિવસ પહેલાં પિયત બંધ કરો અને કાઢેલી ડુંગળીને હવાદાર છાંયડામાં થોડા દિવસ સૂકવો જેથી ઉપરની છાલ મજબૂત થાય અને સડો ન થાય. સંગ્રહ પદ્ધતિ માટે કૃષિ વિજ્ઞાન કેન્દ્રની સલાહ લો."
+    }
+  },
+  {
+    "id": "faq-34-tomato",
+    "keywords": ["tomato", "blossom", "staking", "टमाटर", "टोमॅटो", "ટામેટા"],
+    "action": { "type": "filter", "category": "seeds" },
+    "question": {
+      "en": "What helps tomato plants produce clean, firm fruit?",
+      "hi": "टमाटर के पौधों में साफ और मज़बूत फल के लिए क्या मददगार है?",
+      "mr": "टोमॅटोच्या पिकाला चांगली फळे येण्यासाठी काय करावे?",
+      "gu": "ટામેટાના છોડમાં સારા અને મજબૂત ફળ માટે શું મદદરૂપ થાય છે?"
+    },
+    "answer": {
+      "en": "Raised beds, mulching, staking vines off damp soil, and steady moisture help reduce fruit rot and blossom-end issues in tomato. Check Seeds in our Marketplace and confirm any calcium or pest spray doses with your local agriculture officer or Krishi Vigyan Kendra.",
+      "hi": "टमाटर में उठी हुई क्यारियाँ, मल्चिंग, पौधों को सहारा देना और संतुलित नमी फल सड़न को कम करते हैं। बाज़ार में बीज देख सकते हैं, और किसी भी पोषक या कीट छिड़काव की मात्रा कृषि अधिकारी या कृषि विज्ञान केंद्र से पूछकर ही डालें।",
+      "mr": "गादीवाफे, मल्चिंग, वेलींना आधार देणे आणि नियमित ओलावा यामुळे टोमॅटोवरील फळकुज कमी होते. बाजारपेठेत बियाणे पहा, आणि कोणत्याही औषध किंवा खताच्या मात्रेची खात्री कृषी विज्ञान केंद्राकडून करा.",
+      "gu": "ગાદીપાળા, મલ્ચિંગ, છોડને ટેકો આપવો અને નિયમિત ભેજ જાળવવાથી ટામેટામાં ફળનો સડો ઘટે છે. બજારમાં બિયારણ જુઓ અને કોઈપણ ખાતર કે દવાના છંટકાવની માત્રા કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ખાતરી કરો."
+    }
+  },
+  {
+    "id": "faq-35-soil-moisture",
+    "keywords": ["mulching", "moisture", "dry spell", "drought", "नमी", "मल्चिंग", "ओलावा", "ભેજ"],
+    "action": { "type": "navigate", "target": "/weather" },
+    "question": {
+      "en": "How can I conserve soil moisture during dry spells?",
+      "hi": "सूखे के दिनों में खेत की नमी कैसे बचाई जा सकती है?",
+      "mr": "कोरड्या हवामानात जमिनीतील ओलावा कसा टिकवून ठेवावा?",
+      "gu": "સૂકા દિવસોમાં જમીનનો ભેજ કેવી રીતે જાળવી શકાય?"
+    },
+    "answer": {
+      "en": "Straw or organic mulching, shallow inter-cultivation to seal surface cracks, and irrigating during cool morning or evening hours reduce evaporation. Check your local agriculture officer or Krishi Vigyan Kendra for water-saving practices suited to your crop.",
+      "hi": "फसल अवशेष से मल्चिंग, हल्की गुड़ाई और सुबह या शाम के समय सिंचाई करने से वाष्पीकरण कम होता है और नमी टिकती है। अपनी फसल के लिए उपयुक्त जल-संरक्षण तरीकों के लिए कृषि विज्ञान केंद्र से सलाह लें।",
+      "mr": "पालापाचोळ्याचे आच्छादन (मल्चिंग), हलकी कोळपणी आणि सकाळी किंवा संध्याकाळी पाणी दिल्यास बाष्पीभवन कमी होऊन ओलावा टिकतो. अधिक उपायांसाठी कृषी विज्ञान केंद्राशी संपर्क साधा.",
+      "gu": "પાકના અવશેષોનું મલ્ચિંગ, હળવી ખેડ અને સવારે કે સાંજે પિયત આપવાથી બાષ્પીભવન ઘટે છે અને ભેજ જળવાઈ રહે છે. તમારા પાક મુજબ યોગ્ય પદ્ધતિ માટે કૃષિ વિજ્ઞાન કેન્દ્રની સલાહ લો."
+    }
+  },
+  {
+    "id": "faq-36-crop-rotation",
+    "keywords": ["rotation", "intercrop", "pulse", "legume", "फसल चक्र", "पीक फेरपालट", "પાક ફેરબદલી"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "Why should farmers practice crop rotation?",
+      "hi": "खेती में फसल चक्र क्यों अपनाना चाहिए?",
+      "mr": "शेतीमध्ये पीक फेरपालट का करावी?",
+      "gu": "ખેતીમાં પાક ફેરબદલી કેમ કરવી જોઈએ?"
+    },
+    "answer": {
+      "en": "Rotating cereals with pulse crops like chickpea or soybean helps naturally enrich soil nitrogen and breaks recurring pest and weed cycles. Ask your local agriculture officer or Krishi Vigyan Kendra for a rotation plan suited to your village.",
+      "hi": "अनाज वाली फसलों के बाद चना या सोयाबीन जैसी दलहनी फसल बोने से मिट्टी में प्राकृतिक नाइट्रोजन बढ़ती है और कीट-खरपतवार का चक्र टूटता है। अपने क्षेत्र के लिए सही फसल चक्र की सलाह कृषि विज्ञान केंद्र से लें।",
+      "mr": "तृणधान्यानंतर हरभरा किंवा सोयाबीनसारखी कडधान्ये घेतल्यास जमिनीत नैसर्गिक नत्र वाढते आणि कीड-रोगांची साखळी तुटते. तुमच्या भागासाठी योग्य नियोजनासाठी कृषी विज्ञान केंद्राचा सल्ला घ्या.",
+      "gu": "અનાજના પાક પછી ચણા કે સોયાબીન જેવા કઠોળ વાવવાથી જમીનમાં કુદરતી નાઇટ્રોજન વધે છે અને જીવાત-નિંદામણનું ચક્ર તૂટે છે. તમારા વિસ્તાર મુજબ પાક ફેરબદલી માટે કૃષિ વિજ્ઞાન કેન્દ્રની સલાહ લો."
+    }
+  },
+  {
+    "id": "faq-37-drainage",
+    "keywords": ["waterlogging", "drainage", "flood", "जलभराव", "निचरा", "પાણી ભરાવું"],
+    "action": { "type": "navigate", "target": "/weather" },
+    "question": {
+      "en": "What should I do if heavy rain causes waterlogging?",
+      "hi": "तेज़ बारिश से खेत में पानी भर जाए तो क्या करें?",
+      "mr": "अति पावसामुळे शेतात पाणी साचल्यास काय करावे?",
+      "gu": "ભારે વરસાદથી ખેતરમાં પાણી ભરાઈ જાય તો શું કરવું?"
+    },
+    "answer": {
+      "en": "Clear field bunds and drainage channels promptly so excess water drains out before roots suffocate, especially in onion, soybean, and vegetable plots. Once water recedes, check with your local agriculture officer or Krishi Vigyan Kendra before applying recovery nutrients.",
+      "hi": "जड़ों को नुकसान से बचाने के लिए मेड़ों और नालियों को तुरंत खोलकर फालतू पानी निकालें, खासकर प्याज़, सोयाबीन और सब्ज़ी की फसलों में। पानी निकलने के बाद किसी भी खाद या छिड़काव से पहले कृषि अधिकारी या कृषि विज्ञान केंद्र से सलाह लें।",
+      "mr": "मुळे कुजू नयेत म्हणून बांध व चर तातडीने मोकळे करून जास्तीचे पाणी बाहेर काढा, विशेषतः कांदा, सोयाबीन आणि भाजीपाला पिकांमध्ये. पाणी ओसरल्यानंतर कोणतेही खत किंवा औषध देण्यापूर्वी कृषी विज्ञान केंद्राचा सल्ला घ्या.",
+      "gu": "મૂળને નુકસાન ન થાય તે માટે ખાસ કરીને ડુંગળી, સોયાબીન અને શાકભાજીના ખેતરમાંથી પાળા અને નાળા ખોલી વધારાનું પાણી તરત કાઢો. પાણી ઓસર્યા પછી કોઈપણ ખાતર કે દવા આપતા પહેલાં કૃષિ વિજ્ઞાન કેન્દ્રની સલાહ લો."
+    }
+  },
+  {
+    "id": "faq-38-kvk-support",
+    "keywords": ["kvk", "krishi vigyan", "agriculture officer", "helpline", "support", "सहायता", "मदत", "સહાય"],
+    "action": { "type": "navigate", "target": "/about" },
+    "question": {
+      "en": "Who should I contact for exact chemical doses or local farm issues?",
+      "hi": "दवा की सही मात्रा या स्थानीय खेती की समस्या के लिए किससे संपर्क करें?",
+      "mr": "औषधांचे अचूक प्रमाण किंवा स्थानिक शेती समस्यांसाठी कोणाशी संपर्क साधावा?",
+      "gu": "દવાની ચોક્કસ માત્રા કે સ્થાનિક ખેતીની સમસ્યા માટે કોનો સંપર્ક કરવો?"
+    },
+    "answer": {
+      "en": "Always confirm exact fertilizer doses, chemical pesticides, and local disease treatment with your district Krishi Vigyan Kendra (KVK) or local government agriculture officer before use. For FasalKart platform help, you can also view our support details on the About page.",
+      "hi": "किसी भी खाद या रासायनिक दवा की सटीक मात्रा की पुष्टि उपयोग से पहले अपने जिले के कृषि विज्ञान केंद्र (KVK) या स्थानीय कृषि अधिकारी से ज़रूर करें। फ़सलकार्ट सहायता केंद्र की जानकारी आप 'हमारे बारे में' पेज पर देख सकते हैं।",
+      "mr": "कोणतेही खत किंवा रासायनिक औषध वापरण्यापूर्वी अचूक प्रमाणाची खात्री तुमच्या जिल्ह्यातील कृषी विज्ञान केंद्र (KVK) किंवा स्थानिक कृषी अधिकाऱ्याकडून करा. फसलकार्ट मदतीची माहिती 'आमच्याबद्दल' पानावर आहे.",
+      "gu": "કોઈપણ ખાતર કે રાસાયણિક દવા વાપરતા પહેલાં ચોક્કસ માત્રાની ખાતરી તમારા જિલ્લાના કૃષિ વિજ્ઞાન કેન્દ્ર (KVK) અથવા સ્થાનિક કૃષિ અધિકારી પાસેથી અવશ્ય કરો. ફસલકાર્ટ સહાયની માહિતી 'અમારા વિશે' પેજ પર ઉપલબ્ધ છે."
+    }
+  },
+  {
+    "id": "faq-39-apmc-compliance",
+    "keywords": ["apmc", "verified", "fpo", "quality", "trust", "भरोसा", "गुणवत्ता", "ગુણવત્તા"],
+    "action": { "type": "navigate", "target": "/about" },
+    "question": {
+      "en": "How does FasalKart verify sellers and inputs?",
+      "hi": "फ़सलकार्ट विक्रेताओं और उत्पादों की जांच कैसे करता है?",
+      "mr": "फसलकार्ट विक्रेते आणि साहित्याची खात्री कशी करते?",
+      "gu": "ફસલકાર્ટ વિક્રેતાઓ અને વસ્તુઓની ગુણવત્તા કેવી રીતે ચકાસે છે?"
+    },
+    "answer": {
+      "en": "FasalKart showcases inputs from FPOs and tested cooperative suppliers alongside transparent APMC sample rate comparisons. Learn more about our standards and farmer support desk on the About page.",
+      "hi": "फ़सलकार्ट विश्वसनीय किसान उत्पादक संगठनों (FPO) और जांचे गए आपूर्तिकर्ताओं के उत्पाद तथा पारदर्शी मंडी भाव दिखाता है। हमारे मानकों और सहायता केंद्र के बारे में अधिक जानने के लिए 'हमारे बारे में' पेज देखें।",
+      "mr": "फसलकार्ट विश्वासू शेतकरी उत्पादक संस्था (FPO) आणि तपासलेल्या पुरवठादारांचे साहित्य तसेच पारदर्शक बाजार भाव दर्शवते. अधिक माहितीसाठी 'आमच्याबद्दल' पान पहा.",
+      "gu": "ફસલકાર્ટ વિશ્વસનીય ખેડૂત ઉત્પાદક સંઘો (FPO) અને ચકાસાયેલા સપ્લાયરોના ઉત્પાદનો તથા પારદર્શક મંડી ભાવ બતાવે છે. વધુ માહિતી માટે 'અમારા વિશે' પેજ જુઓ."
+    }
+  },
+  {
+    "id": "faq-40-greeting",
+    "keywords": ["hello", "hi", "namaste", "namaskar", "hey", "नमस्ते", "नमस्कार", "નમસ્તે", "કેમ છો"],
+    "action": null,
+    "question": {
+      "en": "Hello! Who are you?",
+      "hi": "नमस्ते! आप कौन हैं?",
+      "mr": "नमस्कार! तुम्ही कोण आहात?",
+      "gu": "નમસ્તે! તમે કોણ છો?"
+    },
+    "answer": {
+      "en": "Namaste! I am Kisan Mitra, your FasalKart guide. I can help you explore today's sample mandi prices, seasonal crop advisories, seeds and fertilizers, or weekly weather forecasts.",
+      "hi": "नमस्ते! मैं किसान मित्र हूँ, आपका फ़सलकार्ट मार्गदर्शक। मैं आपको सैंपल मंडी भाव, मौसमी फसल सलाह, बीज-खाद और साप्ताहिक मौसम देखने में मदद कर सकता हूँ।",
+      "mr": "नमस्कार! मी किसान मित्र आहे, तुमचा फसलकार्ट मार्गदर्शक. मी तुम्हाला नमुना बाजार भाव, पीक सल्ला, बियाणे-खते आणि आठवड्याचे हवामान पाहण्यात मदत करू शकतो.",
+      "gu": "નમસ્તે! હું કિસાન મિત્ર છું, તમારો ફસલકાર્ટ માર્ગદર્શક. હું તમને સેમ્પલ મંડી ભાવ, મોસમી પાક સલાહ, બિયારણ-ખાતર અને સાપ્તાહિક હવામાન જોવામાં મદદ કરી શકું છું."
+    }
+  },
+  {
+    "id": "faq-41-yield-question",
+    "keywords": ["yield", "production", "quintal", "acre", "उपज कितनी", "उत्पादन", "ઉત્પાદન"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "How much yield can I expect per acre?",
+      "hi": "प्रति एकड़ कितनी उपज मिल सकती है?",
+      "mr": "प्रति एकर किती उत्पादन मिळू शकते?",
+      "gu": "એકર દીઠ કેટલું ઉત્પાદન મળી શકે?"
+    },
+    "answer": {
+      "en": "Actual harvest yield depends on local weather, soil health, irrigation, and timely management, so exact yields cannot be guaranteed. You can see sample reference ranges in Crop Advisory and consult your local agriculture officer or Krishi Vigyan Kendra for realistic local estimates.",
+      "hi": "असली उपज मौसम, मिट्टी की उर्वरता, पानी और समय पर देखभाल पर निर्भर करती है, इसलिए पक्का आंकड़ा तय नहीं बताया जा सकता। आप फसल सलाह में सैंपल संदर्भ देख सकते हैं और स्थानीय अनुमान के लिए कृषि विज्ञान केंद्र से बात करें।",
+      "mr": "प्रत्यक्ष उत्पादन हे हवामान, जमिनीचा कस, पाणी आणि व्यवस्थापनावर अवलंबून असते, त्यामुळे ठराविक आकडा सांगता येत नाही. तुम्ही पीक सल्ल्यामध्ये नमुना माहिती पाहू शकता आणि स्थानिक अंदाजासाठी कृषी विज्ञान केंद्राशी संपर्क साधा.",
+      "gu": "સાચું ઉત્પાદન હવામાન, જમીનની ફળદ્રુપતા, પિયત અને યોગ્ય માવજત પર આધારિત હોય છે, તેથી ચોક્કસ આંકડો કહી શકાય નહીં. તમે પાક સલાહમાં નમૂના રેન્જ જોઈ શકો છો અને સ્થાનિક અંદાજ માટે કૃષિ વિજ્ઞાન કેન્દ્રની સલાહ લો."
+    }
+  },
+  {
+    "id": "faq-42-chemical-safety",
+    "keywords": ["pesticide dose", "chemical", "mix spray", "poison", "रासायनिक", "कीटकनाशक प्रमाण", "દવા મિક્સ"],
+    "action": { "type": "navigate", "target": "/advisory" },
+    "question": {
+      "en": "Can you tell me the exact chemical pesticide dose to spray?",
+      "hi": "क्या आप छिड़काव के लिए रासायनिक दवा की सटीक मात्रा बता सकते हैं?",
+      "mr": "फवारणीसाठी रासायनिक औषधाचे अचूक प्रमाण सांगू शकता का?",
+      "gu": "શું તમે છંટકાવ માટે રાસાયણિક દવાની ચોક્કસ માત્રા જણાવી શકો?"
+    },
+    "answer": {
+      "en": "For your safety and crop health, I only share general farming guidance and never prescribe exact chemical doses. Please confirm the exact chemical, dilution, protective gear, and waiting period with your local agriculture officer or Krishi Vigyan Kendra before spraying.",
+      "hi": "आपकी सुरक्षा और फसल की भलाई के लिए मैं केवल सामान्य सलाह देता हूँ और रासायनिक दवाओं की सटीक मात्रा तय नहीं करता। छिड़काव से पहले सही दवा, घोल की मात्रा और सुरक्षा नियमों की पुष्टि अपने कृषि अधिकारी या कृषि विज्ञान केंद्र से अवश्य करें।",
+      "mr": "तुमच्या सुरक्षिततेसाठी आणि पिकाच्या आरोग्यासाठी मी फक्त सामान्य मार्गदर्शन करतो आणि रासायनिक औषधांचे अचूक प्रमाण सांगत नाही. फवारणीपूर्वी योग्य औषध व मात्रेची खात्री कृषी अधिकारी किंवा कृषी विज्ञान केंद्राकडून नक्की करा.",
+      "gu": "તમારી સુરક્ષા અને પાકની સલામતી માટે હું માત્ર સામાન્ય માર્ગદર્શન આપું છું અને રાસાયણિક દવાની ચોક્કસ માત્રા આપતો નથી. છંટકાવ પહેલાં યોગ્ય દવા, પ્રમાણ અને સલામતીની ખાતરી કૃષિ અધિકારી કે કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી કરો."
+    }
+  },
+  {
+    "id": "faq-43-profile-settings",
+    "keywords": ["sign in", "account", "profile", "alerts", "sms", "साइन इन", "प्रोफाइल", "खाते", "પ્રોફાઇલ"],
+    "action": { "type": "navigate", "target": "/sign-in" },
+    "question": {
+      "en": "How do I sign in to manage alerts and my farm profile?",
+      "hi": "अलर्ट और अपनी प्रोफ़ाइल संभालने के लिए साइन इन कैसे करूँ?",
+      "mr": "सूचना आणि माझे प्रोफाइल व्यवस्थापित करण्यासाठी साइन इन कसे करावे?",
+      "gu": "એલર્ટ અને મારી પ્રોફાઇલ મેનેજ કરવા માટે સાઇન ઇન કેવી રીતે કરવું?"
+    },
+    "answer": {
+      "en": "You can sign in using the Sign In page to access your Farmer Dashboard, update your village and UPI payout details in Profile, and manage mandi or weather alert preferences in Settings.",
+      "hi": "आप साइन इन पेज से लॉग इन करके अपना किसान डैशबोर्ड देख सकते हैं, प्रोफ़ाइल में गाँव व यूपीआई जानकारी भर सकते हैं और सेटिंग्स में मंडी व मौसम अलर्ट चुन सकते हैं।",
+      "mr": "तुम्ही साइन इन पानावरून लॉग इन करून शेतकरी डॅशबोर्ड पाहू शकता, प्रोफाइलमध्ये गाव व यूपीआय तपशील अद्ययावत करू शकता आणि सेटिंग्जमध्ये भाव व हवामान अलर्ट निवडू शकता.",
+      "gu": "તમે સાઇન ઇન પેજ પરથી લોગ ઇન કરીને ખેડૂત ડેશબોર્ડ જોઈ શકો છો, પ્રોફાઇલમાં ગામ અને યુપીઆઈ વિગતો અપડેટ કરી શકો છો અને સેટિંગ્સમાં મંડી તથા હવામાન એલર્ટ પસંદ કરી શકો છો."
+    }
+  },
+  {
+    "id": "faq-44-unrelated-redirect",
+    "keywords": ["code", "python", "movie", "cricket", "politics", "stock market", "recipe", "joke"],
+    "action": null,
+    "question": {
+      "en": "Can you help with non-farming topics like coding or movies?",
+      "hi": "क्या आप खेती के अलावा कोडिंग या फिल्मों जैसे विषयों पर मदद कर सकते हैं?",
+      "mr": "तुम्ही शेतीव्यतिरिक्त इतर विषयांवर मदत करू शकता का?",
+      "gu": "શું તમે ખેતી સિવાયના અન્ય વિષયોમાં મદદ કરી શકો?"
+    },
+    "answer": {
+      "en": "I appreciate you asking, but as Kisan Mitra I focus strictly on farming, crop care, inputs, weather, and guiding you through FasalKart. Tell me which crop you are planning or check Marketplace, Market Prices, or Weather!",
+      "hi": "पूछने के लिए धन्यवाद, लेकिन किसान मित्र के रूप में मैं केवल खेती, फसल देखभाल, बीज-खाद, मौसम और फ़सलकार्ट सेवाओं में ही मदद करता हूँ। बताइए, आप किस फसल या मंडी के बारे में जानना चाहते हैं?",
+      "mr": "विचारल्याबद्दल धन्यवाद, पण किसान मित्र म्हणून मी फक्त शेती, पिकांची काळजी, बियाणे-खते, हवामान आणि फसलकार्ट सेवांबाबतच मदत करतो. तुम्हाला कोणत्या पिकाबद्दल किंवा बाजार भावाबद्दल विचारायचे आहे?",
+      "gu": "પૂછવા બદલ આભાર, પરંતુ કિસાન મિત્ર તરીકે હું ફક્ત ખેતી, પાક સંભાળ, બિયારણ-ખાતર, હવામાન અને ફસલકાર્ટ સેવાઓમાં જ મદદ કરું છું. જણાવો, તમે કયા પાક કે મંડી ભાવ વિશે જાણવા માંગો છો?"
+    }
+  }
+]

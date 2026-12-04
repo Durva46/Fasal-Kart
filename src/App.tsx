@@ -26,6 +26,7 @@ const Dashboard = lazy(() => import('./pages/Dashboard'));
 const Profile = lazy(() => import('./pages/Profile'));
 const Settings = lazy(() => import('./pages/Settings'));
 const DesignSystem = lazy(() => import('./pages/DesignSystem'));
+const AssistantPreview = lazy(() => import('./pages/AssistantPreview'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
 const ROUTE_TITLES: Record<string, string> = {
@@ -43,6 +44,7 @@ const ROUTE_TITLES: Record<string, string> = {
   '/profile': 'Profile | FasalKart',
   '/settings': 'Settings | FasalKart',
   '/design-system': 'Design System | FasalKart',
+  '/assistant-preview': 'Assistant Preview | FasalKart',
 };
 
 function RouteTitleManager() {
@@ -138,6 +140,7 @@ function App() {
                 }
               />
               <Route path="/design-system" element={<DesignSystem />} />
+              <Route path="/assistant-preview" element={<AssistantPreview />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </AnimatePresence>

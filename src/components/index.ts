@@ -7,4 +7,13 @@ export { CartDrawer } from './CartDrawer';
 export { Layout } from './Layout';
 export { ProtectedRoute } from './ProtectedRoute';
 export { PageTransition, ScrollToTop } from './PageTransition';
+export {
+  KisanMitra,
+  FasalKartAssistant,
+  ASSISTANT_NAME,
+  KISAN_MITRA_STATES,
+  type KisanMitraState,
+  type KisanMitraProps,
+  type KisanMitraSize,
+} from './assistant';
 export * from './ui';

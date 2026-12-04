@@ -139,7 +139,10 @@ export function HeroSection() {
       {/* Main Editorial Copy */}
       <div className="relative z-10 editorial-container my-auto py-12 sm:py-16">
         <div className="editorial-grid">
-          <div className="col-span-12 lg:col-span-10 space-y-8">
+          <div
+            data-tour-id="tour-home"
+            className="col-span-12 lg:col-span-10 space-y-8"
+          >
             <h1 className="font-display text-display-xl sm:text-display-2xl font-normal text-ivory-50">
               {headlineLines.map((line, idx) => (
                 <span key={`${line}-${idx}`} className="block overflow-hidden pb-1">

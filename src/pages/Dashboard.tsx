@@ -242,7 +242,10 @@ export function Dashboard() {
 
               {/* Overview Metrics */}
               {showAll && (
-                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+                <div
+                  data-tour-id="tour-dashboard"
+                  className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4"
+                >
                   {metrics.map((m) => (
                     <div
                       key={m.label}

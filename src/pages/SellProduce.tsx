@@ -190,7 +190,11 @@ export function SellProduce() {
             </div>
           </div>
 
-          <form onSubmit={handlePublish} className="space-y-10">
+          <form
+            data-tour-id="tour-sell"
+            onSubmit={handlePublish}
+            className="space-y-10"
+          >
             {/* Step 1: Crop Details */}
             {step === 1 && (
               <div className="space-y-8">
