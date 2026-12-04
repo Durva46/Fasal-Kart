@@ -23,12 +23,56 @@ export const NAV_LINKS = [
   { to: '/weather', key: 'nav.weather', label: 'Weather' },
   { to: '/advisory', key: 'nav.advisory', label: 'Advisory' },
   { to: '/crop-calendar', key: 'nav.cropCalendar', label: 'Crop Calendar' },
-];
-
-export const MOBILE_NAV_LINKS = [
-  ...NAV_LINKS,
   { to: '/about', key: 'nav.about', label: 'About' },
 ];
+
+export const MOBILE_NAV_LINKS = NAV_LINKS;
+
+const COMPACT_PRIMARY_LINKS = NAV_LINKS.slice(0, 3);
+const COMPACT_OVERFLOW_LINKS = NAV_LINKS.slice(3, 5);
+const ABOUT_LINK = NAV_LINKS[5];
+
+function EditorialNavLink({
+  to,
+  label,
+  isLightOnHero,
+}: {
+  to: string;
+  label: string;
+  isLightOnHero: boolean;
+}) {
+  return (
+    <NavLink
+      to={to}
+      className={({ isActive }) =>
+        cn(
+          'group relative py-1 font-sans text-sm tracking-tight whitespace-nowrap transition-colors duration-300',
+          isLightOnHero
+            ? isActive
+              ? 'text-ivory-50 font-medium'
+              : 'text-ivory-50/80 hover:text-ivory-50'
+            : isActive
+            ? 'text-forest-900 font-medium'
+            : 'text-ink-900/75 hover:text-ink-900'
+        )
+      }
+    >
+      {({ isActive }) => (
+        <>
+          <span>{label}</span>
+          <span
+            aria-hidden="true"
+            className={cn(
+              'absolute left-0 -bottom-0.5 h-px w-full origin-left transition-transform duration-500 ease-editorial',
+              isLightOnHero ? 'bg-ivory-50' : 'bg-forest-900',
+              isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
+            )}
+          />
+        </>
+      )}
+    </NavLink>
+  );
+}
 
 /**
  * Editorial sticky/fixed header: transparent at top, blurred ivory on scroll
@@ -40,10 +84,16 @@ export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const [alertsOpen, setAlertsOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
 
   const langRef = useRef<HTMLDivElement | null>(null);
   const alertsRef = useRef<HTMLDivElement | null>(null);
+  const moreRef = useRef<HTMLDivElement | null>(null);
   const location = useLocation();
+
+  const isOverflowActive = COMPACT_OVERFLOW_LINKS.some(
+    (item) => location.pathname === item.to
+  );
 
   const { language, setLanguage, options } = useLanguage();
   const localeKey = language.toLowerCase() as LocaleKey;
@@ -68,6 +118,7 @@ export function Header() {
     setMobileOpen(false);
     setLangOpen(false);
     setAlertsOpen(false);
+    setMoreOpen(false);
   }, [location.pathname]);
 
   useEffect(() => {
@@ -78,9 +129,23 @@ export function Header() {
       if (alertsRef.current && !alertsRef.current.contains(e.target as Node)) {
         setAlertsOpen(false);
       }
+      if (moreRef.current && !moreRef.current.contains(e.target as Node)) {
+        setMoreOpen(false);
+      }
+    };
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setLangOpen(false);
+        setAlertsOpen(false);
+        setMoreOpen(false);
+      }
     };
     document.addEventListener('mousedown', handleOutside);
-    return () => document.removeEventListener('mousedown', handleOutside);
+    window.addEventListener('keydown', handleKey);
+    return () => {
+      document.removeEventListener('mousedown', handleOutside);
+      window.removeEventListener('keydown', handleKey);
+    };
   }, []);
 
   return (
@@ -93,7 +158,7 @@ export function Header() {
             : 'bg-transparent border-b border-transparent py-5'
         )}
       >
-        <div className="editorial-container flex items-center justify-between gap-6">
+        <div className="editorial-container flex items-center justify-between gap-3 xl:gap-6">
           {/* Serif Wordmark */}
           <Link
             to="/"
@@ -105,49 +170,114 @@ export function Header() {
             FasalKart
           </Link>
 
-          {/* Desktop Navigation */}
+          {/* Desktop Navigation (1200px–1920px: all links inline) */}
           <nav
             aria-label="Primary navigation"
-            className="hidden lg:flex items-center gap-6 xl:gap-8"
+            className="hidden min-[1200px]:flex items-center gap-5 min-[1340px]:gap-7"
           >
             {NAV_LINKS.map((link) => (
-              <NavLink
+              <EditorialNavLink
                 key={link.to}
                 to={link.to}
-                className={({ isActive }) =>
-                  cn(
-                    'group relative py-1 font-sans text-sm tracking-tight transition-colors duration-300',
-                    isLightOnHero
-                      ? isActive
-                        ? 'text-ivory-50 font-medium'
-                        : 'text-ivory-50/80 hover:text-ivory-50'
-                      : isActive
-                      ? 'text-forest-900 font-medium'
-                      : 'text-ink-900/75 hover:text-ink-900'
-                  )
-                }
-              >
-                {({ isActive }) => (
-                  <>
-                    <span>{t(link.key)}</span>
-                    <span
-                      aria-hidden="true"
-                      className={cn(
-                        'absolute left-0 -bottom-0.5 h-px w-full origin-left transition-transform duration-500 ease-editorial',
-                        isLightOnHero ? 'bg-ivory-50' : 'bg-forest-900',
-                        isActive
-                          ? 'scale-x-100'
-                          : 'scale-x-0 group-hover:scale-x-100'
-                      )}
-                    />
-                  </>
-                )}
-              </NavLink>
+                label={t(link.key)}
+                isLightOnHero={isLightOnHero}
+              />
             ))}
           </nav>
 
+          {/* Compact Desktop Navigation (1024px–1199px: overflow into More dropdown) */}
+          <nav
+            aria-label="Primary navigation"
+            className="hidden lg:flex min-[1200px]:hidden items-center gap-4"
+          >
+            {COMPACT_PRIMARY_LINKS.map((link) => (
+              <EditorialNavLink
+                key={link.to}
+                to={link.to}
+                label={t(link.key)}
+                isLightOnHero={isLightOnHero}
+              />
+            ))}
+
+            <div ref={moreRef} className="relative">
+              <button
+                type="button"
+                onClick={() => setMoreOpen((prev) => !prev)}
+                aria-expanded={moreOpen}
+                aria-haspopup="menu"
+                className={cn(
+                  'group relative py-1 font-sans text-sm tracking-tight whitespace-nowrap inline-flex items-center gap-1 transition-colors duration-300 cursor-pointer',
+                  isLightOnHero
+                    ? isOverflowActive
+                      ? 'text-ivory-50 font-medium'
+                      : 'text-ivory-50/80 hover:text-ivory-50'
+                    : isOverflowActive
+                    ? 'text-forest-900 font-medium'
+                    : 'text-ink-900/75 hover:text-ink-900'
+                )}
+              >
+                <span>{t('nav.more')}</span>
+                <ChevronDown
+                  strokeWidth={1.5}
+                  className={cn(
+                    'w-3.5 h-3.5 transition-transform duration-300',
+                    moreOpen && 'rotate-180'
+                  )}
+                />
+                <span
+                  aria-hidden="true"
+                  className={cn(
+                    'absolute left-0 -bottom-0.5 h-px w-full origin-left transition-transform duration-500 ease-editorial',
+                    isLightOnHero ? 'bg-ivory-50' : 'bg-forest-900',
+                    isOverflowActive || moreOpen
+                      ? 'scale-x-100'
+                      : 'scale-x-0 group-hover:scale-x-100'
+                  )}
+                />
+              </button>
+
+              <AnimatePresence>
+                {moreOpen && (
+                  <motion.div
+                    role="menu"
+                    initial={{ opacity: 0, y: 6 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 4 }}
+                    transition={{ duration: 0.25, ease: EDITORIAL_EASE }}
+                    className="absolute left-0 mt-2 w-48 rounded-card bg-ivory-50 border border-ink-900/15 py-1.5 z-50"
+                  >
+                    {COMPACT_OVERFLOW_LINKS.map((link) => (
+                      <NavLink
+                        key={link.to}
+                        to={link.to}
+                        role="menuitem"
+                        onClick={() => setMoreOpen(false)}
+                        className={({ isActive }) =>
+                          cn(
+                            'block w-full px-4 py-2 text-left text-xs transition-colors',
+                            isActive
+                              ? 'text-forest-900 font-medium bg-sage-300/25'
+                              : 'text-ink-900/80 hover:bg-ink-900/[0.04]'
+                          )
+                        }
+                      >
+                        {t(link.key)}
+                      </NavLink>
+                    ))}
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
+            <EditorialNavLink
+              to={ABOUT_LINK.to}
+              label={t(ABOUT_LINK.key)}
+              isLightOnHero={isLightOnHero}
+            />
+          </nav>
+
           {/* Right Controls */}
-          <div className="flex items-center gap-3 sm:gap-4">
+          <div className="flex items-center gap-2 xl:gap-3 shrink-0">
             {/* Language Selector */}
             <div ref={langRef} className="relative hidden sm:block">
               <button
