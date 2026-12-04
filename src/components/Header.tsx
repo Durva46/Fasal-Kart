@@ -23,6 +23,10 @@ export const NAV_LINKS = [
   { to: '/weather', key: 'nav.weather', label: 'Weather' },
   { to: '/advisory', key: 'nav.advisory', label: 'Advisory' },
   { to: '/crop-calendar', key: 'nav.cropCalendar', label: 'Crop Calendar' },
+];
+
+export const MOBILE_NAV_LINKS = [
+  ...NAV_LINKS,
   { to: '/about', key: 'nav.about', label: 'About' },
 ];
 

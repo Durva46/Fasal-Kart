@@ -39,7 +39,7 @@ const ROUTE_TITLES: Record<string, string> = {
   '/advisory': 'Crop Advisory | FasalKart',
   '/crop-calendar': 'Crop Calendar | FasalKart',
   '/sell': 'List Your Produce | FasalKart',
-  '/about': 'About | FasalKart',
+  '/about': 'About the Creator | FasalKart',
   '/checkout': 'Checkout | FasalKart',
   '/order-confirmation': 'Order Confirmed | FasalKart',
   '/sign-in': 'Sign In | FasalKart',

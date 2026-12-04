@@ -7,7 +7,7 @@ import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../lib/motion';
 import { useLanguage, useCart, useAuth, useLowDataMode } from '../hooks';
 import { cn } from '../lib/cn';
 import { Button } from './ui/Button';
-import { NAV_LINKS } from './Header';
+import { MOBILE_NAV_LINKS } from './Header';
 
 interface MobileMenuProps {
   isOpen: boolean;
@@ -71,7 +71,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
 
           {/* Large Staggered Links */}
           <nav aria-label="Mobile links" className="my-auto py-8 space-y-2">
-            {NAV_LINKS.map((link, index) => (
+            {MOBILE_NAV_LINKS.map((link, index) => (
               <div
                 key={link.to}
                 className="overflow-hidden border-b border-ivory-50/10 py-2"

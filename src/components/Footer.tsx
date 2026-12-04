@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowRight } from 'lucide-react';
+import { CREATOR_DATA } from '../data/creator';
 import { Label } from './ui/Typography';
 
 const LINK_COLUMNS = [
@@ -130,7 +131,18 @@ export function Footer() {
 
         {/* Bottom Thin Divider & Legal Links */}
         <div className="pt-8 border-t border-ivory-50/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-sage-300/80">
-          <p>© {new Date().getFullYear()} FasalKart. {t('footer.rights')}</p>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <p>© {new Date().getFullYear()} FasalKart. {t('footer.rights')}</p>
+            <span aria-hidden="true" className="text-ivory-50/25 hidden sm:inline">
+              ·
+            </span>
+            <Link
+              to="/about"
+              className="text-ivory-50/90 hover:text-ochre-500 underline underline-offset-4 decoration-ivory-50/25 transition-colors"
+            >
+              {t('footer.creatorCredit', { name: CREATOR_DATA.name })}
+            </Link>
+          </div>
           <div className="flex flex-wrap items-center gap-6">
             <Link to="/about" className="hover:text-ivory-50 transition-colors">
               {t('footer.privacy')}

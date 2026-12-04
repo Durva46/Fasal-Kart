@@ -61,13 +61,14 @@
     "colAdvisory": "Advisory",
     "linkRegionalWeather": "Regional Weather",
     "linkCropCalendar": "Crop Calendar",
-    "linkAbout": "About FasalKart",
+    "linkAbout": "About the Creator",
     "colSupport": "Support",
     "linkSignIn": "Sign in",
     "rights": "All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Trade",
-    "compliance": "APMC Compliance"
+    "compliance": "APMC Compliance",
+    "creatorCredit": "Designed and built by {{name}}"
   },
   "common": {
     "addToCart": "Add to cart",
@@ -558,7 +559,7 @@
       "openAdvisory": "Open Crop Advisory",
       "openSell": "Open List Your Produce",
       "openDashboard": "Open Dashboard",
-      "openAbout": "Learn more about FasalKart",
+      "openAbout": "Open About the Creator",
       "openSignIn": "Go to Sign In",
       "filterCategory": "Show {{category}} in Marketplace",
       "highlightElement": "Highlight on page",
@@ -716,5 +717,62 @@
     "indicatorOn": "Low Data Mode on",
     "turnOff": "Turn off Low Data Mode",
     "off": "Off"
+  },
+  "aboutCreator": {
+    "pageTitle": "About the Creator | FasalKart",
+    "metaDescription": "About Durva Patel, an AIML student at Charotar University of Science and Technology (CHARUSAT) who designed, built and deployed FasalKart.",
+    "eyebrow": "About the Creator",
+    "heroHeadline": "Built by {{firstName}}",
+    "role": "AIML Student, Designer and Developer",
+    "shortBio": "I am Durva Patel, an AIML student at CHARUSAT. I designed, built and deployed FasalKart entirely on my own, combining machine learning, voice technology and thoughtful design to make everyday farming tasks simpler.",
+    "whySectionLabel": "Motivation",
+    "whySectionTitle": "Why I Built This",
+    "whyIBuiltThis": "From the very first day of engineering, I have wanted to help make India a country where every person can connect with technology and use it to make everyday tasks and life easier. FasalKart is my first step toward that goal, starting with the people who feed the nation: our farmers.",
+    "builtSectionLabel": "Architecture & Craft",
+    "builtSectionTitle": "What I Built",
+    "features": {
+      "marketplace": {
+        "title": "Marketplace",
+        "description": "Searchable catalog of seeds, fertilizers, tools and equipment with persistent cart and checkout."
+      },
+      "marketPricesForecast": {
+        "title": "Market Prices with ML Price Forecast",
+        "description": "Mandi rate tables paired with 4-week price forecast bands and baseline error comparisons."
+      },
+      "cropCalendar": {
+        "title": "Crop Calendar and Reminders",
+        "description": "Stage-by-stage crop scheduler with calendar downloads and browser reminder alerts."
+      },
+      "kisanMitra": {
+        "title": "Kisan Mitra voice assistant and guided tour",
+        "description": "Voice-ready bilingual guide with offline FAQ fallback and interactive site walkthrough."
+      },
+      "multilingual": {
+        "title": "Four languages (English, Hindi, Marathi, Gujarati)",
+        "description": "Persistent interface translations written in clear, everyday language for growers."
+      },
+      "lowData": {
+        "title": "Low Data Mode",
+        "description": "Lightweight WebP imagery, system fonts and reduced motion for slower rural networks."
+      }
+    },
+    "skillsSectionLabel": "Stack",
+    "skillsSectionTitle": "Skills and Tools",
+    "learnedSectionLabel": "Reflections",
+    "learnedSectionTitle": "What I Learned",
+    "learned": {
+      "0": "How to train and evaluate a price forecasting model, comparing it with a simple baseline and being honest about its accuracy and limits.",
+      "1": "How to build a voice-enabled assistant with speech recognition, speech output and a language model, and how to keep it reliable with an offline fallback.",
+      "2": "How to design for real users: multiple languages, slow internet and simple, trustworthy interfaces, then deploy and debug on Vercel."
+    },
+    "acknowledgementsLabel": "Gratitude",
+    "acknowledgementsTitle": "Acknowledgements",
+    "contactSectionLabel": "Get in Touch",
+    "contactSectionTitle": "Connect with the creator",
+    "contact": {
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "closingNote": "FasalKart is a prototype built with sample data."
   }
 }

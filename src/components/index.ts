@@ -1,6 +1,6 @@
 export { CustomCursor } from './CustomCursor';
 export { BrandedLoader } from './BrandedLoader';
-export { Header, NAV_LINKS } from './Header';
+export { Header, NAV_LINKS, MOBILE_NAV_LINKS } from './Header';
 export { MobileMenu } from './MobileMenu';
 export { Footer } from './Footer';
 export { CartDrawer } from './CartDrawer';

@@ -746,5 +746,43 @@
       "mr": "विचारल्याबद्दल धन्यवाद, पण किसान मित्र म्हणून मी फक्त शेती, पिकांची काळजी, बियाणे-खते, हवामान आणि फसलकार्ट सेवांबाबतच मदत करतो. तुम्हाला कोणत्या पिकाबद्दल किंवा बाजार भावाबद्दल विचारायचे आहे?",
       "gu": "પૂછવા બદલ આભાર, પરંતુ કિસાન મિત્ર તરીકે હું ફક્ત ખેતી, પાક સંભાળ, બિયારણ-ખાતર, હવામાન અને ફસલકાર્ટ સેવાઓમાં જ મદદ કરું છું. જણાવો, તમે કયા પાક કે મંડી ભાવ વિશે જાણવા માંગો છો?"
     }
+  },
+  {
+    "id": "faq-45-about-creator",
+    "keywords": [
+      "who made",
+      "made this website",
+      "who built",
+      "built this",
+      "who created",
+      "creator",
+      "developer",
+      "author",
+      "designer",
+      "durva",
+      "durva patel",
+      "charusat",
+      "किसने बनाया",
+      "किसने बनाई",
+      "निर्माता",
+      "कोणी बनवली",
+      "कोणी बनवले",
+      "कोणी तयार",
+      "કોણે બનાવ્યું",
+      "કોણે બનાવી"
+    ],
+    "action": { "type": "navigate", "target": "/about" },
+    "question": {
+      "en": "Who made this website?",
+      "hi": "यह वेबसाइट किसने बनाई है?",
+      "mr": "ही वेबसाइट कोणी बनवली आहे?",
+      "gu": "આ વેબસાઇટ કોણે બનાવી છે?"
+    },
+    "answer": {
+      "en": "FasalKart was designed, built, and deployed by Durva Patel, an AIML student at Charotar University of Science and Technology (CHARUSAT). Would you like to open the About page to read her story and project details?",
+      "hi": "फ़सलकार्ट को Charotar University of Science and Technology (CHARUSAT) की AIML छात्रा Durva Patel ने अकेले डिज़ाइन, विकसित और डिप्लॉय किया है। क्या आप उनके बारे में जानने के लिए परिचय पेज खोलना चाहेंगे?",
+      "mr": "फसलकार्ट हे Charotar University of Science and Technology (CHARUSAT) येथील AIML विद्यार्थिनी Durva Patel यांनी स्वतः डिझाइन, तयार आणि डिप्लॉय केले आहे. त्यांच्याबद्दल अधिक वाचण्यासाठी तुम्ही आमच्याबद्दल पान उघडू शकता.",
+      "gu": "ફસલકાર્ટને Charotar University of Science and Technology (CHARUSAT) ના AIML વિદ્યાર્થી Durva Patel દ્વારા જાતે ડિઝાઇન, તૈયાર અને ડિપ્લોય કરવામાં આવ્યું છે. તેમના વિશે વધુ વાંચવા માટે તમે પરિચય પેજ ખોલી શકો છો."
+    }
   }
 ]
