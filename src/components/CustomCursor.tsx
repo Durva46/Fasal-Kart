@@ -1,14 +1,17 @@
 import { useEffect, useState } from 'react';
 import { motion, useMotionValue, useSpring, useReducedMotion } from 'framer-motion';
+import { useLowDataMode } from '../hooks/useLowDataMode';
 
 const INTERACTIVE_SELECTOR =
   'a, button, [role="button"], input, select, textarea, label, [data-cursor="interactive"]';
 
 /**
  * Desktop-only editorial pointer dot that expands smoothly over interactive controls.
+ * Disabled in Low Data Mode or reduced motion.
  */
 export function CustomCursor() {
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
   const [active, setActive] = useState(false);
   const [visible, setVisible] = useState(false);
   const [hoveringInteractive, setHoveringInteractive] = useState(false);
@@ -23,7 +26,7 @@ export function CustomCursor() {
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const finePointer = window.matchMedia('(pointer: fine)').matches;
-    if (!finePointer || shouldReduceMotion) {
+    if (!finePointer || shouldReduceMotion || isLowData) {
       setActive(false);
       return;
     }
@@ -51,7 +54,7 @@ export function CustomCursor() {
       document.removeEventListener('mouseleave', handleLeave);
       document.removeEventListener('mouseenter', handleEnter);
     };
-  }, [mouseX, mouseY, shouldReduceMotion, visible]);
+  }, [mouseX, mouseY, shouldReduceMotion, isLowData, visible]);
 
   if (!active) return null;
 

@@ -4,6 +4,8 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import farmerStories from '../data/farmerStories.json';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../lib/motion';
+import { getOptimizedImageProps } from '../lib/imageOptimizer';
+import { useLowDataMode } from '../hooks/useLowDataMode';
 import { Section } from '../components/ui/Section';
 import { Label } from '../components/ui/Typography';
 
@@ -15,8 +17,15 @@ export function FarmerStoriesSection() {
   const { t } = useTranslation();
   const [index, setIndex] = useState(0);
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
 
   const current = farmerStories[index] || farmerStories[0];
+  const portraitProps = getOptimizedImageProps(current.portrait, {
+    isLowData,
+    widthNormal: 900,
+    widthLow: 380,
+    sizes: '(max-width: 1024px) 100vw, 40vw',
+  });
 
   const prevStory = () => {
     setIndex((i) => (i - 1 + farmerStories.length) % farmerStories.length);
@@ -35,7 +44,7 @@ export function FarmerStoriesSection() {
             <AnimatePresence mode="wait">
               <motion.img
                 key={current.id}
-                src={current.portrait}
+                {...portraitProps}
                 alt={current.portraitAlt}
                 loading="lazy"
                 decoding="async"

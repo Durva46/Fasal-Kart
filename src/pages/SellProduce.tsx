@@ -2,6 +2,8 @@ import { useState, type ChangeEvent, type FormEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Upload, X } from 'lucide-react';
+import { useLowDataMode } from '../hooks';
+import { getOptimizedImageProps } from '../lib/imageOptimizer';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../lib/motion';
 import { cn } from '../lib/cn';
 import {
@@ -40,6 +42,7 @@ const FORM_STEPS = [
 export function SellProduce() {
   const { t } = useTranslation();
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
 
   const [step, setStep] = useState(1);
   const [crop, setCrop] = useState('Sharbati Wheat');
@@ -296,7 +299,11 @@ export function SellProduce() {
                   {photoPreview ? (
                     <div className="relative aspect-[16/9] rounded-card overflow-hidden border border-ink-900/15">
                       <img
-                        src={photoPreview}
+                        {...getOptimizedImageProps(photoPreview, {
+                          isLowData,
+                          widthNormal: 900,
+                          widthLow: 420,
+                        })}
                         alt="Uploaded crop preview"
                         className="w-full h-full object-cover"
                       />

@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useState } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { useLenis } from './hooks/useLenis';
+import { useLowDataMode } from './hooks/useLowDataMode';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from './lib/motion';
 import {
   CustomCursor,
@@ -19,6 +20,7 @@ const OrderConfirmation = lazy(() => import('./pages/OrderConfirmation'));
 const MarketPrices = lazy(() => import('./pages/MarketPrices'));
 const Weather = lazy(() => import('./pages/Weather'));
 const Advisory = lazy(() => import('./pages/Advisory'));
+const CropCalendar = lazy(() => import('./pages/CropCalendar'));
 const SellProduce = lazy(() => import('./pages/SellProduce'));
 const About = lazy(() => import('./pages/About'));
 const SignIn = lazy(() => import('./pages/SignIn'));
@@ -35,6 +37,7 @@ const ROUTE_TITLES: Record<string, string> = {
   '/market-prices': 'Market Prices | FasalKart',
   '/weather': 'Weather | FasalKart',
   '/advisory': 'Crop Advisory | FasalKart',
+  '/crop-calendar': 'Crop Calendar | FasalKart',
   '/sell': 'List Your Produce | FasalKart',
   '/about': 'About | FasalKart',
   '/checkout': 'Checkout | FasalKart',
@@ -66,16 +69,17 @@ function App() {
   useLenis();
   const location = useLocation();
   const shouldReduceMotion = useReducedMotion();
-  const [showSplash, setShowSplash] = useState(!shouldReduceMotion);
+  const { isLowData } = useLowDataMode();
+  const [showSplash, setShowSplash] = useState(!shouldReduceMotion && !isLowData);
 
   useEffect(() => {
-    if (shouldReduceMotion) {
+    if (shouldReduceMotion || isLowData) {
       setShowSplash(false);
       return;
     }
     const timer = setTimeout(() => setShowSplash(false), 900);
     return () => clearTimeout(timer);
-  }, [shouldReduceMotion]);
+  }, [shouldReduceMotion, isLowData]);
 
   return (
     <>
@@ -111,6 +115,7 @@ function App() {
               <Route path="/market-prices" element={<MarketPrices />} />
               <Route path="/weather" element={<Weather />} />
               <Route path="/advisory" element={<Advisory />} />
+              <Route path="/crop-calendar" element={<CropCalendar />} />
               <Route path="/sell" element={<SellProduce />} />
               <Route path="/about" element={<About />} />
               <Route path="/sign-in" element={<SignIn />} />

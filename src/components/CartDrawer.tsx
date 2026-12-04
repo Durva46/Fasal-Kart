@@ -2,7 +2,8 @@ import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Minus, Plus, Trash2 } from 'lucide-react';
-import { useCart } from '../hooks';
+import { useCart, useLowDataMode } from '../hooks';
+import { getOptimizedImageProps } from '../lib/imageOptimizer';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../lib/motion';
 import { Drawer } from './ui/Drawer';
 import { Button } from './ui/Button';
@@ -15,6 +16,7 @@ export function CartDrawer() {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
   const {
     items,
     totalCount,
@@ -88,7 +90,12 @@ export function CartDrawer() {
                     {item.image && (
                       <div className="w-14 h-14 rounded-[8px] overflow-hidden border border-ink-900/10 bg-sage-300/20 shrink-0">
                         <img
-                          src={item.image}
+                          {...getOptimizedImageProps(item.image, {
+                            isLowData,
+                            widthNormal: 200,
+                            widthLow: 140,
+                            sizes: '56px',
+                          })}
                           alt={item.name}
                           loading="lazy"
                           decoding="async"

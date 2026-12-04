@@ -1,18 +1,21 @@
 import { useEffect } from 'react';
 import Lenis from 'lenis';
 import { gsap, ScrollTrigger } from '../lib/motion';
+import { useLowDataMode } from './useLowDataMode';
 
 /**
  * Initializes Lenis smooth scrolling synchronized with GSAP ScrollTrigger,
- * automatically bypassing smooth scroll when prefers-reduced-motion is enabled.
+ * automatically bypassing smooth scroll when prefers-reduced-motion or Low Data Mode is enabled.
  */
 export function useLenis(): void {
+  const { isLowData } = useLowDataMode();
+
   useEffect(() => {
     const prefersReducedMotion =
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    if (prefersReducedMotion) {
+    if (prefersReducedMotion || isLowData) {
       return;
     }
 
@@ -35,5 +38,5 @@ export function useLenis(): void {
       gsap.ticker.remove(tick);
       lenis.destroy();
     };
-  }, []);
+  }, [isLowData]);
 }

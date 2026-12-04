@@ -10,6 +10,9 @@ import {
   User,
   Settings as SettingsIcon,
   LogOut,
+  Check,
+  ShoppingBag,
+  Calendar as CalendarIcon,
 } from 'lucide-react';
 import {
   ResponsiveContainer,
@@ -21,7 +24,9 @@ import {
   Tooltip,
 } from 'recharts';
 import dashboardData from '../data/dashboardData.json';
-import { useAuth } from '../hooks/useAuth';
+import { useAuth, useCropCalendar, useLanguage, useLowDataMode } from '../hooks';
+import { getOptimizedImageProps } from '../lib/imageOptimizer';
+import type { LocaleKey } from '../lib/cropCalendar';
 import { EDITORIAL_EASE } from '../lib/motion';
 import { cn } from '../lib/cn';
 import {
@@ -74,6 +79,10 @@ type DashboardTab = 'overview' | 'listings' | 'orders' | 'notifications';
 export function Dashboard() {
   const { t } = useTranslation();
   const { user, logout } = useAuth();
+  const { isLowData } = useLowDataMode();
+  const { language } = useLanguage();
+  const localeKey = language.toLowerCase() as LocaleKey;
+  const { todayTasks, overdueTasks, toggleTaskDone } = useCropCalendar();
   const navigate = useNavigate();
 
   const [activeTab, setActiveTab] = useState<DashboardTab>('overview');
@@ -261,6 +270,89 @@ export function Dashboard() {
                 </div>
               )}
 
+              {/* Today's Tasks from Crop Calendar */}
+              {showAll && (
+                <div className="rounded-card border border-ink-900/12 bg-white p-6 space-y-5">
+                  <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-ink-900/10">
+                    <div className="space-y-1">
+                      <Label accent>{t('calendar.dashboard.eyebrow')}</Label>
+                      <Heading as="h3" size="sm">
+                        {t('calendar.dashboard.title')}
+                      </Heading>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      {overdueTasks.length > 0 && (
+                        <Badge tone="ochre" dot>
+                          {t('calendar.summaryOverdue', {
+                            count: overdueTasks.length,
+                          })}
+                        </Badge>
+                      )}
+                      <Button variant="text" to="/crop-calendar">
+                        {t('calendar.dashboard.viewCalendar')}
+                      </Button>
+                    </div>
+                  </div>
+
+                  {todayTasks.length === 0 ? (
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-2">
+                      <div className="flex items-center gap-3 text-stone-500">
+                        <CalendarIcon className="w-4 h-4 shrink-0" strokeWidth={1.5} />
+                        <Body size="sm">{t('calendar.dashboard.noTasksToday')}</Body>
+                      </div>
+                      <Button variant="secondary" size="sm" to="/crop-calendar">
+                        {t('calendar.dashboard.planCrop')}
+                      </Button>
+                    </div>
+                  ) : (
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      {todayTasks.map((task) => (
+                        <div
+                          key={task.taskId}
+                          className="rounded-card border border-forest-900/25 bg-sage-300/15 p-4 space-y-3"
+                        >
+                          <div className="flex items-start justify-between gap-3">
+                            <div className="space-y-1">
+                              <span className="text-[11px] uppercase tracking-[0.1em] font-medium text-forest-700">
+                                {task.cropName[localeKey] || task.cropName.en}
+                              </span>
+                              <p className="font-display text-lg text-ink-900 leading-snug">
+                                {task.title[localeKey] || task.title.en}
+                              </p>
+                            </div>
+                            <button
+                              type="button"
+                              onClick={() => toggleTaskDone(task.taskId)}
+                              aria-label={t('calendar.markDone')}
+                              className="min-h-[32px] px-3 py-1 rounded-pill border border-forest-900/25 bg-ivory-50 text-xs font-medium text-forest-900 hover:bg-forest-900 hover:text-ivory-50 inline-flex items-center gap-1.5 shrink-0 transition-colors cursor-pointer"
+                            >
+                              <Check className="w-3.5 h-3.5" strokeWidth={2} />
+                              <span>{t('calendar.markDone')}</span>
+                            </button>
+                          </div>
+
+                          <p className="text-xs text-ink-900/80">
+                            {task.tip[localeKey] || task.tip.en}
+                          </p>
+
+                          {task.recommendedCategory && (
+                            <Link
+                              to={`/marketplace?category=${encodeURIComponent(
+                                task.recommendedCategory
+                              )}`}
+                              className="inline-flex items-center gap-1.5 text-xs font-medium text-forest-900 underline underline-offset-4 decoration-ochre-500 hover:text-forest-700"
+                            >
+                              <ShoppingBag className="w-3.5 h-3.5" strokeWidth={1.75} />
+                              <span>{t('calendar.buyRecommended')}</span>
+                            </Link>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+
               {/* Earnings Chart + Notifications Panel */}
               {(showAll || activeTab === 'notifications') && (
                 <div className="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
@@ -394,7 +486,11 @@ export function Dashboard() {
                       >
                         <div className="aspect-[16/10] overflow-hidden border-b border-ink-900/10">
                           <img
-                            src={lot.image}
+                            {...getOptimizedImageProps(lot.image, {
+                              isLowData,
+                              widthNormal: 640,
+                              widthLow: 320,
+                            })}
                             alt={lot.crop}
                             loading="lazy"
                             decoding="async"

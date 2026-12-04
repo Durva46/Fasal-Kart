@@ -4,6 +4,8 @@ import { useTranslation } from 'react-i18next';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Star } from 'lucide-react';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../../lib/motion';
+import { getOptimizedImageProps } from '../../lib/imageOptimizer';
+import { useLowDataMode } from '../../hooks/useLowDataMode';
 import { cn } from '../../lib/cn';
 import { Label } from '../ui/Typography';
 import { Button } from '../ui/Button';
@@ -33,8 +35,16 @@ interface ProductCardProps {
 export function ProductCard({ product, index, onQuickAdd }: ProductCardProps) {
   const { t } = useTranslation();
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
   const [imgError, setImgError] = useState(false);
   const [justAdded, setJustAdded] = useState(false);
+
+  const imgProps = getOptimizedImageProps(product.image, {
+    isLowData,
+    widthNormal: 800,
+    widthLow: 340,
+    sizes: '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw',
+  });
 
   const outOfStock = product.stock <= 0;
   const lowStock = product.stock > 0 && product.stock <= 8;
@@ -68,7 +78,7 @@ export function ProductCard({ product, index, onQuickAdd }: ProductCardProps) {
         >
           {!imgError && product.image ? (
             <img
-              src={product.image}
+              {...imgProps}
               alt={product.name}
               loading="lazy"
               decoding="async"

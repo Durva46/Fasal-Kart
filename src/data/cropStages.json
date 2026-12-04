@@ -1,0 +1,1106 @@
+[
+  {
+    "id": "wheat",
+    "season": "Rabi",
+    "name": {
+      "en": "Wheat (HD-2967)",
+      "hi": "गेहूं (HD-2967)",
+      "mr": "गहू (HD-2967)",
+      "gu": "ઘઉં (HD-2967)"
+    },
+    "stages": [
+      {
+        "id": "wheat-prep",
+        "stageType": "land_prep",
+        "dayOffset": -7,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Level plot & mix compost",
+          "hi": "खेत समतल करें व कम्पोस्ट मिलाएं",
+          "mr": "शेत सपाट करून सेंद्रिय खत मिसळा",
+          "gu": "ખેતર સમતળ કરી કમ્પોસ્ટ ભેળવો"
+        },
+        "tip": {
+          "en": "Prepare a fine seedbed with basal vermicompost and pre-sowing moisture.",
+          "hi": "हल्की नमी के साथ वर्मीकम्पोस्ट मिलाकर भुरभुरी क्यारी तैयार करें।",
+          "mr": "हळुवार ओलाव्यासह गांडूळ खत मिसळून पेरणीयोग्य वाफा तयार करा.",
+          "gu": "હળવા ભેજ સાથે વર્મીકમ્પોસ્ટ ભેળવી ભરભરી જમીન તૈયાર કરો."
+        }
+      },
+      {
+        "id": "wheat-sow",
+        "stageType": "sowing",
+        "dayOffset": 0,
+        "recommendedCategory": "Seeds",
+        "title": {
+          "en": "Drill treated wheat seeds",
+          "hi": "उपचारित गेहूं बीज की बुवाई करें",
+          "mr": "प्रक्रिया केलेल्या गव्हाची पेरणी करा",
+          "gu": "માવજત કરેલા ઘઉંના બીજની વાવણી કરો"
+        },
+        "tip": {
+          "en": "Sow certified seed at 5 cm depth and 20 cm row spacing for even germination.",
+          "hi": "एकसमान अंकुरण के लिए 5 सेमी गहराई और 20 सेमी कतार दूरी पर बुवाई करें।",
+          "mr": "समान उगवणीसाठी 5 सेमी खोलीवर आणि 20 सेमी ओळीतील अंतरावर पेरणी करा.",
+          "gu": "એકસરખા ઉગાવા માટે 5 સેમી ઊંડાઈ અને 20 સેમી હારના અંતરે વાવણી કરો."
+        }
+      },
+      {
+        "id": "wheat-irr1",
+        "stageType": "irrigation",
+        "dayOffset": 21,
+        "recommendedCategory": "Equipment",
+        "title": {
+          "en": "CRI stage first irrigation",
+          "hi": "CRI अवस्था में पहली सिंचाई करें",
+          "mr": "मुकुटमुळे फुटण्याच्या वेळी पहिले पाणी द्या",
+          "gu": "મુગટમૂળ અવસ્થાએ પ્રથમ પિયત આપો"
+        },
+        "tip": {
+          "en": "Crown Root Initiation at day 21 is critical—apply light, uniform irrigation.",
+          "hi": "21वें दिन ताज जड़ बनते समय हल्की और समान सिंचाई करना बहुत ज़रूरी है।",
+          "mr": "21व्या दिवशी मुकुटमुळे फुटताना हलके व समप्रमाणात पाणी द्या.",
+          "gu": "21મા દિવસે મુગટમૂળ બનતી વખતે હળવું અને એકસરખું પિયત આપો."
+        }
+      },
+      {
+        "id": "wheat-fert1",
+        "stageType": "fertilizer",
+        "dayOffset": 23,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "First nitrogen top-dressing",
+          "hi": "पहली नाइट्रोजन टॉप-ड्रेसिंग करें",
+          "mr": "नत्र खताचा पहिला हप्ता द्या",
+          "gu": "નાઇટ્રોજન ખાતરનો પ્રથમ હપ્તો આપો"
+        },
+        "tip": {
+          "en": "Apply split nitrogen after irrigation; confirm dose with your local KVK.",
+          "hi": "सिंचाई के बाद पहली किस्त डालें; सटीक मात्रा कृषि विज्ञान केंद्र से पुष्टि करें।",
+          "mr": "पाण्यानंतर नत्राचा हप्ता द्या; अचूक प्रमाण कृषी विज्ञान केंद्राकडून तपासा.",
+          "gu": "પિયત પછી પ્રથમ હપ્તો આપો; ચોક્કસ માત્રા કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ખાતરી કરો."
+        }
+      },
+      {
+        "id": "wheat-weed",
+        "stageType": "weeding",
+        "dayOffset": 32,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Inter-row weeding check",
+          "hi": "निराई-गुड़ाई व खरपतवार जांच",
+          "mr": "तण नियंत्रण व कोळपणी करा",
+          "gu": "નિંદામણ દૂર કરી આંતરખેડ કરો"
+        },
+        "tip": {
+          "en": "Remove Phalaris minor and broad-leaf weeds before tillers close the canopy.",
+          "hi": "कल्ले फैलने से पहले गुल्ली-डंडा और चौड़ी पत्ती वाले खरपतवार निकालें।",
+          "mr": "फुटवे पसरण्यापूर्वी शेतातील तण वेळेत काढून टाका.",
+          "gu": "ફૂટ વધે તે પહેલાં ખેતરમાંથી નિંદામણ દૂર કરો."
+        }
+      },
+      {
+        "id": "wheat-pest",
+        "stageType": "pest_check",
+        "dayOffset": 55,
+        "recommendedCategory": "Crop Protection",
+        "title": {
+          "en": "Scout for aphids & yellow rust",
+          "hi": "माहू व पीला रतुआ की जांच करें",
+          "mr": "मावा व पिवळ्या तांबेऱ्याची तपासणी करा",
+          "gu": "મોલોમશી અને પીળા ગેરુની તપાસ કરો"
+        },
+        "tip": {
+          "en": "Inspect shaded borders weekly; confirm any spray with your agriculture officer.",
+          "hi": "हर सप्ताह मेड़ों की जांच करें; किसी भी दवा से पहले कृषि अधिकारी से पूछें।",
+          "mr": "दर आठवड्याला बांधाजवळ तपासणी करा; फवारणीपूर्वी कृषी अधिकाऱ्याचा सल्ला घ्या.",
+          "gu": "દર અઠવાડિયે શેઢા તપાસો; કોઈપણ દવા પહેલાં કૃષિ અધિકારીની સલાહ લો."
+        }
+      },
+      {
+        "id": "wheat-harvest",
+        "stageType": "harvest",
+        "dayOffset": 135,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Harvest golden mature grain",
+          "hi": "पकी हुई सुनहरी फसल की कटाई करें",
+          "mr": "पक्व झालेल्या पिकाची कापणी करा",
+          "gu": "પાકી ગયેલા સોનેરી પાકની કાપણી કરો"
+        },
+        "tip": {
+          "en": "Harvest when grain moisture reaches ~12–14% and straw turns crisp golden.",
+          "hi": "दाने सख्त और भूसा सुनहरा होने पर (~12–14% नमी) कटाई करें।",
+          "mr": "दाणे कडक होऊन पीक सोनेरी झाल्यावर (~12–14% ओलावा) कापणी करा.",
+          "gu": "દાણા કડક અને પાક સોનેરી થાય ત્યારે (~12–14% ભેજ) કાપણી કરો."
+        }
+      }
+    ]
+  },
+  {
+    "id": "rice",
+    "season": "Kharif",
+    "name": {
+      "en": "Paddy / Rice (Basmati 1121)",
+      "hi": "धान (बासमती 1121)",
+      "mr": "भात (बासमती 1121)",
+      "gu": "ડાંગર (બાસમતી 1121)"
+    },
+    "stages": [
+      {
+        "id": "rice-prep",
+        "stageType": "land_prep",
+        "dayOffset": -10,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Bund repair & nursery prep",
+          "hi": "मेड़ मरम्मत और नर्सरी तैयारी",
+          "mr": "बांध दुरुस्ती व रोपवाटिका तयारी",
+          "gu": "પાળા સમારકામ અને ધરુવાડિયું તૈયાર કરો"
+        },
+        "tip": {
+          "en": "Raise clean nursery beds with well-rotted compost and repair plot bunds.",
+          "hi": "सड़ी गोबर खाद से साफ नर्सरी क्यारी बनाएं और खेत की मेड़ें मज़बूत करें।",
+          "mr": "कुजलेले शेणखत वापरून रोपवाटिका तयार करा आणि बांध घट्ट करा.",
+          "gu": "કોહવાયેલું ખાતર નાખી ધરુવાડિયું તૈયાર કરો અને પાળા મજબૂત કરો."
+        }
+      },
+      {
+        "id": "rice-sow",
+        "stageType": "sowing",
+        "dayOffset": 0,
+        "recommendedCategory": "Seeds",
+        "title": {
+          "en": "Sow treated paddy nursery",
+          "hi": "उपचारित धान नर्सरी की बुवाई करें",
+          "mr": "प्रक्रिया केलेल्या भाताची पेरणी करा",
+          "gu": "માવજત કરેલા ડાંગરના બીજ વાવો"
+        },
+        "tip": {
+          "en": "Soak and treat certified paddy seed before sowing evenly on wet nursery beds.",
+          "hi": "प्रमाणित बीज को भिगोकर व उपचारित कर गीली नर्सरी क्यारी में समान बोएं।",
+          "mr": "प्रमाणित बियाणे भिजवून व प्रक्रिया करून रोपवाटिकेत समप्रमाणात पेरा.",
+          "gu": "પ્રમાણિત બીજ પલાળી અને માવજત કરીને ધરુવાડિયામાં એકસરખું વાવો."
+        }
+      },
+      {
+        "id": "rice-irr",
+        "stageType": "irrigation",
+        "dayOffset": 25,
+        "recommendedCategory": "Equipment",
+        "title": {
+          "en": "Transplant & keep shallow water",
+          "hi": "रोपाई व हल्का पानी बनाए रखें",
+          "mr": "लागवड करून उथळ पाणी ठेवा",
+          "gu": "રોપણી કરી છીછરું પાણી રાખો"
+        },
+        "tip": {
+          "en": "Transplant 21–25 day seedlings at 20×15 cm and keep 2–3 cm shallow water.",
+          "hi": "21–25 दिन की पौध 20×15 सेमी दूरी पर लगाएं और 2–3 सेमी पानी रखें।",
+          "mr": "21–25 दिवसांची रोपे 20×15 सेमी अंतरावर लावून 2–3 सेमी पाणी ठेवा.",
+          "gu": "21–25 દિવસના ધરુની 20×15 સેમી અંતરે રોપણી કરી 2–3 સેમી પાણી રાખો."
+        }
+      },
+      {
+        "id": "rice-fert",
+        "stageType": "fertilizer",
+        "dayOffset": 38,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Active tillering nutrient split",
+          "hi": "कल्ले फूटते समय पोषक तत्व दें",
+          "mr": "फुटवे येताना खताचा हप्ता द्या",
+          "gu": "ફૂટ આવતી વખતે ખાતરનો હપ્તો આપો"
+        },
+        "tip": {
+          "en": "Top-dress nitrogen and check zinc status; verify doses with your KVK.",
+          "hi": "कल्ले बनते समय नाइट्रोजन व ज़िंक जांचें; मात्रा कृषि विज्ञान केंद्र से पूछें।",
+          "mr": "फुटवे फुटताना नत्र व झिंक तपासा; प्रमाण कृषी विज्ञान केंद्राकडून खात्री करा.",
+          "gu": "ફૂટ સમયે નાઇટ્રોજન અને ઝિંક તપાસો; માત્રા કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી જાણી લો."
+        }
+      },
+      {
+        "id": "rice-weed",
+        "stageType": "weeding",
+        "dayOffset": 42,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Cono-weeder / hand weeding",
+          "hi": "कोनो-वीडर या हाथ से निराई करें",
+          "mr": "कोनो-वीडर किंवा खुरपणीने तण काढा",
+          "gu": "કોનો-વીડર કે હાથથી નિંદામણ કરો"
+        },
+        "tip": {
+          "en": "Use a rotary cono-weeder between rows to aerate roots and suppress weeds.",
+          "hi": "कतारों के बीच कोनो-वीडर चलाकर खरपतवार हटाएं और जड़ों को हवा दें।",
+          "mr": "ओळींमध्ये कोनो-वीडर चालवून तण काढा व मुळांना हवा खेळती ठेवा.",
+          "gu": "હાર વચ્ચે કોનો-વીડર ચલાવી નિંદામણ દૂર કરો અને મૂળને હવા આપો."
+        }
+      },
+      {
+        "id": "rice-pest",
+        "stageType": "pest_check",
+        "dayOffset": 68,
+        "recommendedCategory": "Crop Protection",
+        "title": {
+          "en": "Check stem borer & leaf folder",
+          "hi": "तना छेदक व पत्ती लपेटक जांचें",
+          "mr": "खोडकीड व पाने गुंडाळणाऱ्या अळीची तपासणी",
+          "gu": "ગાભમારાની ઈયળ અને પાન વાળનારની તપાસ"
+        },
+        "tip": {
+          "en": "Watch for dead-hearts or folded leaves; consult your KVK before spraying.",
+          "hi": "सूखी गोभ या मुड़ी पत्तियाँ दिखें तो छिड़काव से पहले कृषि अधिकारी से सलाह लें।",
+          "mr": "सुके गाभे किंवा गुंडाळलेली पाने दिसल्यास कृषी अधिकाऱ्याचा सल्ला घ्या.",
+          "gu": "સૂકી ડૂંખ કે વળેલા પાન દેખાય તો છંટકાવ પહેલાં કૃષિ અધિકારીની સલાહ લો."
+        }
+      },
+      {
+        "id": "rice-harvest",
+        "stageType": "harvest",
+        "dayOffset": 130,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Drain plot & harvest paddy",
+          "hi": "पानी निकालकर धान की कटाई करें",
+          "mr": "पाणी काढून भात कापणी करा",
+          "gu": "પાણી નિતારી ડાંગરની કાપણી કરો"
+        },
+        "tip": {
+          "en": "Drain standing water 10 days earlier and harvest when 85% of panicles turn golden.",
+          "hi": "10 दिन पहले पानी निकाल दें और 85% बालियाँ सुनहरी होने पर कटाई करें।",
+          "mr": "10 दिवस आधी पाणी बंद करून 85% लोंब्या पिवळ्या झाल्यावर कापणी करा.",
+          "gu": "10 દિવસ પહેલાં પાણી કાઢી નાખો અને 85% કંટી સોનેરી થાય ત્યારે કાપણી કરો."
+        }
+      }
+    ]
+  },
+  {
+    "id": "cotton",
+    "season": "Kharif",
+    "name": {
+      "en": "Cotton (Shankar-6)",
+      "hi": "कपास (शंकर-6)",
+      "mr": "कापूस (शंकर-6)",
+      "gu": "કપાસ (શંકર-6)"
+    },
+    "stages": [
+      {
+        "id": "cotton-prep",
+        "stageType": "land_prep",
+        "dayOffset": -10,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Deep plough & ridge furrows",
+          "hi": "गहरी जुताई व मेंड़-नाली बनाएं",
+          "mr": "खोल नांगरट व सरी-वरंबा तयार करा",
+          "gu": "ઊંડી ખેડ કરી ચાસ તૈયાર કરો"
+        },
+        "tip": {
+          "en": "Incorporate compost in black cotton soil and clear drainage channels.",
+          "hi": "काली मिट्टी में कम्पोस्ट मिलाएं और जल निकासी नालियाँ तैयार रखें।",
+          "mr": "काळ्या मातीत सेंद्रिय खत मिसळून पाण्याच्या निचऱ्याचे चर काढा.",
+          "gu": "કાળી જમીનમાં કમ્પોસ્ટ ભેળવી પાણીના નિકાલની વ્યવસ્થા કરો."
+        }
+      },
+      {
+        "id": "cotton-sow",
+        "stageType": "sowing",
+        "dayOffset": 0,
+        "recommendedCategory": "Seeds",
+        "title": {
+          "en": "Sow cotton with border refuge",
+          "hi": "सही दूरी पर कपास की बुवाई करें",
+          "mr": "योग्य अंतरावर कापूस लागवड करा",
+          "gu": "યોગ્ય અંતરે કપાસનું વાવેતર કરો"
+        },
+        "tip": {
+          "en": "Dibbling at 90×60 cm after soaking monsoon rain ensures healthy canopy airflow.",
+          "hi": "मानसूनी नमी के बाद 90×60 सेमी पर बुवाई करने से पौधों को अच्छी हवा मिलती है।",
+          "mr": "पावसाच्या ओलीनंतर 90×60 सेमी अंतरावर टोकण केल्यास झाडांची वाढ चांगली होते.",
+          "gu": "વાવણીલાયક વરસાદ પછી 90×60 સેમી અંતરે ચોપણી કરવાથી છોડનો સારો વિકાસ થાય છે."
+        }
+      },
+      {
+        "id": "cotton-weed",
+        "stageType": "weeding",
+        "dayOffset": 22,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "First hoeing & gap filling",
+          "hi": "पहली गुड़ाई व खाली स्थान भराई",
+          "mr": "पहिली कोळपणी व नांग्या भरणे",
+          "gu": "પ્રથમ આંતરખેડ અને ખાલા પૂરવા"
+        },
+        "tip": {
+          "en": "Hoe between rows to conserve topsoil moisture and keep early weeds out.",
+          "hi": "कतारों के बीच गुड़ाई कर मिट्टी की नमी बचाएं और खरपतवार हटाएं।",
+          "mr": "ओळींमधून कोळपणी करून ओलावा टिकवा आणि सुरुवातीचे तण काढा.",
+          "gu": "હાર વચ્ચે આંતરખેડ કરી જમીનનો ભેજ જાળવો અને નિંદામણ દૂર કરો."
+        }
+      },
+      {
+        "id": "cotton-fert",
+        "stageType": "fertilizer",
+        "dayOffset": 35,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Square formation feeding",
+          "hi": "कलियाँ बनते समय खाद डालें",
+          "mr": "पाते लागताना खताचा हप्ता द्या",
+          "gu": "ભમરી બેસતી વખતે ખાતર આપો"
+        },
+        "tip": {
+          "en": "Side-dress nutrients near moist root zones; verify split dose with KVK.",
+          "hi": "जड़ों के पास नमी में खाद दें; सही मात्रा कृषि विज्ञान केंद्र से पुष्टि करें।",
+          "mr": "मुळांच्या परिसरात ओलाव्यावर खत द्या; प्रमाण कृषी विज्ञान केंद्राकडून तपासा.",
+          "gu": "મૂળ પાસે ભેજમાં ખાતર આપો; માત્રા કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ખાતરી કરો."
+        }
+      },
+      {
+        "id": "cotton-pest",
+        "stageType": "pest_check",
+        "dayOffset": 55,
+        "recommendedCategory": "Crop Protection",
+        "title": {
+          "en": "Pheromone traps & bollworm check",
+          "hi": "फेरोमोन ट्रैप व सुंडी की निगरानी",
+          "mr": "कामगंध सापळे व बोंडअळी तपासणी",
+          "gu": "ફેરોમોન ટ્રેપ અને ગુલાબી ઈયળ તપાસ"
+        },
+        "tip": {
+          "en": "Install sticky/pheromone traps and consult KVK before any chemical spray.",
+          "hi": "ट्रैप लगाएं और किसी भी रासायनिक छिड़काव से पहले कृषि अधिकारी से पुष्टि करें।",
+          "mr": "कामगंध सापळे लावा आणि कोणत्याही फवारणीपूर्वी कृषी अधिकाऱ्याचा सल्ला घ्या.",
+          "gu": "ટ્રેપ લગાવો અને કોઈપણ રાસાયણિક છંટકાવ પહેલાં કૃષિ અધિકારીની સલાહ લો."
+        }
+      },
+      {
+        "id": "cotton-irr",
+        "stageType": "irrigation",
+        "dayOffset": 75,
+        "recommendedCategory": "Equipment",
+        "title": {
+          "en": "Flowering & boll fill irrigation",
+          "hi": "फूल व टिंडे भरते समय सिंचाई",
+          "mr": "फुले व बोंडे भरताना पाणी द्या",
+          "gu": "ફૂલ અને ઝીંડવા ભરાતી વખતે પિયત"
+        },
+        "tip": {
+          "en": "Avoid moisture stress during boll development without over-saturating roots.",
+          "hi": "टिंडे बनते समय नमी बनाए रखें पर खेत में पानी न भरने दें।",
+          "mr": "बोंडे भरताना ताण पडू देऊ नका, पण शेतात पाणी साचू देऊ नका.",
+          "gu": "ઝીંડવા ભરાતી વખતે ભેજ જાળવો પરંતુ ખેતરમાં પાણી ભરાવા ન દો."
+        }
+      },
+      {
+        "id": "cotton-harvest",
+        "stageType": "harvest",
+        "dayOffset": 155,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Pick dry burst cotton bolls",
+          "hi": "सूखे खिले टिंडों की चुनाई करें",
+          "mr": "फुटलेल्या कोरड्या बोंडांची वेचणी करा",
+          "gu": "સૂકા ફાટેલા કપાસની વીણી કરો"
+        },
+        "tip": {
+          "en": "Pick cotton after morning dew dries and store clean grades separately.",
+          "hi": "सुबह की ओस सूखने के बाद साफ कपास चुनें और अलग सुखाकर रखें।",
+          "mr": "सकाळचे दव उडाल्यानंतर स्वच्छ कापूस वेचून प्रतवारीनुसार साठवा.",
+          "gu": "સવારનો ઝાકળ સૂકાયા પછી સ્વચ્છ કપાસ વીણીને અલગ સંગ્રહ કરો."
+        }
+      }
+    ]
+  },
+  {
+    "id": "groundnut",
+    "season": "Kharif",
+    "name": {
+      "en": "Groundnut (GG-20)",
+      "hi": "मूंगफली (GG-20)",
+      "mr": "भुईमूग (GG-20)",
+      "gu": "મગફળી (GG-20)"
+    },
+    "stages": [
+      {
+        "id": "gnut-prep",
+        "stageType": "land_prep",
+        "dayOffset": -7,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Loosen sandy-loam seedbed",
+          "hi": "दोमट मिट्टी को भुरभुरा बनाएं",
+          "mr": "भुसभुशीत जमीन व वाफे तयार करा",
+          "gu": "ભરભરી જમીન તૈયાર કરો"
+        },
+        "tip": {
+          "en": "Fine, friable soil helps pegs penetrate smoothly during pod formation.",
+          "hi": "भुरभुरी मिट्टी से मूंगफली की सुइयाँ आसानी से ज़मीन में बैठती हैं।",
+          "mr": "भुसभुशीत जमिनीत आऱ्या सहज घुसतात व शेंगा चांगल्या पोसतात.",
+          "gu": "ભરભરી જમીનમાં સૂયા સહેલાઈથી ઉતરે છે અને ડોડવા સારા બેસે છે."
+        }
+      },
+      {
+        "id": "gnut-sow",
+        "stageType": "sowing",
+        "dayOffset": 0,
+        "recommendedCategory": "Seeds",
+        "title": {
+          "en": "Sow treated groundnut kernels",
+          "hi": "उपचारित मूंगफली दाने बोएं",
+          "mr": "प्रक्रिया केलेले भुईमूग बियाणे पेरा",
+          "gu": "માવજત કરેલા મગફળીના દાણા વાવો"
+        },
+        "tip": {
+          "en": "Use Trichoderma-treated kernels at 30×10 cm spacing at 4–5 cm depth.",
+          "hi": "ट्राइकोडर्मा से उपचारित दाने 30×10 सेमी दूरी व 4–5 सेमी गहराई पर बोएं।",
+          "mr": "ट्रायकोडर्मा प्रक्रिया केलेले बियाणे 30×10 सेमी अंतरावर पेरा.",
+          "gu": "ટ્રાઇકોડર્મા માવજત કરેલા બીજ 30×10 સેમી અંતરે 4–5 સેમી ઊંડે વાવો."
+        }
+      },
+      {
+        "id": "gnut-weed",
+        "stageType": "weeding",
+        "dayOffset": 24,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Hand weeding & earthing-up",
+          "hi": "निराई और हल्की मिट्टी चढ़ाना",
+          "mr": "खुरपणी व हलकी भर देणे",
+          "gu": "નિંદામણ કરી હળવો પાળો ચડાવવો"
+        },
+        "tip": {
+          "en": "Complete weeding before pegging starts at day 35 so pegs aren't disturbed.",
+          "hi": "35वें दिन सुइयाँ बनने से पहले निराई पूरी कर लें ताकि जड़ों को चोट न लगे।",
+          "mr": "35व्या दिवशी आऱ्या सुटण्यापूर्वीच निंदणी पूर्ण करा.",
+          "gu": "35મા દિવસે સૂયા ઉતરવાનું શરૂ થાય તે પહેલાં નિંદામણ પૂરું કરો."
+        }
+      },
+      {
+        "id": "gnut-fert",
+        "stageType": "fertilizer",
+        "dayOffset": 30,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Calcium & sulphur gypsum check",
+          "hi": "कैल्शियम व सल्फर (जिप्सम) जांच",
+          "mr": "कॅल्शियम व गंधक (जिप्सम) व्यवस्थापन",
+          "gu": "કેલ્શિયમ અને સલ્ફર (જીપ્સમ) વ્યવસ્થાપન"
+        },
+        "tip": {
+          "en": "Calcium supports crisp pod fill; confirm gypsum dose with your local KVK.",
+          "hi": "अच्छी फलियों के लिए जिप्सम की सही मात्रा कृषि विज्ञान केंद्र से पूछकर डालें।",
+          "mr": "शेंगा चांगल्या भरण्यासाठी जिप्समचे प्रमाण कृषी विज्ञान केंद्राकडून तपासा.",
+          "gu": "સારા ડોડવા માટે જીપ્સમની માત્રા કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી ખાતરી કરો."
+        }
+      },
+      {
+        "id": "gnut-pest",
+        "stageType": "pest_check",
+        "dayOffset": 45,
+        "recommendedCategory": "Crop Protection",
+        "title": {
+          "en": "Scout for tikka spot & thrips",
+          "hi": "टिक्का रोग व थ्रिप्स की जांच",
+          "mr": "टिक्का रोग व फुलकिड्यांची तपासणी",
+          "gu": "ટીક્કા રોગ અને થ્રિપ્સની તપાસ"
+        },
+        "tip": {
+          "en": "Watch lower leaves for dark spots; confirm control sprays with KVK.",
+          "hi": "निचली पत्तियों पर धब्बे दिखें तो कृषि अधिकारी से सलाह लेकर ही उपचार करें।",
+          "mr": "खालच्या पानांवर ठिपके दिसल्यास कृषी अधिकाऱ्याचा सल्ला घ्या.",
+          "gu": "નીચેના પાન પર ટપકાં દેખાય તો કૃષિ અધિકારીની સલાહ પછી જ ઉપાય કરો."
+        }
+      },
+      {
+        "id": "gnut-irr",
+        "stageType": "irrigation",
+        "dayOffset": 55,
+        "recommendedCategory": "Equipment",
+        "title": {
+          "en": "Pod development moisture check",
+          "hi": "फली भरते समय सिंचाई जांच",
+          "mr": "शेंगा भरताना पाण्याची पाळी",
+          "gu": "ડોડવા ભરાતી વખતે પિયત તપાસ"
+        },
+        "tip": {
+          "en": "Keep root zone evenly moist during pod filling; avoid standing water.",
+          "hi": "दाने भरते समय हल्की नमी रखें, खेत में पानी जमा न होने दें।",
+          "mr": "शेंगा भरताना जमिनीत समप्रमाणात ओलावा ठेवा, पाणी साचू देऊ नका.",
+          "gu": "દાણા ભરાતી વખતે જમીનમાં પૂરતો ભેજ રાખો, પાણી ભરાવા ન દો."
+        }
+      },
+      {
+        "id": "gnut-harvest",
+        "stageType": "harvest",
+        "dayOffset": 115,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Lift mature pods & sun-dry",
+          "hi": "पकी मूंगफली उखाड़कर सुखाएं",
+          "mr": "पक्व शेंगा काढून उन्हात वाळवा",
+          "gu": "પાકેલી મગફળી ઉપાડી તડકે સૂકવો"
+        },
+        "tip": {
+          "en": "Harvest when inner pod shells turn dark veined and dry pods below 8% moisture.",
+          "hi": "छिलके के अंदर गहरी नसें दिखने पर उखाड़ें और अच्छे से सुखाएं।",
+          "mr": "टरफलाच्या आत काळ्या रेषा दिसल्यावर काढणी करून चांगली वाळवा.",
+          "gu": "ફોતરાની અંદર કાળી નસો દેખાય ત્યારે ઉપાડીને બરાબર સૂકવો."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tomato",
+    "season": "All",
+    "name": {
+      "en": "Tomato (Arka Rakshak)",
+      "hi": "टमाटर (अर्का रक्षक)",
+      "mr": "टोमॅटो (अर्का रक्षक)",
+      "gu": "ટામેટા (અર્કા રક્ષક)"
+    },
+    "stages": [
+      {
+        "id": "tom-prep",
+        "stageType": "land_prep",
+        "dayOffset": -7,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Form raised beds & mulch",
+          "hi": "उठी क्यारियाँ व मल्चिंग तैयार करें",
+          "mr": "गादीवाफे तयार करून मल्चिंग करा",
+          "gu": "ગાદીપાળા બનાવી મલ્ચિંગ કરો"
+        },
+        "tip": {
+          "en": "Mix screened vermicompost into raised beds to prevent root collar rot.",
+          "hi": "जड़ सड़न रोकने के लिए उठी क्यारियों में वर्मीकम्पोस्ट मिलाएं।",
+          "mr": "मूळकुज टाळण्यासाठी गादीवाफ्यात गांडूळ खत मिसळा.",
+          "gu": "મૂળનો સડો રોકવા ગાદીપાળામાં વર્મીકમ્પોસ્ટ ભેળવો."
+        }
+      },
+      {
+        "id": "tom-sow",
+        "stageType": "sowing",
+        "dayOffset": 0,
+        "recommendedCategory": "Seeds",
+        "title": {
+          "en": "Transplant vigorous seedlings",
+          "hi": "स्वस्थ टमाटर पौध की रोपाई करें",
+          "mr": "निरोगी टोमॅटो रोपांची लागवड करा",
+          "gu": "તંદુરસ્ત ટામેટાના ધરુની રોપણી કરો"
+        },
+        "tip": {
+          "en": "Transplant 25-day seedlings in late afternoon at 60×45 cm spacing.",
+          "hi": "शाम के समय 25 दिन की पौध को 60×45 सेमी दूरी पर लगाएं।",
+          "mr": "संध्याकाळच्या वेळी 25 दिवसांची रोपे 60×45 सेमी अंतरावर लावा.",
+          "gu": "સાંજના સમયે 25 દિવસના ધરુને 60×45 સેમી અંતરે રોપો."
+        }
+      },
+      {
+        "id": "tom-irr",
+        "stageType": "irrigation",
+        "dayOffset": 14,
+        "recommendedCategory": "Equipment",
+        "title": {
+          "en": "Set steady drip schedule",
+          "hi": "नियमित ड्रिप सिंचाई शुरू करें",
+          "mr": "नियमित ठिबक सिंचन सुरू करा",
+          "gu": "નિયમિત ટપક પિયત ચાલુ કરો"
+        },
+        "tip": {
+          "en": "Consistent drip moisture prevents fruit cracking and blossom-end rot.",
+          "hi": "संतुलित नमी से फल फटने और निचले सिरे के सड़ने से बचाव होता है।",
+          "mr": "नियमित ओलाव्यामुळे फळे तडकणे व टोकावरील सड टळते.",
+          "gu": "નિયમિત ભેજથી ફળ ફાટવા અને નીચેનો સડો થતો અટકે છે."
+        }
+      },
+      {
+        "id": "tom-weed",
+        "stageType": "weeding",
+        "dayOffset": 24,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Stake vines & clear weeds",
+          "hi": "पौधों को सहारा दें व निराई करें",
+          "mr": "रोपांना आधार देऊन तण काढा",
+          "gu": "છોડને ટેકો આપી નિંદામણ કરો"
+        },
+        "tip": {
+          "en": "Tie stems gently to bamboo stakes to keep foliage and fruit off wet soil.",
+          "hi": "बांस की डंडियों से सहारा दें ताकि फल गीली मिट्टी से दूर रहें।",
+          "mr": "बांबूच्या काठ्यांचा आधार देऊन फळे ओल्या जमिनीपासून वर ठेवा.",
+          "gu": "વાંસની લાકડીનો ટેકો આપી ફળોને ભીની જમીનથી ઊંચા રાખો."
+        }
+      },
+      {
+        "id": "tom-fert",
+        "stageType": "fertilizer",
+        "dayOffset": 30,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Flowering nutrient fertigation",
+          "hi": "फूल आते समय पोषक तत्व दें",
+          "mr": "फुले येताना अन्नद्रव्ये द्या",
+          "gu": "ફૂલ આવતી વખતે પોષકતત્વો આપો"
+        },
+        "tip": {
+          "en": "Support fruit set with balanced NPK/boron; confirm dose with your KVK.",
+          "hi": "फूल व फल बनने के लिए सही मात्रा कृषि विज्ञान केंद्र से पूछकर दें।",
+          "mr": "फळधारणेसाठी योग्य प्रमाण कृषी विज्ञान केंद्राकडून तपासून द्या.",
+          "gu": "ફળ બેસવા માટે ચોક્કસ માત્રા કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી જાણી લો."
+        }
+      },
+      {
+        "id": "tom-pest",
+        "stageType": "pest_check",
+        "dayOffset": 42,
+        "recommendedCategory": "Crop Protection",
+        "title": {
+          "en": "Check whitefly & early blight",
+          "hi": "सफेद मक्खी व झुलसा रोग जांचें",
+          "mr": "पांढरी माशी व करपा रोगाची तपासणी",
+          "gu": "સફેદ માખી અને સુકારાની તપાસ"
+        },
+        "tip": {
+          "en": "Set yellow sticky traps and confirm any protective spray with your KVK.",
+          "hi": "पीले चिपचिपे ट्रैप लगाएं व छिड़काव से पहले कृषि अधिकारी से सलाह लें।",
+          "mr": "पिवळे चिकट सापळे लावा आणि फवारणीपूर्वी कृषी अधिकाऱ्याचा सल्ला घ्या.",
+          "gu": "પીળા ચીકણા ટ્રેપ લગાવો અને છંટકાવ પહેલાં કૃષિ અધિકારીની સલાહ લો."
+        }
+      },
+      {
+        "id": "tom-harvest",
+        "stageType": "harvest",
+        "dayOffset": 75,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "First breaker-stage picking",
+          "hi": "पहली तुड़ाई शुरू करें",
+          "mr": "पहिली तोडणी सुरू करा",
+          "gu": "પ્રથમ વીણી શરૂ કરો"
+        },
+        "tip": {
+          "en": "Pick at breaker-pink stage for distant mandis and pack in ventilated crates.",
+          "hi": "दूर की मंडी के लिए हल्के लाल-गुलाबी टमाटर तोड़ें व हवादार क्रेट में भरें।",
+          "mr": "लांबच्या बाजारासाठी अर्धपक्व फळे तोडून हवेशीर क्रेटमध्ये भरा.",
+          "gu": "દૂરની મંડી માટે અર્ધપાકા ટામેટા તોડી હવાદાર ક્રેટમાં ભરો."
+        }
+      }
+    ]
+  },
+  {
+    "id": "onion",
+    "season": "Rabi",
+    "name": {
+      "en": "Red Onion (Nashik N-53)",
+      "hi": "लाल प्याज़ (नाशिक N-53)",
+      "mr": "लाल कांदा (नाशिक N-53)",
+      "gu": "લાલ ડુંગળી (નાશિક N-53)"
+    },
+    "stages": [
+      {
+        "id": "onion-prep",
+        "stageType": "land_prep",
+        "dayOffset": -7,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Prepare flat beds & compost",
+          "hi": "सपाट क्यारियाँ व कम्पोस्ट तैयार करें",
+          "mr": "सपाट वाफे व सेंद्रिय खत तयार करा",
+          "gu": "સપાટ ક્યારા અને કમ્પોસ્ટ તૈયાર કરો"
+        },
+        "tip": {
+          "en": "Level beds cleanly with good drainage channels to prevent purple blotch.",
+          "hi": "जल निकासी के साथ समतल क्यारियाँ बनाएं ताकि कंद स्वस्थ रहें।",
+          "mr": "पाण्याचा निचरा होणारे सपाट वाफे तयार करून सेंद्रिय खत मिसळा.",
+          "gu": "પાણીના નિકાલ સાથે સમતળ ક્યારા બનાવી કમ્પોસ્ટ ભેળવો."
+        }
+      },
+      {
+        "id": "onion-sow",
+        "stageType": "sowing",
+        "dayOffset": 0,
+        "recommendedCategory": "Seeds",
+        "title": {
+          "en": "Transplant healthy onion sets",
+          "hi": "प्याज़ की पौध की रोपाई करें",
+          "mr": "कांद्याच्या रोपांची पुनर्लागवड करा",
+          "gu": "ડુંગળીના ધરુની રોપણી કરો"
+        },
+        "tip": {
+          "en": "Transplant pencil-thick seedlings at 15×10 cm and irrigate lightly at once.",
+          "hi": "पेंसिल जैसी मोटी पौध 15×10 सेमी पर लगाकर तुरंत हल्की सिंचाई करें।",
+          "mr": "पेंसिलसारखी जाड रोपे 15×10 सेमी अंतरावर लावून लगेच हलके पाणी द्या.",
+          "gu": "પેન્સિલ જેટલા જાડા ધરુની 15×10 સેમી અંતરે રોપણી કરી તરત હળવું પિયત આપો."
+        }
+      },
+      {
+        "id": "onion-weed",
+        "stageType": "weeding",
+        "dayOffset": 20,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Shallow weeding around bulbs",
+          "hi": "हल्की निराई-गुड़ाई करें",
+          "mr": "कांद्याभोवती हलकी खुरपणी करा",
+          "gu": "ડુંગળીની આસપાસ હળવું નિંદામણ કરો"
+        },
+        "tip": {
+          "en": "Onion roots stay shallow—weed gently by hand without damaging forming bulbs.",
+          "hi": "प्याज़ की जड़ें ऊपर होती हैं, इसलिए हाथ से सावधानीपूर्वक निराई करें।",
+          "mr": "कांद्याची मुळे वरवर असतात, त्यामुळे हलक्या हाताने निंदणी करा.",
+          "gu": "ડુંગળીના મૂળ છીછરા હોય છે, તેથી હાથથી સાવચેતીથી નિંદામણ કરો."
+        }
+      },
+      {
+        "id": "onion-fert",
+        "stageType": "fertilizer",
+        "dayOffset": 30,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Bulb initiation nutrient boost",
+          "hi": "कंद बनते समय पोषण दें",
+          "mr": "कांदा पोसताना खताचा हप्ता द्या",
+          "gu": "ગાંઠ બંધાતી વખતે ખાતર આપો"
+        },
+        "tip": {
+          "en": "Avoid excess nitrogen after day 45 so bulbs store longer; confirm with KVK.",
+          "hi": "45 दिन बाद ज़्यादा नाइट्रोजन न दें ताकि प्याज़ टिकाऊ रहे; KVK से सलाह लें।",
+          "mr": "45 दिवसांनंतर जास्त नत्र टाळा; अचूक प्रमाणासाठी कृषी विज्ञान केंद्राचा सल्ला घ्या.",
+          "gu": "45 દિવસ પછી વધુ નાઇટ્રોજન ટાળો; ચોક્કસ માત્રા કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી જાણી લો."
+        }
+      },
+      {
+        "id": "onion-pest",
+        "stageType": "pest_check",
+        "dayOffset": 45,
+        "recommendedCategory": "Crop Protection",
+        "title": {
+          "en": "Scout for thrips & blotch",
+          "hi": "थ्रिप्स व बैंगनी धब्बा रोग जांचें",
+          "mr": "फुलकिडे व करपा रोगाची तपासणी",
+          "gu": "થ્રિપ્સ અને જાંબલી ધાબા રોગ તપાસ"
+        },
+        "tip": {
+          "en": "Check leaf sheaths for silvery streaks; verify spray advice with your KVK.",
+          "hi": "पत्तियों पर सफेद धारियाँ दिखें तो छिड़काव से पहले कृषि अधिकारी से पूछें।",
+          "mr": "पानांवर पांढरे चट्टे दिसल्यास फवारणीपूर्वी कृषी अधिकाऱ्याचा सल्ला घ्या.",
+          "gu": "પાન પર સફેદ લીટા દેખાય તો છંટકાવ પહેલાં કૃષિ અધિકારીની સલાહ લો."
+        }
+      },
+      {
+        "id": "onion-irr",
+        "stageType": "irrigation",
+        "dayOffset": 95,
+        "recommendedCategory": "Equipment",
+        "title": {
+          "en": "Stop irrigation for curing",
+          "hi": "कटाई से पहले सिंचाई बंद करें",
+          "mr": "काढणीपूर्वी पाणी देणे बंद करा",
+          "gu": "કાપણી પહેલાં પિયત બંધ કરો"
+        },
+        "tip": {
+          "en": "Withhold water 12–15 days before harvest as tops begin falling over.",
+          "hi": "पौधों के झुकने पर कटाई से 12–15 दिन पहले पानी देना बंद करें।",
+          "mr": "माना पडू लागल्यावर काढणीच्या 12–15 दिवस आधी पाणी बंद करा.",
+          "gu": "છોડની ડોક નમે ત્યારે કાપણીના 12–15 દિવસ પહેલાં પાણી બંધ કરો."
+        }
+      },
+      {
+        "id": "onion-harvest",
+        "stageType": "harvest",
+        "dayOffset": 115,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Lift & shade-cure onion bulbs",
+          "hi": "प्याज़ निकालकर छाया में सुखाएं",
+          "mr": "कांदा काढून सावलीत वाळवा",
+          "gu": "ડુંગળી ઉપાડી છાંયડામાં સૂકવો"
+        },
+        "tip": {
+          "en": "Cure bulbs in airy shade for 4–5 days before trimming necks to 2.5 cm.",
+          "hi": "2.5 सेमी डंठल काटने से पहले हवादार छाया में 4–5 दिन सुखाएं।",
+          "mr": "कांदे हवेशीर सावलीत 4–5 दिवस वाळवून नंतरच मान कापा.",
+          "gu": "ડુંગળીને હવાદાર છાંયડામાં 4–5 દિવસ સૂકવ્યા પછી જ ડાંખળી કાપો."
+        }
+      }
+    ]
+  },
+  {
+    "id": "soybean",
+    "season": "Kharif",
+    "name": {
+      "en": "Soybean (JS-9560)",
+      "hi": "सोयाबीन (JS-9560)",
+      "mr": "सोयाबीन (JS-9560)",
+      "gu": "સોયાબીન (JS-9560)"
+    },
+    "stages": [
+      {
+        "id": "soy-prep",
+        "stageType": "land_prep",
+        "dayOffset": -7,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Broad-bed furrow drainage",
+          "hi": "चौड़ी मेड़ व जल निकासी बनाएं",
+          "mr": "रुंद वरंबा व सरी तयार करा",
+          "gu": "પહોળા પાળા અને નિકાલ બનાવો"
+        },
+        "tip": {
+          "en": "Broad-bed furrows protect soybean roots from sudden heavy monsoon showers.",
+          "hi": "चौड़ी मेड़ प्रणाली तेज़ बारिश में जड़ों को जलभराव से बचाती है।",
+          "mr": "रुंद वरंबा व सरी पद्धतीमुळे अति पावसात पिकाचे संरक्षण होते.",
+          "gu": "પહોળા પાળા પદ્ધતિથી ભારે વરસાદમાં મૂળનો સડો થતો નથી."
+        }
+      },
+      {
+        "id": "soy-sow",
+        "stageType": "sowing",
+        "dayOffset": 0,
+        "recommendedCategory": "Seeds",
+        "title": {
+          "en": "Sow inoculated soybean seed",
+          "hi": "उपचारित सोयाबीन बीज बोएं",
+          "mr": "प्रक्रिया केलेले सोयाबीन पेरा",
+          "gu": "માવજત કરેલા સોયાબીન વાવો"
+        },
+        "tip": {
+          "en": "Drill at 3–4 cm depth with Rhizobium/Trichoderma treatment for strong nodulation.",
+          "hi": "राइज़ोबियम व ट्राइकोडर्मा उपचारित बीज 3–4 सेमी गहराई पर बोएं।",
+          "mr": "रायझोबियम व ट्रायकोडर्मा प्रक्रिया करून 3–4 सेमी खोलीवर पेरा.",
+          "gu": "રાઇઝોબિયમ અને ટ્રાઇકોડર્મા માવજત કરી 3–4 સેમી ઊંડે વાવો."
+        }
+      },
+      {
+        "id": "soy-weed",
+        "stageType": "weeding",
+        "dayOffset": 20,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Early inter-row weeding",
+          "hi": "शुरुआती निराई-गुड़ाई करें",
+          "mr": "सुरुवातीची कोळपणी व निंदणी",
+          "gu": "શરૂઆતનું નિંદામણ અને આંતરખેડ"
+        },
+        "tip": {
+          "en": "Keep the plot weed-free up to day 35 for vigorous branching and pod set.",
+          "hi": "अच्छी शाखाओं व फलियों के लिए 35 दिन तक खेत खरपतवार मुक्त रखें।",
+          "mr": "चांगल्या फांद्या व शेंगांसाठी 35 दिवसांपर्यंत शेत तणमुक्त ठेवा.",
+          "gu": "સારી ડાળીઓ અને શિંગો માટે 35 દિવસ સુધી ખેતર નિંદામણ મુક્ત રાખો."
+        }
+      },
+      {
+        "id": "soy-fert",
+        "stageType": "fertilizer",
+        "dayOffset": 28,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Check sulphur & micronutrient",
+          "hi": "सल्फर व सूक्ष्म पोषक तत्व जांचें",
+          "mr": "गंधक व सूक्ष्म अन्नद्रव्यांची तपासणी",
+          "gu": "સલ્ફર અને સૂક્ષ્મ પોષકતત્વો તપાસો"
+        },
+        "tip": {
+          "en": "Confirm any foliar sulphur or zinc spray with your local KVK.",
+          "hi": "सल्फर या ज़िंक छिड़काव से पहले अपने कृषि विज्ञान केंद्र से पुष्टि करें।",
+          "mr": "गंधक किंवा झिंक फवारणीपूर्वी कृषी विज्ञान केंद्राचा सल्ला घ्या.",
+          "gu": "સલ્ફર કે ઝિંકના છંટકાવ પહેલાં કૃષિ વિજ્ઞાન કેન્દ્રની સલાહ લો."
+        }
+      },
+      {
+        "id": "soy-pest",
+        "stageType": "pest_check",
+        "dayOffset": 42,
+        "recommendedCategory": "Crop Protection",
+        "title": {
+          "en": "Inspect for girdle beetle & loopers",
+          "hi": "चक्र भृंग व इल्ली की जांच करें",
+          "mr": "चक्रीभुंगा व अळीची तपासणी करा",
+          "gu": "ચક્ર ભમરા અને ઈયળની તપાસ કરો"
+        },
+        "tip": {
+          "en": "Look for drooping top shoots or chewed leaves; ask KVK before spraying.",
+          "hi": "ऊपरी शाखा झुकती दिखे तो छिड़काव से पहले कृषि अधिकारी से सलाह लें।",
+          "mr": "शेंडे वाळताना दिसल्यास फवारणीपूर्वी कृषी अधिकाऱ्याचा सल्ला घ्या.",
+          "gu": "ટોચની ડાંખળી નમેલી દેખાય તો છંટકાવ પહેલાં કૃષિ અધિકારીની સલાહ લો."
+        }
+      },
+      {
+        "id": "soy-irr",
+        "stageType": "irrigation",
+        "dayOffset": 60,
+        "recommendedCategory": "Equipment",
+        "title": {
+          "en": "Pod-fill dry spell check",
+          "hi": "फली भरते समय नमी जांचें",
+          "mr": "शेंगा भरताना पाण्याची गरज तपासा",
+          "gu": "શિંગો ભરાતી વખતે ભેજ તપાસો"
+        },
+        "tip": {
+          "en": "Give one protective irrigation if monsoon pauses during pod filling.",
+          "hi": "फली भरते समय बारिश रुके तो एक हल्की सिंचाई अवश्य दें।",
+          "mr": "शेंगा भरताना पावसाने खंड दिल्यास एक संरक्षित पाणी द्या.",
+          "gu": "શિંગો ભરાતી વખતે વરસાદ ખેંચાય તો એક હળવું પિયત આપો."
+        }
+      },
+      {
+        "id": "soy-harvest",
+        "stageType": "harvest",
+        "dayOffset": 95,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Harvest before pod shattering",
+          "hi": "फली चटकने से पहले कटाई करें",
+          "mr": "शेंगा फुटण्यापूर्वी कापणी करा",
+          "gu": "શિંગો ફાટે તે પહેલાં કાપણી કરો"
+        },
+        "tip": {
+          "en": "Harvest promptly when 90% of pods turn golden-brown and leaves drop.",
+          "hi": "90% फलियां भूरी होकर पत्तियाँ झड़ने पर समय से कटाई करें।",
+          "mr": "90% शेंगा तपकिरी होऊन पाने गळाल्यावर त्वरित कापणी करा.",
+          "gu": "90% શિંગો ભૂરી થાય અને પાન ખરી પડે ત્યારે સમયસર કાપણી કરો."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chickpea",
+    "season": "Rabi",
+    "name": {
+      "en": "Chickpea (JG-11)",
+      "hi": "चना (JG-11)",
+      "mr": "हरभरा (JG-11)",
+      "gu": "ચણા (JG-11)"
+    },
+    "stages": [
+      {
+        "id": "chana-prep",
+        "stageType": "land_prep",
+        "dayOffset": -7,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Conserve soil moisture tilth",
+          "hi": "मिट्टी की नमी सुरक्षित करें",
+          "mr": "जमिनीतील ओलावा टिकवून मशागत",
+          "gu": "જમીનનો ભેજ જાળવી ખેડ કરો"
+        },
+        "tip": {
+          "en": "Prepare clod-free beds while preserving residual Kharif moisture.",
+          "hi": "पिछली फसल की नमी बचाते हुए ढेले-मुक्त भुरभुरी ज़मीन तैयार करें।",
+          "mr": "मागील हंगामातील ओलावा टिकवून ढेकळे विरहित जमीन तयार करा.",
+          "gu": "અગાઉની સીઝનનો ભેજ જાળવીને ઢેફાં વગરની જમીન તૈયાર કરો."
+        }
+      },
+      {
+        "id": "chana-sow",
+        "stageType": "sowing",
+        "dayOffset": 0,
+        "recommendedCategory": "Seeds",
+        "title": {
+          "en": "Sow treated chickpea seed",
+          "hi": "उपचारित चना बीज बोएं",
+          "mr": "प्रक्रिया केलेला हरभरा पेरा",
+          "gu": "માવજત કરેલા ચણાનું વાવેતર કરો"
+        },
+        "tip": {
+          "en": "Treat with Trichoderma to reduce wilt risk and sow 6–8 cm deep in 30 cm rows.",
+          "hi": "उकठा रोग से बचाव के लिए ट्राइकोडर्मा उपचार कर 30 सेमी कतार में बोएं।",
+          "mr": "मर रोग टाळण्यासाठी ट्रायकोडर्मा प्रक्रिया करून 30 सेमी अंतरावर पेरा.",
+          "gu": "સુકારો રોકવા ટ્રાઇકોડર્મા માવજત કરી 30 સેમી હારે વાવણી કરો."
+        }
+      },
+      {
+        "id": "chana-weed",
+        "stageType": "weeding",
+        "dayOffset": 25,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Hand weeding & nipping check",
+          "hi": "निराई व खुटाई की जांच",
+          "mr": "खुरपणी व शेंडे खुडणे",
+          "gu": "નિંદામણ અને ખુંટણી તપાસ"
+        },
+        "tip": {
+          "en": "Clear weeds early; light nipping of tender tops encourages more side branches.",
+          "hi": "शुरुआती खरपतवार हटाएं; हल्की खुटाई से अधिक शाखाएं निकलती हैं।",
+          "mr": "वेळेत तण काढा; शेंडे खुडल्यास जास्त फांद्या व घाटे लागतात.",
+          "gu": "શરૂઆતનું નિંદામણ દૂર કરો; હળવી ખુંટણીથી વધુ ડાળીઓ ફૂટે છે."
+        }
+      },
+      {
+        "id": "chana-irr",
+        "stageType": "irrigation",
+        "dayOffset": 40,
+        "recommendedCategory": "Equipment",
+        "title": {
+          "en": "Pre-flowering light irrigation",
+          "hi": "फूल आने से पहले हल्की सिंचाई",
+          "mr": "फुले येण्यापूर्वी हलके पाणी द्या",
+          "gu": "ફૂલ આવતા પહેલાં હળવું પિયત"
+        },
+        "tip": {
+          "en": "Give one light irrigation at branching—avoid heavy flooding on chickpea.",
+          "hi": "शाखा बनते समय हल्की सिंचाई दें, चने में ज़्यादा पानी भरने से बचें।",
+          "mr": "फांद्या फुटताना हलके पाणी द्या; हरभऱ्यात जास्त पाणी साचू देऊ नका.",
+          "gu": "ડાળીઓ ફૂટતી વખતે હળવું પિયત આપો; ચણામાં વધુ પાણી ભરાવા ન દો."
+        }
+      },
+      {
+        "id": "chana-fert",
+        "stageType": "fertilizer",
+        "dayOffset": 45,
+        "recommendedCategory": "Fertilizers",
+        "title": {
+          "en": "Pod-setting nutrition check",
+          "hi": "फली बनते समय पोषण जांच",
+          "mr": "घाटे लागताना अन्नद्रव्य तपासणी",
+          "gu": "પોપટા બેસતી વખતે પોષણ તપાસ"
+        },
+        "tip": {
+          "en": "Check soil moisture and confirm any foliar pulse booster with your KVK.",
+          "hi": "किसी भी पत्तों के छिड़काव से पहले अपने कृषि विज्ञान केंद्र से पुष्टि करें।",
+          "mr": "कोणत्याही फवारणीपूर्वी कृषी विज्ञान केंद्राकडून प्रमाण तपासून घ्या.",
+          "gu": "કોઈપણ છંટકાવ પહેલાં કૃષિ વિજ્ઞાન કેન્દ્ર પાસેથી માત્રાની ખાતરી કરો."
+        }
+      },
+      {
+        "id": "chana-pest",
+        "stageType": "pest_check",
+        "dayOffset": 58,
+        "recommendedCategory": "Crop Protection",
+        "title": {
+          "en": "Monitor Helicoverpa pod borer",
+          "hi": "फली छेदक इल्ली की निगरानी",
+          "mr": "घाटे अळीची पाहणी करा",
+          "gu": "પોપટા કોરી ખાનાર ઈયળની તપાસ"
+        },
+        "tip": {
+          "en": "Place bird perches & pheromone traps; ask KVK before any spray.",
+          "hi": "टी-आकार के बर्ड पर्च व ट्रैप लगाएं; दवा से पहले कृषि अधिकारी से पूछें।",
+          "mr": "पक्षी थांबे व सापळे लावा; फवारणीपूर्वी कृषी अधिकाऱ्याचा सल्ला घ्या.",
+          "gu": "પક્ષી બેસવાના ટેકા અને ટ્રેપ લગાવો; દવા પહેલાં કૃષિ અધિકારીને પૂછો."
+        }
+      },
+      {
+        "id": "chana-harvest",
+        "stageType": "harvest",
+        "dayOffset": 110,
+        "recommendedCategory": "Tools",
+        "title": {
+          "en": "Harvest dry golden-brown pods",
+          "hi": "सूखे भूरे चने की कटाई करें",
+          "mr": "वाळलेल्या हरभऱ्याची काढणी करा",
+          "gu": "સૂકાયેલા ચણાની કાપણી કરો"
+        },
+        "tip": {
+          "en": "Harvest when leaves dry and pods rattle cleanly without shattering.",
+          "hi": "पत्तियाँ सूखने और फलियों में दाना खनकने पर कटाई करें।",
+          "mr": "पाने वाळून घाट्यांत दाणे खुळखुळू लागल्यावर काढणी करा.",
+          "gu": "પાન સૂકાઈ જાય અને પોપટામાં દાણા ખખડે ત્યારે કાપણી કરો."
+        }
+      }
+    ]
+  }
+]

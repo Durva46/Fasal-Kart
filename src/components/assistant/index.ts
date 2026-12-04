@@ -6,7 +6,6 @@ export {
 export {
   KisanMitra,
   ASSISTANT_AVATAR_SRC,
-  KISAN_MITRA_POSE_ASSETS,
   type KisanMitraProps,
   type KisanMitraSize,
 } from './KisanMitra';

@@ -1,34 +1,73 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { cn } from '../../lib/cn';
+import { useLowDataMode } from '../../hooks/useLowDataMode';
 import { ASSISTANT_NAME, type KisanMitraState } from './constants';
 
 import avatarImg from '../../assets/assistant/avatar.webp';
-import idleImg from '../../assets/assistant/idle.webp';
-import idleBlinkImg from '../../assets/assistant/idle-blink.webp';
-import greetingImg from '../../assets/assistant/greeting.webp';
-import talkingOpenImg from '../../assets/assistant/talking-open.webp';
-import talkingClosedImg from '../../assets/assistant/talking-closed.webp';
-import listeningImg from '../../assets/assistant/listening.webp';
-import thinkingImg from '../../assets/assistant/thinking.webp';
-import pointingImg from '../../assets/assistant/pointing.webp';
 
 export const ASSISTANT_AVATAR_SRC = avatarImg;
 
-export const KISAN_MITRA_POSE_ASSETS = {
-  idle: idleImg,
-  idleBlink: idleBlinkImg,
-  greeting: greetingImg,
-  talkingOpen: talkingOpenImg,
-  talkingClosed: talkingClosedImg,
-  listening: listeningImg,
-  thinking: thinkingImg,
-  pointing: pointingImg,
-} as const;
+type PoseKey =
+  | 'idle'
+  | 'idleBlink'
+  | 'greeting'
+  | 'talkingOpen'
+  | 'talkingClosed'
+  | 'listening'
+  | 'thinking'
+  | 'pointing';
 
-const ALL_PRELOAD_SRCS = Object.values(KISAN_MITRA_POSE_ASSETS);
+type PoseAssetMap = Record<PoseKey, string>;
 
-type PoseKey = keyof typeof KISAN_MITRA_POSE_ASSETS;
+let cachedPoseAssets: PoseAssetMap | null = null;
+let poseLoadPromise: Promise<PoseAssetMap> | null = null;
+
+async function loadFullPoseAssets(): Promise<PoseAssetMap> {
+  if (cachedPoseAssets) return cachedPoseAssets;
+  if (poseLoadPromise) return poseLoadPromise;
+
+  poseLoadPromise = Promise.all([
+    import('../../assets/assistant/idle.webp'),
+    import('../../assets/assistant/idle-blink.webp'),
+    import('../../assets/assistant/greeting.webp'),
+    import('../../assets/assistant/talking-open.webp'),
+    import('../../assets/assistant/talking-closed.webp'),
+    import('../../assets/assistant/listening.webp'),
+    import('../../assets/assistant/thinking.webp'),
+    import('../../assets/assistant/pointing.webp'),
+  ]).then(
+    ([
+      idle,
+      idleBlink,
+      greeting,
+      talkingOpen,
+      talkingClosed,
+      listening,
+      thinking,
+      pointing,
+    ]) => {
+      cachedPoseAssets = {
+        idle: idle.default,
+        idleBlink: idleBlink.default,
+        greeting: greeting.default,
+        talkingOpen: talkingOpen.default,
+        talkingClosed: talkingClosed.default,
+        listening: listening.default,
+        thinking: thinking.default,
+        pointing: pointing.default,
+      };
+      // Warm browser image cache for instant pose swapping
+      for (const src of Object.values(cachedPoseAssets)) {
+        const img = new Image();
+        img.src = src;
+      }
+      return cachedPoseAssets;
+    }
+  );
+
+  return poseLoadPromise;
+}
 
 export type KisanMitraSize = 'sm' | 'md' | 'lg' | 'xl';
 
@@ -54,8 +93,8 @@ export interface KisanMitraProps {
 
 /**
  * Animated illustrated spokesperson component for FasalKart.
- * Renders aligned transparent WebP poses with slow breathing, natural blinking,
- * speech mouth cadence, subtle floating shadow, and 200ms pose crossfades.
+ * In Low Data Mode, avoids downloading the 8 large pose WebPs and renders
+ * the compact avatar.webp badge instead while keeping chat and voice active.
  */
 export function KisanMitra({
   state = 'idle',
@@ -65,20 +104,29 @@ export function KisanMitra({
   className,
 }: KisanMitraProps) {
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
+
+  const [poseAssets, setPoseAssets] = useState<PoseAssetMap | null>(
+    () => (isLowData ? null : cachedPoseAssets)
+  );
   const [mouthOpen, setMouthOpen] = useState(true);
   const [isBlinking, setIsBlinking] = useState(false);
 
-  // Preload all pose assets once so pose transitions never flicker
+  // Only fetch large pose assets when Low Data Mode is off
   useEffect(() => {
-    for (const src of ALL_PRELOAD_SRCS) {
-      const img = new Image();
-      img.src = src;
-    }
-  }, []);
+    if (isLowData) return;
+    let active = true;
+    loadFullPoseAssets().then((assets) => {
+      if (active) setPoseAssets(assets);
+    });
+    return () => {
+      active = false;
+    };
+  }, [isLowData]);
 
-  // Natural speech cadence while speaking (alternates mouth open / closed)
+  // Natural slightly randomized lip-sync cadence (120-220ms) while speaking
   useEffect(() => {
-    if (state !== 'speaking' || shouldReduceMotion) {
+    if (isLowData || state !== 'speaking' || shouldReduceMotion) {
       setMouthOpen(true);
       return;
     }
@@ -88,18 +136,17 @@ export function KisanMitra({
     const step = () => {
       open = !open;
       setMouthOpen(open);
-      // Natural slightly randomized lip-sync cadence (120-220ms)
       const delay = 120 + Math.random() * 100;
       timeoutId = window.setTimeout(step, delay);
     };
 
     timeoutId = window.setTimeout(step, 140);
     return () => window.clearTimeout(timeoutId);
-  }, [state, shouldReduceMotion]);
+  }, [isLowData, state, shouldReduceMotion]);
 
   // Natural periodic eye blink in idle state
   useEffect(() => {
-    if (state !== 'idle' || shouldReduceMotion) {
+    if (isLowData || state !== 'idle' || shouldReduceMotion) {
       setIsBlinking(false);
       return;
     }
@@ -114,7 +161,6 @@ export function KisanMitra({
         setIsBlinking(true);
         innerTimer = window.setTimeout(() => {
           setIsBlinking(false);
-          // Occasional natural double blink
           if (Math.random() < 0.2) {
             secondTimer = window.setTimeout(() => {
               setIsBlinking(true);
@@ -136,7 +182,29 @@ export function KisanMitra({
       window.clearTimeout(innerTimer);
       window.clearTimeout(secondTimer);
     };
-  }, [state, shouldReduceMotion]);
+  }, [isLowData, state, shouldReduceMotion]);
+
+  // Lightweight avatar fallback in Low Data Mode or before full poses finish loading
+  if (isLowData || !poseAssets) {
+    return (
+      <div
+        className={cn(
+          'relative inline-flex flex-col items-center justify-center select-none',
+          SIZE_CLASSES[size],
+          className
+        )}
+      >
+        <div className="w-[72%] h-[72%] rounded-full bg-ivory-50 ring-2 ring-forest-900/80 ring-offset-2 ring-offset-ivory-50 overflow-hidden shadow-sm">
+          <img
+            src={avatarImg}
+            alt={alt ?? `${ASSISTANT_NAME} — ${state}`}
+            draggable={false}
+            className="w-full h-full object-cover object-top"
+          />
+        </div>
+      </div>
+    );
+  }
 
   const activePoseKey: PoseKey = (() => {
     switch (state) {
@@ -156,7 +224,7 @@ export function KisanMitra({
     }
   })();
 
-  const activeSrc = KISAN_MITRA_POSE_ASSETS[activePoseKey];
+  const activeSrc = poseAssets[activePoseKey];
   const isMicroFrame =
     activePoseKey === 'idleBlink' ||
     (state === 'speaking' &&
@@ -172,7 +240,6 @@ export function KisanMitra({
         className
       )}
     >
-      {/* Breathing character container (1-2% gentle scale, no bounce) */}
       <motion.div
         className="relative w-full h-full z-10 origin-bottom"
         animate={
@@ -210,7 +277,6 @@ export function KisanMitra({
         </AnimatePresence>
       </motion.div>
 
-      {/* Subtle floating shadow synced softly to breathing */}
       {showShadow && (
         <motion.div
           aria-hidden="true"

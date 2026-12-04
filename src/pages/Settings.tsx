@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../hooks/useAuth';
-import { useLanguage, LANGUAGE_OPTIONS, type LanguageCode } from '../hooks';
+import { useLanguage, useLowDataMode, LANGUAGE_OPTIONS, type LanguageCode } from '../hooks';
 import {
   PageTransition,
   Display,
@@ -21,6 +21,7 @@ export function Settings() {
   const { t } = useTranslation();
   const { user, updatePreferences, logout } = useAuth();
   const { language, setLanguage } = useLanguage();
+  const { isLowData, setLowData } = useLowDataMode();
   const navigate = useNavigate();
 
   const [savedNotice, setSavedNotice] = useState(false);
@@ -74,6 +75,21 @@ export function Settings() {
                 }))}
               />
             </div>
+          </section>
+
+          {/* Low Data Mode Preference */}
+          <section className="space-y-4 pb-10 border-b border-ink-900/12">
+            <Heading size="md">{t('settings.lowDataHeading')}</Heading>
+            <Checkbox
+              label={t('settings.lowDataLabel')}
+              description={t('settings.lowDataDesc')}
+              checked={isLowData}
+              onChange={(v) => {
+                setLowData(v);
+                setSavedNotice(true);
+                setTimeout(() => setSavedNotice(false), 1800);
+              }}
+            />
           </section>
 
           {/* Notification Preferences */}

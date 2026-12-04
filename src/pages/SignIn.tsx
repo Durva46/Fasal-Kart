@@ -2,8 +2,9 @@ import { useState, type FormEvent } from 'react';
 import { Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { useAuth, type UserRole } from '../hooks/useAuth';
+import { useAuth, useLowDataMode, type UserRole } from '../hooks';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../lib/motion';
+import { getOptimizedImageProps } from '../lib/imageOptimizer';
 import { cn } from '../lib/cn';
 import { PageTransition, Display, Body, Label, Input, Button } from '../components';
 
@@ -20,6 +21,7 @@ export function SignIn() {
   const navigate = useNavigate();
   const location = useLocation();
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
 
   const redirectTo =
     (location.state as { from?: { pathname?: string } } | null)?.from
@@ -78,7 +80,12 @@ export function SignIn() {
             <div className="col-span-12 lg:col-span-6">
               <div className="relative h-full min-h-[340px] lg:min-h-[600px] rounded-card overflow-hidden border border-ink-900/12 bg-forest-900">
                 <img
-                  src={AUTH_PHOTO}
+                  {...getOptimizedImageProps(AUTH_PHOTO, {
+                    isLowData,
+                    widthNormal: 1100,
+                    widthLow: 480,
+                    sizes: '(max-width: 1024px) 100vw, 50vw',
+                  })}
                   alt="Indian grower standing in sunlit agricultural field"
                   decoding="async"
                   fetchPriority="high"

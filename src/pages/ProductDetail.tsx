@@ -4,8 +4,9 @@ import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Minus, Plus, Star, ZoomIn } from 'lucide-react';
 import productsData from '../data/products.json';
-import { useCart } from '../hooks';
+import { useCart, useLowDataMode } from '../hooks';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../lib/motion';
+import { getOptimizedImageProps } from '../lib/imageOptimizer';
 import { cn } from '../lib/cn';
 import {
   PageTransition,
@@ -88,6 +89,7 @@ export function ProductDetail() {
   const { id } = useParams();
   const navigate = useNavigate();
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
   const { addItem, openDrawer } = useCart();
 
   const allProducts = productsData as MarketplaceProduct[];
@@ -238,7 +240,12 @@ export function ProductDetail() {
                   <AnimatePresence mode="wait">
                     <motion.img
                       key={gallery[activeImgIdx]}
-                      src={gallery[activeImgIdx]}
+                      {...getOptimizedImageProps(gallery[activeImgIdx], {
+                        isLowData,
+                        widthNormal: 1000,
+                        widthLow: 440,
+                        sizes: '(max-width: 1024px) 100vw, 55vw',
+                      })}
                       alt={product.name}
                       initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0.4 }}
                       animate={{
@@ -282,7 +289,12 @@ export function ProductDetail() {
                         )}
                       >
                         <img
-                          src={src}
+                          {...getOptimizedImageProps(src, {
+                            isLowData,
+                            widthNormal: 240,
+                            widthLow: 120,
+                            sizes: '120px',
+                          })}
                           alt={`${product.name} view ${idx + 1}`}
                           loading="lazy"
                           decoding="async"

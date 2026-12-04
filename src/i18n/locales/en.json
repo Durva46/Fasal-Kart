@@ -9,7 +9,8 @@
     "signIn": "Sign in",
     "dashboard": "Dashboard",
     "cart": "Cart",
-    "skipToContent": "Skip to content"
+    "skipToContent": "Skip to content",
+    "cropCalendar": "Crop Calendar"
   },
   "hero": {
     "line1": "Grow with confidence.",
@@ -44,7 +45,8 @@
     "weather": "Weather",
     "advisory": "Crop Advisory",
     "sellProduce": "List Your Produce",
-    "about": "About FasalKart"
+    "about": "About FasalKart",
+    "cropCalendar": "Crop Calendar"
   },
   "footer": {
     "tagline": "Better inputs. Fair prices. Informed farmers.",
@@ -235,7 +237,50 @@
     "colModal": "Modal Rate",
     "colChange": "Change",
     "colTrend": "7-Day Trend",
-    "highestBadge": "Highest"
+    "highestBadge": "Highest",
+    "forecast": {
+      "eyebrow": "ML Price Outlook",
+      "title": "Price Forecast",
+      "subtitle": "Weekly historical movement and a 4-week sample price outlook with prediction intervals.",
+      "currentPriceLabel": "Latest Weekly Price",
+      "emptyEyebrow": "No Forecast Data",
+      "emptyTitle": "Price forecasts are currently unavailable.",
+      "emptyBody": "Run the forecasting pipeline in /ml to generate /public/data/forecasts.json.",
+      "cropSelect": "Select Crop",
+      "marketSelect": "Select Mandi",
+      "legendHistory": "History (26 wks)",
+      "legendForecast": "Forecast (4 wks)",
+      "legendRange": "Prediction range",
+      "tooltipHistory": "Historical",
+      "tooltipForecast": "Forecast",
+      "tooltipRange": "Range",
+      "recommendationLabel": "Guidance",
+      "confidenceLabel": "Confidence",
+      "overFourWeeks": "over 4 weeks",
+      "verdictSellNow": "Sell now",
+      "verdictWait": "Wait about 2 weeks",
+      "verdictNeutral": "No strong signal",
+      "reasonSellNow": "Sample {{crop}} prices at {{market}} show a {{percent}}% downward drift over the next month.",
+      "reasonWait": "Sample {{crop}} prices at {{market}} show about {{percent}}% upside above the uncertainty band.",
+      "reasonNeutral": "Expected {{crop}} price movement at {{market}} stays within normal week-to-week variation.",
+      "howItWorksTitle": "How this works",
+      "bestModelLabel": "Best Model",
+      "mapeLabel": "Avg. Error (MAPE)",
+      "disclaimer": "Forecast based on sample data. Prices can change. Use as guidance, not as a guarantee.",
+      "confidenceLevels": {
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low"
+      },
+      "crops": {
+        "wheat": "Wheat",
+        "rice": "Rice",
+        "cotton": "Cotton",
+        "groundnut": "Groundnut",
+        "tomato": "Tomato",
+        "onion": "Onion"
+      }
+    }
   },
   "weather": {
     "eyebrow": "Farm Weather Outlook",
@@ -380,6 +425,9 @@
     "subtitle": "Manage your language, price alerts and account session.",
     "languageHeading": "Language Preference",
     "preferredLanguage": "Preferred Language",
+    "lowDataHeading": "Low Data Mode",
+    "lowDataLabel": "Use Low Data Mode",
+    "lowDataDesc": "Load smaller WebP images, use system fonts, turn off heavy animations, and keep chat & voice light for 2G/3G networks.",
     "alertsHeading": "Updates & Alerts",
     "savedNotice": "Preference updated",
     "mandiAlerts": "Daily Mandi Price Alerts",
@@ -438,7 +486,9 @@
       "prices": "Today's crop prices",
       "crop": "Which crop should I grow?",
       "fertilizers": "Show me fertilizers",
-      "weather": "Weather this week"
+      "weather": "Weather this week",
+      "weeklyTasks": "What should I do this week?",
+      "sellTiming": "Should I sell wheat now?"
     },
     "responses": {
       "prices": "Today's modal mandi highlights: Sharbati Wheat (MP-306) at Sehore APMC is ₹2,740/qtl (+1.7%), Khanna Wheat (HD-2967) is ₹2,530/qtl (+0.8%), and Red Onion at Lasalgaon APMC is ₹2,240/qtl (+6.4%).",
@@ -514,7 +564,9 @@
       "highlightElement": "Highlight on page",
       "confirmedNavigate": "Navigated to {{target}}.",
       "confirmedFilter": "Filtered Marketplace to {{category}}.",
-      "confirmedHighlight": "Highlighted that section on the page."
+      "confirmedHighlight": "Highlighted that section on the page.",
+      "openPriceForecast": "Open Price Forecast",
+      "openCropCalendar": "Open Crop Calendar"
     },
     "tour": {
       "inviteTitle": "First time on FasalKart?",
@@ -569,6 +621,100 @@
       "noSpeech": "No speech detected. Tap the microphone and speak clearly, or type below.",
       "recognitionError": "Could not hear clearly. Please try again or type your question.",
       "missingLanguageVoice": "A voice for this language is not installed on your device, so replies are spoken using an English voice."
+    },
+    "todayCropReminder": "Today you should: {{task}} for {{crop}}."
+  },
+  "calendar": {
+    "eyebrow": "Season Planner",
+    "subtitle": "Track every stage from land preparation to harvest, get reminders, and jump to matching inputs.",
+    "summaryToday": "{{count}} due today",
+    "summaryOverdue": "{{count}} overdue",
+    "acresUnit": "acres",
+    "taskDone": "Done",
+    "markDone": "Mark done",
+    "buyRecommended": "Buy recommended products",
+    "setup": {
+      "eyebrow": "Add Plot",
+      "title": "Set up your crop schedule",
+      "cropLabel": "Crop",
+      "sowingDateLabel": "Sowing Date",
+      "areaLabel": "Land Area (acres)",
+      "saveButton": "Save crop",
+      "savedNotice": "Crop added to your calendar.",
+      "activePlotsLabel": "Your Active Plots",
+      "removePlot": "Remove crop plot"
+    },
+    "reminders": {
+      "eyebrow": "Reminders",
+      "title": "Never miss a field stage",
+      "subtitle": "Download your tasks to your phone calendar or turn on browser alerts.",
+      "addToPhone": "Add to my phone calendar",
+      "browserEnabled": "Browser reminders active",
+      "enableBrowser": "Enable browser notifications",
+      "permissionDenied": "Notification permission was blocked in browser settings.",
+      "browserNote": "Note: Browser notifications appear only when FasalKart is open. Use \"Add to my phone calendar\" (.ics) for offline phone alerts.",
+      "navAriaLabel": "Crop calendar notifications ({{count}} due today or tomorrow)",
+      "centerTitle": "Due Today & Tomorrow",
+      "openCalendar": "Open Calendar",
+      "emptyNotice": "No crop tasks due today or tomorrow."
+    },
+    "empty": {
+      "eyebrow": "No Crops Added",
+      "title": "Start your crop calendar above.",
+      "body": "Select a crop, sowing date, and land area to generate all field stages automatically."
+    },
+    "views": {
+      "both": "Both Views",
+      "month": "Month Grid",
+      "timeline": "Timeline",
+      "clearDateFilter": "Showing {{date}} · Show all",
+      "prevMonth": "Previous month",
+      "nextMonth": "Next month",
+      "noTasksOnDate": "No tasks on this day.",
+      "noTasksOnDateHint": "Click another marked date on the month grid or clear the date filter."
+    },
+    "weekdays": {
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun"
+    },
+    "stages": {
+      "land_prep": "Land Prep",
+      "sowing": "Sowing",
+      "irrigation": "Irrigation",
+      "fertilizer": "Fertilizer",
+      "pest_check": "Pest Check",
+      "weeding": "Weeding",
+      "harvest": "Harvest"
+    },
+    "status": {
+      "today": "Today",
+      "overdue": "Overdue",
+      "tomorrow": "Tomorrow"
+    },
+    "dashboard": {
+      "eyebrow": "Crop Calendar",
+      "title": "Today's Tasks",
+      "viewCalendar": "Open full calendar",
+      "noTasksToday": "No field tasks due today across your saved plots.",
+      "planCrop": "Plan a crop"
     }
+  },
+  "lowData": {
+    "navToggle": "Low Data",
+    "navOn": "Low Data: On",
+    "toggleAria": "Toggle Low Data Mode",
+    "offlineBanner": "Offline, showing saved data",
+    "lastUpdated": "· Last updated {{time}}",
+    "slowBanner": "Slow connection detected ({{connection}}). Switch on Low Data Mode to save mobile data?",
+    "turnOn": "Turn on",
+    "dismiss": "Dismiss slow connection banner",
+    "indicatorOn": "Low Data Mode on",
+    "turnOff": "Turn off Low Data Mode",
+    "off": "Off"
   }
 }

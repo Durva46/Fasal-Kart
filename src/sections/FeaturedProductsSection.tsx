@@ -4,7 +4,8 @@ import { useTranslation } from 'react-i18next';
 import { useReducedMotion } from 'framer-motion';
 import featuredProducts from '../data/featuredProducts.json';
 import { gsap } from '../lib/motion';
-import { useCart } from '../hooks';
+import { getOptimizedImageProps } from '../lib/imageOptimizer';
+import { useCart, useLowDataMode } from '../hooks';
 import { Button } from '../components/ui/Button';
 import { Heading, Label } from '../components/ui/Typography';
 
@@ -17,11 +18,12 @@ export function FeaturedProductsSection() {
   const sectionRef = useRef<HTMLElement | null>(null);
   const trackRef = useRef<HTMLDivElement | null>(null);
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
   const { addItem, openDrawer } = useCart();
   const [addedId, setAddedId] = useState<string | null>(null);
 
   useEffect(() => {
-    if (shouldReduceMotion || !sectionRef.current || !trackRef.current) return;
+    if (shouldReduceMotion || isLowData || !sectionRef.current || !trackRef.current) return;
 
     const mm = gsap.matchMedia();
     const ctx = gsap.context(() => {
@@ -51,7 +53,7 @@ export function FeaturedProductsSection() {
       ctx.revert();
       mm.revert();
     };
-  }, [shouldReduceMotion]);
+  }, [shouldReduceMotion, isLowData]);
 
   const handleQuickAdd = (product: (typeof featuredProducts)[number]) => {
     addItem(
@@ -91,14 +93,26 @@ export function FeaturedProductsSection() {
         </div>
       </div>
 
-      {/* Horizontal Track (GSAP scrubbed on lg+, horizontal scroll-snap on mobile/tablet) */}
-      <div className="w-full overflow-x-auto lg:overflow-visible px-5 sm:px-8 lg:px-12 pb-4 lg:pb-0">
+      {/* Horizontal Track (GSAP scrubbed on lg+, horizontal scroll-snap on mobile/tablet or Low Data Mode) */}
+      <div
+        className={
+          isLowData
+            ? 'w-full overflow-x-auto px-5 sm:px-8 lg:px-12 pb-4'
+            : 'w-full overflow-x-auto lg:overflow-visible px-5 sm:px-8 lg:px-12 pb-4 lg:pb-0'
+        }
+      >
         <div
           ref={trackRef}
           className="flex gap-6 lg:gap-8 w-max will-change-transform"
         >
           {featuredProducts.map((product) => {
             const isAdded = addedId === product.id;
+            const imgProps = getOptimizedImageProps(product.image, {
+              isLowData,
+              widthNormal: 900,
+              widthLow: 360,
+              sizes: '(max-width: 640px) 300px, 420px',
+            });
             return (
               <article
                 key={product.id}
@@ -109,7 +123,7 @@ export function FeaturedProductsSection() {
                   className="block aspect-[16/11] w-full overflow-hidden border-b border-ink-900/10 bg-sage-300/20"
                 >
                   <img
-                    src={product.image}
+                    {...imgProps}
                     alt={product.imageAlt}
                     loading="lazy"
                     decoding="async"

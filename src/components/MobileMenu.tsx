@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { X, ShoppingBag } from 'lucide-react';
 import { EDITORIAL_DURATION, EDITORIAL_EASE } from '../lib/motion';
-import { useLanguage, useCart, useAuth } from '../hooks';
+import { useLanguage, useCart, useAuth, useLowDataMode } from '../hooks';
 import { cn } from '../lib/cn';
 import { Button } from './ui/Button';
 import { NAV_LINKS } from './Header';
@@ -24,6 +24,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
   const { language, setLanguage, options } = useLanguage();
   const { totalCount, openDrawer } = useCart();
   const { isAuthenticated } = useAuth();
+  const { isLowData, toggleLowData } = useLowDataMode();
 
   useEffect(() => {
     if (!isOpen) return;
@@ -128,6 +129,26 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3">
+              <button
+                type="button"
+                onClick={toggleLowData}
+                aria-pressed={isLowData}
+                className={
+                  isLowData
+                    ? 'min-h-[48px] px-6 rounded-pill border border-ochre-400 bg-ochre-500/20 text-ivory-50 text-sm font-medium inline-flex items-center justify-center gap-2 cursor-pointer'
+                    : 'min-h-[48px] px-6 rounded-pill border border-ivory-50/30 text-ivory-50 text-sm font-medium inline-flex items-center justify-center gap-2 cursor-pointer'
+                }
+              >
+                <span
+                  className={
+                    isLowData
+                      ? 'w-2 h-2 rounded-full bg-ochre-400'
+                      : 'w-2 h-2 rounded-full bg-ivory-50/45'
+                  }
+                />
+                <span>{isLowData ? t('lowData.navOn') : t('lowData.navToggle')}</span>
+              </button>
+
               <button
                 type="button"
                 onClick={() => {

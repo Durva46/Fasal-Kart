@@ -20,12 +20,14 @@ import {
   Mic,
   MicOff,
   Send,
+  ShoppingBag,
   Square,
   Volume2,
   VolumeX,
   X,
 } from 'lucide-react';
-import { useLanguage, type LanguageCode } from '../../hooks/useLanguage';
+import { useLanguage, useCropCalendar, type LanguageCode } from '../../hooks';
+import type { LocaleKey } from '../../lib/cropCalendar';
 import { EDITORIAL_EASE } from '../../lib/motion';
 import { cn } from '../../lib/cn';
 import {
@@ -61,9 +63,12 @@ interface ChatMessage {
   textKey?: string;
   action?: AssistantAction | null;
   actionExecuted?: boolean;
+  recommendedCategory?: string;
 }
 
 const SUGGESTED_CHIPS: { topic: Exclude<AssistantTopic, 'fallback'>; labelKey: string }[] = [
+  { topic: 'weekly_tasks', labelKey: 'assistant.chips.weeklyTasks' },
+  { topic: 'sell_timing', labelKey: 'assistant.chips.sellTiming' },
   { topic: 'prices', labelKey: 'assistant.chips.prices' },
   { topic: 'crop', labelKey: 'assistant.chips.crop' },
   { topic: 'fertilizers', labelKey: 'assistant.chips.fertilizers' },
@@ -72,9 +77,11 @@ const SUGGESTED_CHIPS: { topic: Exclude<AssistantTopic, 'fallback'>; labelKey: s
 
 const ROUTE_CTA_KEYS: Record<string, string> = {
   '/market-prices': 'assistant.actions.openMarketPrices',
+  '/market-prices#price-forecast': 'assistant.actions.openPriceForecast',
   '/marketplace': 'assistant.actions.openMarketplace',
   '/weather': 'assistant.actions.openWeather',
   '/advisory': 'assistant.actions.openAdvisory',
+  '/crop-calendar': 'assistant.actions.openCropCalendar',
   '/sell': 'assistant.actions.openSell',
   '/dashboard': 'assistant.actions.openDashboard',
   '/about': 'assistant.actions.openAbout',
@@ -85,8 +92,10 @@ const ROUTE_NAME_KEYS: Record<string, string> = {
   '/': 'nav.home',
   '/marketplace': 'nav.marketplace',
   '/market-prices': 'nav.marketPrices',
+  '/market-prices#price-forecast': 'prices.forecast.title',
   '/weather': 'nav.weather',
   '/advisory': 'nav.advisory',
+  '/crop-calendar': 'nav.cropCalendar',
   '/sell': 'pages.sellProduce',
   '/dashboard': 'nav.dashboard',
   '/about': 'nav.about',
@@ -146,6 +155,8 @@ export function FasalKartAssistant() {
   const navigate = useNavigate();
   const shouldReduceMotion = useReducedMotion();
   const { language, setLanguage, options: languageOptions } = useLanguage();
+  const localeKey = language.toLowerCase() as LocaleKey;
+  const { tasks: calendarTasks, todayTasks } = useCropCalendar();
 
   const isCheckout = location.pathname.startsWith('/checkout');
   const micSupported = useMemo(() => isSpeechRecognitionSupported(), []);
@@ -614,6 +625,8 @@ export function FasalKartAssistant() {
         latestMessage: trimmed,
         language,
         explicitTopic,
+        calendarTasks,
+        currentPathname: location.pathname,
       });
 
       const replyId = `assistant-${Date.now()}`;
@@ -626,13 +639,23 @@ export function FasalKartAssistant() {
           text: result.reply,
           action: result.action,
           actionExecuted: Boolean(result.action),
+          recommendedCategory: result.recommendedCategory,
         },
       ]);
 
       speakText(result.reply, language);
       startStreamingReply(replyId, result.reply, result.action);
     },
-    [isTyping, language, speakText, startStreamingReply, stopSpeaking, t]
+    [
+      isTyping,
+      language,
+      calendarTasks,
+      location.pathname,
+      speakText,
+      startStreamingReply,
+      stopSpeaking,
+      t,
+    ]
   );
 
   const sendMessageRef = useRef(sendMessage);
@@ -1167,9 +1190,9 @@ export function FasalKartAssistant() {
                           )}
                         </p>
 
-                        {!isUser && !isCurrentlyStreaming && msg.action && (
+                        {!isUser && !isCurrentlyStreaming && (msg.action || msg.recommendedCategory) && (
                           <div className="mt-2.5 pt-2 border-t border-ink-900/10 space-y-1.5">
-                            {msg.actionExecuted && (
+                            {msg.action && msg.actionExecuted && (
                               <p className="inline-flex items-center gap-1.5 text-[11px] font-medium text-forest-700">
                                 <Check
                                   className="w-3.5 h-3.5 shrink-0"
@@ -1178,18 +1201,41 @@ export function FasalKartAssistant() {
                                 <span>{getActionConfirmation(msg.action)}</span>
                               </p>
                             )}
-                            <div>
-                              <button
-                                type="button"
-                                onClick={() => executeAction(msg.action!, true)}
-                                className="inline-flex items-center gap-1.5 text-xs font-medium text-forest-900 underline underline-offset-4 decoration-ochre-500 hover:text-forest-700 transition-colors cursor-pointer"
-                              >
-                                <span>{getActionLabel(msg.action)}</span>
-                                <ArrowRight
-                                  className="w-3.5 h-3.5"
-                                  strokeWidth={1.75}
-                                />
-                              </button>
+                            <div className="flex flex-wrap items-center gap-3">
+                              {msg.action && (
+                                <button
+                                  type="button"
+                                  onClick={() => executeAction(msg.action!, true)}
+                                  className="inline-flex items-center gap-1.5 text-xs font-medium text-forest-900 underline underline-offset-4 decoration-ochre-500 hover:text-forest-700 transition-colors cursor-pointer"
+                                >
+                                  <span>{getActionLabel(msg.action)}</span>
+                                  <ArrowRight
+                                    className="w-3.5 h-3.5"
+                                    strokeWidth={1.75}
+                                  />
+                                </button>
+                              )}
+                              {msg.recommendedCategory && (
+                                <button
+                                  type="button"
+                                  onClick={() =>
+                                    executeAction(
+                                      {
+                                        type: 'filter',
+                                        category: msg.recommendedCategory!,
+                                      },
+                                      true
+                                    )
+                                  }
+                                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-pill bg-forest-900 text-ivory-50 hover:bg-forest-700 text-[11px] font-medium transition-colors cursor-pointer"
+                                >
+                                  <ShoppingBag
+                                    className="w-3 h-3"
+                                    strokeWidth={1.75}
+                                  />
+                                  <span>{t('calendar.buyRecommended')}</span>
+                                </button>
+                              )}
                             </div>
                           </div>
                         )}
@@ -1197,6 +1243,57 @@ export function FasalKartAssistant() {
                     </motion.div>
                   );
                 })}
+
+                {/* Today's Crop Calendar Proactive Reminder */}
+                {todayTasks.length > 0 && (
+                  <div className="rounded-[14px] border border-forest-900/20 bg-white p-3.5 space-y-2">
+                    <p className="text-[11px] uppercase tracking-[0.1em] font-semibold text-forest-700">
+                      {t('calendar.dashboard.eyebrow')}
+                    </p>
+                    <p className="text-xs sm:text-sm text-ink-900 leading-relaxed">
+                      {t('assistant.todayCropReminder', {
+                        task:
+                          todayTasks[0].title[localeKey] ||
+                          todayTasks[0].title.en,
+                        crop:
+                          todayTasks[0].cropName[localeKey] ||
+                          todayTasks[0].cropName.en,
+                      })}
+                    </p>
+                    <div className="flex flex-wrap items-center gap-2 pt-0.5">
+                      {todayTasks[0].recommendedCategory && (
+                        <button
+                          type="button"
+                          onClick={() =>
+                            executeAction(
+                              {
+                                type: 'filter',
+                                category: todayTasks[0].recommendedCategory!,
+                              },
+                              true
+                            )
+                          }
+                          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-pill bg-forest-900 text-ivory-50 hover:bg-forest-700 text-[11px] font-medium transition-colors cursor-pointer"
+                        >
+                          <ShoppingBag className="w-3 h-3" strokeWidth={1.75} />
+                          <span>{t('calendar.buyRecommended')}</span>
+                        </button>
+                      )}
+                      <button
+                        type="button"
+                        onClick={() =>
+                          executeAction(
+                            { type: 'navigate', target: '/crop-calendar' },
+                            true
+                          )
+                        }
+                        className="text-[11px] font-medium text-forest-900 underline underline-offset-4 decoration-ochre-500 cursor-pointer"
+                      >
+                        {t('assistant.actions.openCropCalendar')}
+                      </button>
+                    </div>
+                  </div>
+                )}
 
                 {/* First-visit Tour Invitation Card (shown once) */}
                 <AnimatePresence>

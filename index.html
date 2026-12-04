@@ -18,15 +18,35 @@
     />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <title>FasalKart — Grow with confidence. Sell with certainty.</title>
-    <!-- Google Fonts: Fraunces (Display) & Inter (Body & UI) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <!-- Load Google Fonts only when Low Data Mode is off -->
+    <script>
+      (function () {
+        try {
+          var lowData = localStorage.getItem('fasalkart_low_data_mode') === 'true';
+          if (lowData) {
+            document.documentElement.dataset.lowData = 'true';
+            return;
+          }
+          var l1 = document.createElement('link');
+          l1.rel = 'preconnect';
+          l1.href = 'https://fonts.googleapis.com';
+          var l2 = document.createElement('link');
+          l2.rel = 'preconnect';
+          l2.href = 'https://fonts.gstatic.com';
+          l2.crossOrigin = 'anonymous';
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href =
+            'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap';
+          document.head.appendChild(l1);
+          document.head.appendChild(l2);
+          document.head.appendChild(css);
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body class="bg-ivory-50 text-ink-900 font-sans antialiased selection:bg-forest-900 selection:text-ivory-50">
     <div id="root"></div>

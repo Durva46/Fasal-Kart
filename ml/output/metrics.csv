@@ -1,0 +1,97 @@
+crop,market,model,mae,mape,is_best
+cotton,Indore Mandi,Naive,362.64,5.13,False
+cotton,Indore Mandi,Seasonal Naive,317.19,4.53,False
+cotton,Indore Mandi,Holt-Winters,439.43,6.27,False
+cotton,Indore Mandi,Gradient Boosting,285.43,4.04,True
+cotton,Khanna Mandi,Naive,275.57,4.2,False
+cotton,Khanna Mandi,Seasonal Naive,252.72,3.81,False
+cotton,Khanna Mandi,Holt-Winters,122.78,1.85,True
+cotton,Khanna Mandi,Gradient Boosting,140.6,2.13,False
+cotton,Lasalgaon APMC,Naive,238.48,3.42,False
+cotton,Lasalgaon APMC,Seasonal Naive,128.14,1.82,False
+cotton,Lasalgaon APMC,Holt-Winters,110.76,1.59,True
+cotton,Lasalgaon APMC,Gradient Boosting,135.22,1.94,False
+cotton,Sehore APMC,Naive,250.54,3.77,False
+cotton,Sehore APMC,Seasonal Naive,185.23,2.71,False
+cotton,Sehore APMC,Holt-Winters,187.1,2.8,False
+cotton,Sehore APMC,Gradient Boosting,142.75,2.1,True
+groundnut,Indore Mandi,Naive,329.98,5.05,False
+groundnut,Indore Mandi,Seasonal Naive,241.0,3.71,False
+groundnut,Indore Mandi,Holt-Winters,145.37,2.24,True
+groundnut,Indore Mandi,Gradient Boosting,208.26,3.2,False
+groundnut,Khanna Mandi,Naive,307.05,4.91,False
+groundnut,Khanna Mandi,Seasonal Naive,218.0,3.55,False
+groundnut,Khanna Mandi,Holt-Winters,177.13,2.89,False
+groundnut,Khanna Mandi,Gradient Boosting,154.04,2.49,True
+groundnut,Lasalgaon APMC,Naive,353.43,5.29,False
+groundnut,Lasalgaon APMC,Seasonal Naive,222.68,3.34,False
+groundnut,Lasalgaon APMC,Holt-Winters,51.88,0.79,True
+groundnut,Lasalgaon APMC,Gradient Boosting,162.14,2.43,False
+groundnut,Sehore APMC,Naive,161.04,2.5,False
+groundnut,Sehore APMC,Seasonal Naive,172.6,2.76,False
+groundnut,Sehore APMC,Holt-Winters,65.82,1.06,True
+groundnut,Sehore APMC,Gradient Boosting,104.59,1.63,False
+onion,Indore Mandi,Naive,207.7,8.07,False
+onion,Indore Mandi,Seasonal Naive,91.31,3.27,True
+onion,Indore Mandi,Holt-Winters,106.51,3.89,False
+onion,Indore Mandi,Gradient Boosting,121.5,4.44,False
+onion,Khanna Mandi,Naive,141.29,5.67,False
+onion,Khanna Mandi,Seasonal Naive,112.08,4.24,False
+onion,Khanna Mandi,Holt-Winters,91.66,3.59,False
+onion,Khanna Mandi,Gradient Boosting,73.55,2.86,True
+onion,Lasalgaon APMC,Naive,175.84,6.28,False
+onion,Lasalgaon APMC,Seasonal Naive,133.35,4.69,False
+onion,Lasalgaon APMC,Holt-Winters,114.44,3.96,False
+onion,Lasalgaon APMC,Gradient Boosting,108.77,3.73,True
+onion,Sehore APMC,Naive,184.74,6.92,False
+onion,Sehore APMC,Seasonal Naive,142.61,5.16,False
+onion,Sehore APMC,Holt-Winters,116.59,4.22,False
+onion,Sehore APMC,Gradient Boosting,114.44,4.07,True
+rice,Indore Mandi,Naive,92.03,2.55,False
+rice,Indore Mandi,Seasonal Naive,97.41,2.73,False
+rice,Indore Mandi,Holt-Winters,35.53,1.0,True
+rice,Indore Mandi,Gradient Boosting,49.13,1.36,False
+rice,Khanna Mandi,Naive,74.53,2.2,False
+rice,Khanna Mandi,Seasonal Naive,87.6,2.58,False
+rice,Khanna Mandi,Holt-Winters,73.55,2.21,False
+rice,Khanna Mandi,Gradient Boosting,45.2,1.34,True
+rice,Lasalgaon APMC,Naive,78.69,2.15,False
+rice,Lasalgaon APMC,Seasonal Naive,121.94,3.36,False
+rice,Lasalgaon APMC,Holt-Winters,67.51,1.87,False
+rice,Lasalgaon APMC,Gradient Boosting,55.88,1.54,True
+rice,Sehore APMC,Naive,140.81,3.94,False
+rice,Sehore APMC,Seasonal Naive,191.73,5.45,False
+rice,Sehore APMC,Holt-Winters,61.13,1.72,True
+rice,Sehore APMC,Gradient Boosting,162.72,4.61,False
+tomato,Indore Mandi,Naive,505.01,25.61,False
+tomato,Indore Mandi,Seasonal Naive,158.93,7.02,False
+tomato,Indore Mandi,Holt-Winters,196.54,8.44,False
+tomato,Indore Mandi,Gradient Boosting,123.69,5.41,True
+tomato,Khanna Mandi,Naive,601.39,28.08,False
+tomato,Khanna Mandi,Seasonal Naive,149.97,5.9,False
+tomato,Khanna Mandi,Holt-Winters,68.86,2.75,True
+tomato,Khanna Mandi,Gradient Boosting,164.43,7.77,False
+tomato,Lasalgaon APMC,Naive,904.16,44.02,False
+tomato,Lasalgaon APMC,Seasonal Naive,123.88,5.23,True
+tomato,Lasalgaon APMC,Holt-Winters,243.77,11.51,False
+tomato,Lasalgaon APMC,Gradient Boosting,151.05,6.56,False
+tomato,Sehore APMC,Naive,503.96,22.73,False
+tomato,Sehore APMC,Seasonal Naive,185.55,7.86,False
+tomato,Sehore APMC,Holt-Winters,165.79,7.02,True
+tomato,Sehore APMC,Gradient Boosting,168.55,7.31,False
+wheat,Indore Mandi,Naive,71.49,2.38,False
+wheat,Indore Mandi,Seasonal Naive,89.97,2.97,False
+wheat,Indore Mandi,Holt-Winters,55.31,1.84,False
+wheat,Indore Mandi,Gradient Boosting,31.31,1.05,True
+wheat,Khanna Mandi,Naive,32.49,1.11,True
+wheat,Khanna Mandi,Seasonal Naive,101.87,3.49,False
+wheat,Khanna Mandi,Holt-Winters,50.53,1.73,False
+wheat,Khanna Mandi,Gradient Boosting,33.03,1.13,False
+wheat,Lasalgaon APMC,Naive,46.4,1.49,False
+wheat,Lasalgaon APMC,Seasonal Naive,132.4,4.25,False
+wheat,Lasalgaon APMC,Holt-Winters,45.52,1.46,True
+wheat,Lasalgaon APMC,Gradient Boosting,75.42,2.42,False
+wheat,Sehore APMC,Naive,82.94,2.8,False
+wheat,Sehore APMC,Seasonal Naive,86.98,2.95,False
+wheat,Sehore APMC,Holt-Winters,48.9,1.67,True
+wheat,Sehore APMC,Gradient Boosting,77.81,2.63,False

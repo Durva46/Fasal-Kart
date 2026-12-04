@@ -8,6 +8,8 @@ import {
   gsap,
   maskedLineVariants,
 } from '../lib/motion';
+import { getOptimizedImageProps } from '../lib/imageOptimizer';
+import { useLowDataMode } from '../hooks/useLowDataMode';
 import { Button } from '../components/ui/Button';
 
 const HERO_IMAGE =
@@ -73,12 +75,22 @@ export function HeroSection() {
   const sectionRef = useRef<HTMLElement | null>(null);
   const bgImageRef = useRef<HTMLImageElement | null>(null);
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
+  const noMotion = Boolean(shouldReduceMotion || isLowData);
   const [imgFailed, setImgFailed] = useState(false);
 
   const headlineLines = [t('hero.line1'), t('hero.line2')];
+  const heroImgProps = getOptimizedImageProps(HERO_IMAGE, {
+    isLowData,
+    widthNormal: 1600,
+    widthLow: 560,
+    qualityNormal: 82,
+    qualityLow: 45,
+    sizes: '100vw',
+  });
 
   useEffect(() => {
-    if (shouldReduceMotion || !sectionRef.current || !bgImageRef.current) {
+    if (shouldReduceMotion || isLowData || !sectionRef.current || !bgImageRef.current) {
       return;
     }
 
@@ -101,7 +113,7 @@ export function HeroSection() {
     }, sectionRef);
 
     return () => ctx.revert();
-  }, [shouldReduceMotion]);
+  }, [shouldReduceMotion, isLowData]);
 
   const handleScrollDown = () => {
     const next = document.getElementById('home-content');
@@ -122,7 +134,7 @@ export function HeroSection() {
         {!imgFailed && (
           <img
             ref={bgImageRef}
-            src={HERO_IMAGE}
+            {...heroImgProps}
             alt="Indian farmland illuminated at golden hour"
             decoding="async"
             fetchPriority="high"
@@ -146,7 +158,7 @@ export function HeroSection() {
             <h1 className="font-display text-display-xl sm:text-display-2xl font-normal text-ivory-50">
               {headlineLines.map((line, idx) => (
                 <span key={`${line}-${idx}`} className="block overflow-hidden pb-1">
-                  {shouldReduceMotion ? (
+                  {noMotion ? (
                     <span className="block">{line}</span>
                   ) : (
                     <motion.span
@@ -165,7 +177,7 @@ export function HeroSection() {
 
             <motion.p
               variants={fadeUpEditorialVariants}
-              initial={shouldReduceMotion ? 'visible' : 'hidden'}
+              initial={noMotion ? 'visible' : 'hidden'}
               animate="visible"
               custom={0.48}
               className="max-w-xl font-sans text-base sm:text-lg text-ivory-50/90 leading-[1.6]"
@@ -175,7 +187,7 @@ export function HeroSection() {
 
             <motion.div
               variants={fadeUpEditorialVariants}
-              initial={shouldReduceMotion ? 'visible' : 'hidden'}
+              initial={noMotion ? 'visible' : 'hidden'}
               animate="visible"
               custom={0.62}
               className="flex flex-col sm:flex-row items-start sm:items-center gap-4 pt-1"
@@ -232,7 +244,7 @@ export function HeroSection() {
             >
               <motion.span
                 animate={
-                  shouldReduceMotion
+                  noMotion
                     ? { y: '0%' }
                     : { y: ['-100%', '100%'] }
                 }

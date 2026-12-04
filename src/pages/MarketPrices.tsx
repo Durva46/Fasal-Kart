@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowUpRight, ArrowDownRight, Search, X } from 'lucide-react';
 import {
@@ -9,6 +10,7 @@ import {
   Tooltip,
 } from 'recharts';
 import marketPricesData from '../data/marketPrices.json';
+import { PriceForecastSection } from '../components/market/PriceForecastSection';
 import {
   PageTransition,
   Display,
@@ -84,7 +86,19 @@ function InlineSparkline({
  */
 export function MarketPrices() {
   const { t } = useTranslation();
+  const location = useLocation();
   const rows = marketPricesData as MarketPriceRow[];
+
+  useEffect(() => {
+    if (location.hash === '#price-forecast') {
+      const id = window.setTimeout(() => {
+        document
+          .getElementById('price-forecast')
+          ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 150);
+      return () => window.clearTimeout(id);
+    }
+  }, [location.hash]);
 
   const [query, setQuery] = useState('');
   const [selectedCrop, setSelectedCrop] = useState('All');
@@ -406,6 +420,8 @@ export function MarketPrices() {
               </div>
             </>
           )}
+
+          <PriceForecastSection />
         </div>
       </div>
     </PageTransition>

@@ -3,6 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import pillars from '../data/platformPillars.json';
 import { EDITORIAL_DURATION, EDITORIAL_EASE, gsap, ScrollTrigger } from '../lib/motion';
+import { getOptimizedImageProps } from '../lib/imageOptimizer';
+import { useLowDataMode } from '../hooks/useLowDataMode';
 import { cn } from '../lib/cn';
 import { Button } from '../components/ui/Button';
 import { Heading, Body, Label } from '../components/ui/Typography';
@@ -18,9 +20,10 @@ export function PillarsSection() {
   const triggerWrapRef = useRef<HTMLDivElement | null>(null);
   const [activeIndex, setActiveIndex] = useState(0);
   const shouldReduceMotion = useReducedMotion();
+  const { isLowData } = useLowDataMode();
 
   useEffect(() => {
-    if (shouldReduceMotion || !triggerWrapRef.current) return;
+    if (shouldReduceMotion || isLowData || !triggerWrapRef.current) return;
 
     const mm = gsap.matchMedia();
 
@@ -47,9 +50,15 @@ export function PillarsSection() {
       ctx.revert();
       mm.revert();
     };
-  }, [shouldReduceMotion]);
+  }, [shouldReduceMotion, isLowData]);
 
   const activePillar = pillars[activeIndex] || pillars[0];
+  const pillarImgProps = getOptimizedImageProps(activePillar.image, {
+    isLowData,
+    widthNormal: 1100,
+    widthLow: 440,
+    sizes: '(max-width: 1024px) 100vw, 50vw',
+  });
 
   return (
     <section ref={sectionRef} className="bg-ivory-50 hairline-divider">
@@ -128,7 +137,7 @@ export function PillarsSection() {
               >
                 <div className="aspect-[4/3] w-full rounded-card overflow-hidden border border-ink-900/12 bg-sage-300/20">
                   <img
-                    src={activePillar.image}
+                    {...pillarImgProps}
                     alt={activePillar.imageAlt}
                     loading="lazy"
                     decoding="async"
