@@ -11,9 +11,9 @@ import type {
 } from '../pack/schema';
 import { pickLocalized } from '../pack/validator';
 import { evaluateServiceJourney } from './deterministicEngine';
+import { scrubSensitiveIds, verifyCitedRequirements } from './grounding';
 import {
   extractWithNavigatorBackend,
-  findRequirementsByIds,
   type NluExtractionOutput,
 } from './nluExtractor';
 
@@ -207,7 +207,9 @@ export async function processNavigatorTurn(params: {
   useBackendApi?: boolean;
 }): Promise<ProcessTurnResult> {
   const startedAt = typeof performance !== 'undefined' ? performance.now() : Date.now();
-  const { pack, transcript } = params;
+  const { pack } = params;
+  const scrub = scrubSensitiveIds(params.transcript);
+  const transcript = scrub.scrubbedText;
   const lang = params.language ?? params.session.language;
   const asrConfidence = params.asrConfidence ?? 0.9;
   const stateBefore = params.session.state;
@@ -293,7 +295,7 @@ export async function processNavigatorTurn(params: {
     reply = rule
       ? `${pickLocalized(rule.userMessage, lang)}${ref ? ` (${pickLocalized(ref.officeName, lang)} · ${ref.phone})` : ''}`
       : getNotCoveredReply(lang);
-    citedRequirements = findRequirementsByIds(pack, ['req_csc_verification']);
+    citedRequirements = verifyCitedRequirements(pack, ['req_csc_verification']);
   } else if (assessment.isAmbiguousOrConflicting) {
     escalationTriggered = true;
     stateAfter = 'escalated';
@@ -308,14 +310,17 @@ export async function processNavigatorTurn(params: {
       userMessage: firstUnresolved.message,
       referral: escalationReferral,
     };
-    citedRequirements = assessment.supportingRequirements.slice(0, 2);
+    citedRequirements = verifyCitedRequirements(
+      pack,
+      assessment.supportingRequirements.slice(0, 2).map((r) => r.id)
+    );
     reply = `${pickLocalized(firstUnresolved.message, lang)}${
       escalationReferral
         ? ` — ${pickLocalized(escalationReferral.officeName, lang)} (${escalationReferral.phone})`
         : ''
     }`;
   } else if (nlu.intent === 'ask_requirement') {
-    const matchedReqs = findRequirementsByIds(pack, nlu.citedRequirementIds);
+    const matchedReqs = verifyCitedRequirements(pack, nlu.citedRequirementIds);
     if (matchedReqs.length === 0) {
       refusalTriggered = true;
       reply = getNotCoveredReply(lang);
@@ -331,7 +336,10 @@ export async function processNavigatorTurn(params: {
   } else if (stateBefore === 'confirming_facts' && nlu.intent === 'confirm_yes') {
     factsConfirmedByUser = true;
     stateAfter = 'case_file_ready';
-    citedRequirements = assessment.supportingRequirements;
+    citedRequirements = verifyCitedRequirements(
+      pack,
+      assessment.supportingRequirements.map((r) => r.id)
+    );
     reply = `${pickLocalized(assessment.cautiousStatusText, lang)} ${
       assessment.matchedPathway
         ? pickLocalized(assessment.matchedPathway.recommendedNextAction, lang)
@@ -346,7 +354,7 @@ export async function processNavigatorTurn(params: {
         : lang === 'MR'
         ? 'ठीक आहे, कृपया "मला काय समजले" पॅनेलमधून दुरुस्त करा किंवा बदल सांगा.'
         : lang === 'GU'
-        ? 'બરાબર, કૃપા કરીને "મેં શું સમજ્યું" પેનલમાંથી સુધારો અથવા બોલીને જણાવो.'
+        ? 'બરાબર, કૃપા કરીને "મેં શું સમજ્યું" પેનલમાંથી સુધારો અથવા બોલીને જણાવો.'
         : 'Alright — please tap Edit on any fact in the "What I Understood" panel or speak the correction.';
   } else if (assessment.nextFactToAsk) {
     stateAfter = assessment.matchedPathway ? 'pathway_identified' : 'collecting_facts';
@@ -362,10 +370,16 @@ export async function processNavigatorTurn(params: {
           : 'Got it. '
         : '';
     reply = `${ackPrefix}${pickLocalized(assessment.nextFactToAsk.question, lang)}`;
-    citedRequirements = assessment.supportingRequirements.slice(0, 1);
+    citedRequirements = verifyCitedRequirements(
+      pack,
+      assessment.supportingRequirements.slice(0, 1).map((r) => r.id)
+    );
   } else if (!factsConfirmedByUser && assessment.matchedPathway) {
     stateAfter = 'confirming_facts';
-    citedRequirements = assessment.supportingRequirements.slice(0, 2);
+    citedRequirements = verifyCitedRequirements(
+      pack,
+      assessment.supportingRequirements.slice(0, 2).map((r) => r.id)
+    );
     reply = `${pickLocalized(assessment.cautiousStatusText, lang)} ${buildReadBackPrompt(
       pack,
       nextFacts,
@@ -373,7 +387,10 @@ export async function processNavigatorTurn(params: {
     )}`;
   } else if (assessment.matchedPathway) {
     stateAfter = 'case_file_ready';
-    citedRequirements = assessment.supportingRequirements;
+    citedRequirements = verifyCitedRequirements(
+      pack,
+      assessment.supportingRequirements.map((r) => r.id)
+    );
     reply = `${pickLocalized(assessment.cautiousStatusText, lang)} ${pickLocalized(
       assessment.matchedPathway.recommendedNextAction,
       lang
@@ -381,6 +398,20 @@ export async function processNavigatorTurn(params: {
   } else {
     stateAfter = 'understanding_need';
     reply = getNotCoveredReply(lang);
+  }
+
+  const piiWarning = scrub.containedSensitiveId
+    ? lang === 'HI'
+      ? 'सुरक्षा नोट: कृपया 12-अंकों का आधार या खाता नंबर साझा न करें (इसे छुपा दिया गया है)। '
+      : lang === 'MR'
+      ? 'सुरक्षा सूचना: कृपया १२-अंकी आधार किंवा खाते क्रमांक देऊ नका (तो लपवला आहे). '
+      : lang === 'GU'
+      ? 'સુરક્ષા નોંધ: કૃપા કરીને ૧૨-અંકનો આધાર કે ખાતા નંબર આપશો નહીં (તે છુપાવવામાં આવ્યો છે). '
+      : 'Privacy notice: Never share Aadhaar or account numbers (digits scrubbed). '
+    : '';
+
+  if (piiWarning) {
+    reply = `${piiWarning}${reply}`;
   }
 
   const endedAt = typeof performance !== 'undefined' ? performance.now() : Date.now();
