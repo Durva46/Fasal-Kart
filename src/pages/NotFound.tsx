@@ -24,8 +24,8 @@ export function NotFound() {
                 <Button variant="primary" to="/">
                   {t('common.returnHome')}
                 </Button>
-                <Button variant="text" to="/marketplace">
-                  {t('common.exploreMarketplace')}
+                <Button variant="text" to="/audit">
+                  {t('nav.auditTrail')}
                 </Button>
               </div>
             </div>

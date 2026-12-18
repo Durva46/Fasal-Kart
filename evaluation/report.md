@@ -1,6 +1,6 @@
 # EY Techathon 7.0 — Service Navigator Evaluation Report
 
-- **Generated**: 2026-12-18T10:58:05.896Z
+- **Generated**: 2026-12-18T11:39:33.323Z
 - **Service Pack**: `sample-farmer-scheme-enrolment-v1` (SAMPLE, NOT OFFICIAL)
 - **Total Scripted Cases**: 29
 - **Pack Injection Defense Self-Test**: `PASS (directive scrubbed)`

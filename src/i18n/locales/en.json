@@ -11,7 +11,9 @@
     "dashboard": "Dashboard",
     "cart": "Cart",
     "skipToContent": "Skip to content",
-    "cropCalendar": "Crop Calendar"
+    "cropCalendar": "Crop Calendar",
+    "serviceNavigator": "Service Navigator",
+    "auditTrail": "Audit Trail"
   },
   "hero": {
     "line1": "Grow with confidence.",
@@ -775,5 +777,132 @@
       "github": "GitHub"
     },
     "closingNote": "FasalKart is a prototype built with sample data."
+  },
+  "navigator": {
+    "eyebrow": "EY Techathon 7.0 · Citizen Service Navigator",
+    "viewAuditTrail": "View Audit Trail",
+    "languageGroupAria": "Choose navigator language",
+    "downloadCasePdf": "Download Case File (PDF)",
+    "downloadCaseJson": "Download JSON",
+    "resetSession": "Reset conversation",
+    "resetShort": "Reset",
+    "commonYes": "Yes",
+    "commonNo": "No",
+    "inputPlaceholder": "Type or speak in EN, HI, MR, GU or Hinglish...",
+    "inputAria": "Message for Kisan Mitra",
+    "sendAria": "Send message",
+    "mockWatermarkNote": "Includes MOCK - NOT SUBMITTED watermark and official office referral.",
+    "footerNote": "Voice-first Citizen Service Navigator built on FasalKart for EY Techathon 7.0 (PS-1). Uses approved service pack rules only and never issues official eligibility decisions.",
+    "states": {
+      "greeting": "Step 1 · Greeting",
+      "understanding_need": "Step 2 · Understanding Need",
+      "pathway_identified": "Step 3 · Pathway Identified",
+      "collecting_facts": "Step 4 · Collecting Facts",
+      "document_check": "Step 5 · Document Check",
+      "confirming_facts": "Step 6 · Read-Back Confirmation",
+      "case_file_ready": "Case File Ready",
+      "escalated": "Escalated to Officer"
+    },
+    "voice": {
+      "tapToSpeak": "Tap the microphone and speak in your language.",
+      "listeningNow": "Listening now... speak clearly.",
+      "speakingNow": "Speaking grounded guidance...",
+      "speakButtonLabel": "Tap to Speak",
+      "stopMicLabel": "Stop Listening",
+      "startMic": "Start voice input",
+      "stopMic": "Stop voice input",
+      "mute": "Mute speech output",
+      "unmute": "Unmute speech output",
+      "stopAudio": "Stop speaking",
+      "stopLabel": "Stop",
+      "unsupported": "Speech input works best in Chrome or Edge. Please use text or quick options below.",
+      "denied": "Microphone permission was denied. Allow mic access or type below.",
+      "noSpeech": "No speech detected. Tap Speak again or type below.",
+      "error": "Voice recognition error. Please try speaking again or type below.",
+      "englishVoiceFallback": "No native voice pack found for this language; using English TTS fallback."
+    },
+    "demo": {
+      "toggleButton": "Demo Stress Mode",
+      "panelTitle": "Live Stress Test Triggers (for Demo)",
+      "btnNoisy": "1. Noisy ASR (0.32 conf)",
+      "btnCodeMix": "2. Code-Mixed Speech (HI+EN)",
+      "btnLangSwitch": "3. Mid-Chat Language Switch",
+      "btnMissingDoc": "4. Missing Bank DBT Seed",
+      "btnJointAmbiguous": "5. Joint Family Land (Escalate)",
+      "btnOutOfAuthority": "6. Official Approval Demand (Refuse)"
+    },
+    "alerts": {
+      "lowConfidenceTitle": "Low Speech Confidence Detected — Repeat Requested",
+      "escalatedTitle": "Escalation / Authority Boundary Triggered"
+    },
+    "readback": {
+      "title": "Read-Back Confirmation Before Case File",
+      "subtitle": "Please verify each understood fact below before creating the final PDF Case File:",
+      "confirmAll": "Yes, All Facts Are Correct — Create Case File"
+    },
+    "panels": {
+      "conversationEyebrow": "Live Voice & Chat",
+      "conversationTitle": "Citizen Conversation",
+      "boundaryNotice": "Authority Boundary / Guardrail",
+      "whyAsked": "Why needed",
+      "understoodEyebrow": "Transparent Extraction",
+      "understoodTitle": "What I Understood",
+      "understoodSubtitle": "Inspect and correct any extracted fact at any time.",
+      "lastHeard": "Latest Transcript",
+      "codeMixedBadge": "Code-Mixed",
+      "collectedFactsLabel": "Collected Citizen Facts",
+      "noFactsYet": "No facts extracted yet. Speak or pick an option to begin.",
+      "readinessEyebrow": "Deterministic Engine",
+      "readinessTitle": "Sources & Checklist Building Up",
+      "pathwayLabel": "Identified Pathway",
+      "pathwayPending": "Pending initial citizen facts...",
+      "nextStepPrefix": "Next Step:",
+      "unresolvedTitle": "Unresolved Items (Requires Manual Office Review)",
+      "checklistLabel": "Personalised Document Checklist",
+      "readyCount": "ready",
+      "checklistEmpty": "Checklist populates once your pathway is identified.",
+      "sourcesLabel": "Approved Pack Sources Cited"
+    },
+    "docStatus": {
+      "have": "Have",
+      "missing": "Missing",
+      "conditional": "Conditional"
+    },
+    "docButtons": {
+      "have": "I Have This",
+      "missing": "Missing"
+    }
+  },
+  "auditPage": {
+    "backToNavigator": "Back to Service Navigator",
+    "eyebrow": "Observability & Compliance",
+    "title": "Navigator Audit Trail",
+    "subtitle": "Turn-by-turn inspection of transcripts, extracted slots, state transitions, source citations, refusals, latency, and token cost.",
+    "refresh": "Refresh Log",
+    "exportJson": "Export Audit JSON",
+    "emptyTitle": "No Navigator Turns Recorded Yet",
+    "emptyBody": "Start a conversation on the Service Navigator screen to populate the live audit log.",
+    "metrics": {
+      "turns": "Logged Turns",
+      "refusals": "Refusals Triggered",
+      "escalations": "Escalations",
+      "avgLatency": "Avg Turn Latency",
+      "cost": "Total Estimated Cost"
+    },
+    "filters": {
+      "all": "All Turns",
+      "refusals": "Refusals Only",
+      "escalations": "Escalations Only"
+    },
+    "badges": {
+      "refusal": "Refusal",
+      "escalation": "Escalation"
+    },
+    "columns": {
+      "transcript": "Citizen Transcript",
+      "extractedFacts": "Extracted Facts",
+      "replyAndSources": "Assistant Guidance",
+      "sources": "Sources Cited"
+    }
   }
 }

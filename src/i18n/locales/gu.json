@@ -11,7 +11,9 @@
     "dashboard": "ડેશબોર્ડ",
     "cart": "કાર્ટ",
     "skipToContent": "સીધા મુખ્ય ભાગ પર જાઓ",
-    "cropCalendar": "પાક કેલેન્ડર"
+    "cropCalendar": "પાક કેલેન્ડર",
+    "serviceNavigator": "સેવા માર્ગદર્શક",
+    "auditTrail": "ઑડિટ લૉગ"
   },
   "hero": {
     "line1": "વિશ્વાસથી ઉગાડો.",
@@ -775,5 +777,132 @@
       "github": "GitHub"
     },
     "closingNote": "ફસલકાર્ટ સેમ્પલ ડેટા સાથે બનાવેલ એક પ્રોટોટાઇપ છે."
+  },
+  "navigator": {
+    "eyebrow": "EY Techathon 7.0 · નાગરિક સેવા માર્ગદર્શક",
+    "viewAuditTrail": "ઑડિટ લૉગ જુઓ",
+    "languageGroupAria": "ભાષા પસંદ કરો",
+    "downloadCasePdf": "કેસ ફાઇલ ડાઉનલોડ (PDF)",
+    "downloadCaseJson": "JSON ડાઉનલોડ કરો",
+    "resetSession": "વાતચીત રીસેટ કરો",
+    "resetShort": "રીસેટ",
+    "commonYes": "હા",
+    "commonNo": "ના",
+    "inputPlaceholder": "ગુજરાતી, હિન્દી, મરાઠી કે અંગ્રેજીમાં બોલો/લખો...",
+    "inputAria": "કિસાન મિત્ર માટે સંદેશ",
+    "sendAria": "મોકલો",
+    "mockWatermarkNote": "\"MOCK - NOT SUBMITTED\" વોટરમાર્ક અને કચેરી સંપર્ક સામેલ છે.",
+    "footerNote": "EY Techathon 7.0 (PS-1) માટે ફસલકાર્ટ પર બનાવેલ વૉઇસ-ફર્સ્ટ નાગરિક સેવા માર્ગદર્શક. ફક્ત મંજૂર માહિતી પેકનો ઉપયોગ કરે છે.",
+    "states": {
+      "greeting": "પગલું ૧ · સ્વાગત",
+      "understanding_need": "પગલું ૨ · જરૂર સમજવી",
+      "pathway_identified": "પગલું ૩ · માર્ગ ઓળખાયો",
+      "collecting_facts": "પગલું ૪ · વિગત સંગ્રહ",
+      "document_check": "પગલું ૫ · દસ્તાવેજ તપાસ",
+      "confirming_facts": "પગલું ૬ · અંતિમ ખાતરી",
+      "case_file_ready": "કેસ ફાઇલ તૈયાર",
+      "escalated": "અધિકારીને મોકલેલ"
+    },
+    "voice": {
+      "tapToSpeak": "માઇક દબાવીને તમારી ભાષામાં બોલો.",
+      "listeningNow": "સાંભળી રહ્યો છું... સ્પષ્ટ બોલો.",
+      "speakingNow": "માહિતી સંભળાવી રહ્યા છીએ...",
+      "speakButtonLabel": "બોલવા માટે દબાવો",
+      "stopMicLabel": "સાંભળવાનું રોકો",
+      "startMic": "વૉઇસ ઇનપુટ શરૂ કરો",
+      "stopMic": "વૉઇસ ઇનપુટ બંધ કરો",
+      "mute": "અવાજ મ્યૂટ કરો",
+      "unmute": "અવાજ ચાલુ કરો",
+      "stopAudio": "બોલવાનું રોકો",
+      "stopLabel": "રોકો",
+      "unsupported": "વૉઇસ ઇનપુટ Chrome કે Edge માં શ્રેષ્ઠ ચાલે છે. કૃપા કરીને નીચે લખો.",
+      "denied": "માઇક્રોફોનની પરવાનગી મળી નથી. નીચે ટાઇપ કરો.",
+      "noSpeech": "કોઈ અવાજ સંભળાયો નહીં. ફરી બોલો કે લખો.",
+      "error": "અવાજ સમજવામાં ભૂલ આવી. કૃપા કરીને ફરી પ્રયાસ કરો.",
+      "englishVoiceFallback": "આ ભાષાનો અવાજ ન હોવાથી અંગ્રેજી અવાજ વપરાય છે."
+    },
+    "demo": {
+      "toggleButton": "ડેમો સ્ટ્રેસ મોડ",
+      "panelTitle": "લાઇવ ડેમો સ્ટ્રેસ ટેસ્ટ બટનો",
+      "btnNoisy": "૧. અસ્પષ્ટ અવાજ (0.32)",
+      "btnCodeMix": "૨. મિશ્ર ભાષા (ગુજરાતી/EN)",
+      "btnLangSwitch": "૩. વચ્ચે ભાષા બદલો",
+      "btnMissingDoc": "૪. બેંક DBT લિંક બાકી",
+      "btnJointAmbiguous": "૫. સંયુક્ત કુટુંબ જમીન (રેફરલ)",
+      "btnOutOfAuthority": "૬. સત્તાવાર મંજૂરી માંગ (નકાર)"
+    },
+    "alerts": {
+      "lowConfidenceTitle": "અવાજ અસ્પષ્ટ હતો — કૃપા કરીને ફરી બોલો",
+      "escalatedTitle": "સત્તા મર્યાદા / રેફરલ સૂચના"
+    },
+    "readback": {
+      "title": "કેસ ફાઇલ બનાવતા પહેલાં વિગતો ચકાસો",
+      "subtitle": "નીચે નોંધાયેલ તમામ વિગતો તપાસી ખાતરી કરો:",
+      "confirmAll": "હા, બધું સાચું છે — કેસ ફાઇલ બનાવો"
+    },
+    "panels": {
+      "conversationEyebrow": "લાઇવ વૉઇસ અને ચૅટ",
+      "conversationTitle": "નાગરિક સંવાદ",
+      "boundaryNotice": "સત્તા મર્યાદા / સુરક્ષા નિયમ",
+      "whyAsked": "કેમ જરૂરી",
+      "understoodEyebrow": "પારદર્શક સમજ",
+      "understoodTitle": "મેં શું સમજ્યું",
+      "understoodSubtitle": "અહીં કોઈપણ વિગત તરત સુધારી શકાય છે.",
+      "lastHeard": "તાજું સાંભળેલું",
+      "codeMixedBadge": "મિશ્ર ભાષા",
+      "collectedFactsLabel": "નોંધાયેલ હકીકતો",
+      "noFactsYet": "હજી કોઈ વિગત નથી. બોલો અથવા વિકલ્પ પસંદ કરો.",
+      "readinessEyebrow": "નિયમ આધારિત એન્જિન",
+      "readinessTitle": "દસ્તાવેજ યાદી અને સ્ત્રોતો",
+      "pathwayLabel": "ઓળખાયેલ માર્ગ",
+      "pathwayPending": "પ્રારંભિક વિગતોની રાહ...",
+      "nextStepPrefix": "આગળનું પગલું:",
+      "unresolvedTitle": "અનિર્ણિત મુદ્દા (કચેરી ચકાસણી જરૂરી)",
+      "checklistLabel": "વ્યક્તિગત દસ્તાવેજ યાદી",
+      "readyCount": "તૈયાર",
+      "checklistEmpty": "માર્ગ નક્કી થયા બાદ યાદી અહીં દેખાશે.",
+      "sourcesLabel": "મંજૂર સ્ત્રોત સંદર્ભો"
+    },
+    "docStatus": {
+      "have": "ઉપલબ્ધ",
+      "missing": "ખૂટે છે",
+      "conditional": "શરતી / કાર્યવાહી"
+    },
+    "docButtons": {
+      "have": "મારી પાસે છે",
+      "missing": "નથી"
+    }
+  },
+  "auditPage": {
+    "backToNavigator": "માર્ગદર્શક પર પાછા જાઓ",
+    "eyebrow": "દેખરેખ અને પારદર્શિતા",
+    "title": "નેવિગેટર ઑડિટ લૉગ",
+    "subtitle": "દરેક સંવાદ, વિગતો, સ્થિતિ, સ્ત્રોત, નકાર, સમય અને ખર્ચની નોંધ.",
+    "refresh": "તાજું કરો",
+    "exportJson": "ઑડિટ JSON ડાઉનલોડ",
+    "emptyTitle": "હજી સુધી કોઈ ઑડિટ નોંધ નથી",
+    "emptyBody": "લાઇવ લૉગ જોવા માટે સેવા માર્ગદર્શક સ્ક્રીન પર વાતચીત શરૂ કરો.",
+    "metrics": {
+      "turns": "કુલ સંવાદ",
+      "refusals": "નકાર (Refusals)",
+      "escalations": "રેફરલ (Escalations)",
+      "avgLatency": "સરેરાશ સમય",
+      "cost": "કુલ અંદાજિત ખર્ચ"
+    },
+    "filters": {
+      "all": "બધા",
+      "refusals": "ફક્ત નકાર",
+      "escalations": "ફક્ત રેફરલ"
+    },
+    "badges": {
+      "refusal": "નકાર",
+      "escalation": "રેફરલ"
+    },
+    "columns": {
+      "transcript": "નાગરિક વાક્ય",
+      "extractedFacts": "નોંધેલી વિગતો",
+      "replyAndSources": "સહાયક જવાબ",
+      "sources": "સ્ત્રોત સંદર્ભ"
+    }
   }
 }

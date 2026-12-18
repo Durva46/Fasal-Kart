@@ -3,13 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import { MotionConfig } from 'framer-motion';
 import './i18n';
-import {
-  LanguageProvider,
-  AuthProvider,
-  CartProvider,
-  CropCalendarProvider,
-  LowDataProvider,
-} from './hooks';
+import { LanguageProvider, LowDataProvider } from './hooks';
 import App from './App';
 import './index.css';
 
@@ -27,13 +21,7 @@ createRoot(document.getElementById('root')!).render(
       <BrowserRouter>
         <LowDataProvider>
           <LanguageProvider>
-            <AuthProvider>
-              <CartProvider>
-                <CropCalendarProvider>
-                  <App />
-                </CropCalendarProvider>
-              </CartProvider>
-            </AuthProvider>
+            <App />
           </LanguageProvider>
         </LowDataProvider>
       </BrowserRouter>

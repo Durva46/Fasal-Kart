@@ -2,14 +2,12 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Header } from './Header';
 import { Footer } from './Footer';
-import { CartDrawer } from './CartDrawer';
-import { FasalKartAssistant } from './assistant';
 import { ScrollToTop } from './PageTransition';
 import { LowDataBanners } from './LowDataBanners';
 import { LowDataDevPanel } from './LowDataDevPanel';
 
 /**
- * Shared global layout wrapper with skip-link, fixed header, cart drawer, and footer.
+ * Shared layout wrapper on techathon-navigator: skip-link, fixed header, low-data banners, main content, footer.
  */
 export function Layout({ children }: { children: ReactNode }) {
   const { t } = useTranslation();
@@ -26,7 +24,6 @@ export function Layout({ children }: { children: ReactNode }) {
       <ScrollToTop />
       <Header />
       <LowDataBanners />
-      <CartDrawer />
 
       <main id="main-content" tabIndex={-1} className="flex-1 w-full focus:outline-none">
         {children}
@@ -34,7 +31,6 @@ export function Layout({ children }: { children: ReactNode }) {
 
       <Footer />
       {import.meta.env.DEV && <LowDataDevPanel />}
-      <FasalKartAssistant />
     </div>
   );
 }

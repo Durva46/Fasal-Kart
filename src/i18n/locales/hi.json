@@ -11,7 +11,9 @@
     "dashboard": "डैशबोर्ड",
     "cart": "कार्ट",
     "skipToContent": "सीधे मुख्य भाग पर जाएं",
-    "cropCalendar": "फसल कैलेंडर"
+    "cropCalendar": "फसल कैलेंडर",
+    "serviceNavigator": "सेवा नेविगेटर",
+    "auditTrail": "ऑडिट लॉग"
   },
   "hero": {
     "line1": "भरोसे के साथ उगाएं।",
@@ -775,5 +777,132 @@
       "github": "GitHub"
     },
     "closingNote": "फ़सलकार्ट सैंपल डेटा के साथ बनाया गया एक प्रोटोटाइप है।"
+  },
+  "navigator": {
+    "eyebrow": "EY Techathon 7.0 · नागरिक सेवा नेविगेटर",
+    "viewAuditTrail": "ऑडिट लॉग देखें",
+    "languageGroupAria": "नेविगेटर भाषा चुनें",
+    "downloadCasePdf": "केस फाइल डाउनलोड (PDF)",
+    "downloadCaseJson": "JSON डाउनलोड करें",
+    "resetSession": "बातचीत रीसेट करें",
+    "resetShort": "रीसेट",
+    "commonYes": "हाँ",
+    "commonNo": "नहीं",
+    "inputPlaceholder": "हिंदी, अंग्रेजी, मराठी, गुजराती या हिंग्लिश में लिखें/बोलें...",
+    "inputAria": "किसान मित्र के लिए संदेश",
+    "sendAria": "संदेश भेजें",
+    "mockWatermarkNote": "इसमें \"MOCK - NOT SUBMITTED\" वॉटरमार्क और कार्यालय संपर्क शामिल है।",
+    "footerNote": "EY Techathon 7.0 (PS-1) के लिए फ़सलकार्ट पर निर्मित वॉइस-फर्स्ट नागरिक सेवा नेविगेटर। केवल अनुमोदित पैक नियमों का उपयोग करता है।",
+    "states": {
+      "greeting": "चरण 1 · स्वागत",
+      "understanding_need": "चरण 2 · आवश्यकता समझना",
+      "pathway_identified": "चरण 3 · मार्ग चिह्नित",
+      "collecting_facts": "चरण 4 · तथ्य संग्रह",
+      "document_check": "चरण 5 · दस्तावेज़ जाँच",
+      "confirming_facts": "चरण 6 · पुष्टि संवाद",
+      "case_file_ready": "केस फाइल तैयार",
+      "escalated": "अधिकारी को रेफर"
+    },
+    "voice": {
+      "tapToSpeak": "माइक दबाएं और अपनी भाषा में बोलें।",
+      "listeningNow": "सुन रहा हूँ... साफ़ बोलें।",
+      "speakingNow": "जानकारी सुनाई जा रही है...",
+      "speakButtonLabel": "बोलने के लिए दबाएं",
+      "stopMicLabel": "सुनना रोकें",
+      "startMic": "वॉइस इनपुट शुरू करें",
+      "stopMic": "वॉइस इनपुट रोकें",
+      "mute": "आवाज़ म्यूट करें",
+      "unmute": "आवाज़ चालू करें",
+      "stopAudio": "बोलना रोकें",
+      "stopLabel": "रोकें",
+      "unsupported": "वॉइस इनपुट Chrome या Edge में सबसे अच्छा चलता है। कृपया नीचे लिखें या विकल्प चुनें।",
+      "denied": "माइक्रोफ़ोन की अनुमति नहीं मिली। कृपया सेटिंग्स से अनुमति दें या नीचे लिखें।",
+      "noSpeech": "कोई आवाज़ सुनाई नहीं दी। दोबारा माइक दबाएं या नीचे टाइप करें।",
+      "error": "आवाज़ पहचानने में समस्या आई। कृपया फिर से बोलें या टाइप करें।",
+      "englishVoiceFallback": "इस भाषा की आवाज़ उपलब्ध न होने से अंग्रेज़ी आवाज़ का उपयोग हो रहा है।"
+    },
+    "demo": {
+      "toggleButton": "डेमो स्ट्रेस मोड",
+      "panelTitle": "लाइव डेमो स्ट्रेस परीक्षण बटन",
+      "btnNoisy": "1. कमज़ोर/शोर ऑडियो (0.32)",
+      "btnCodeMix": "2. कोड-मिक्स (हिंदी+English)",
+      "btnLangSwitch": "3. बीच में भाषा बदलें",
+      "btnMissingDoc": "4. बैंक DBT सीडिंग अनुपस्थित",
+      "btnJointAmbiguous": "5. संयुक्त परिवार भूमि (रेफरल)",
+      "btnOutOfAuthority": "6. आधिकारिक मंज़ूरी मांग (अस्वीकार)"
+    },
+    "alerts": {
+      "lowConfidenceTitle": "आवाज़ साफ़ नहीं थी — कृपया दोहराएं",
+      "escalatedTitle": "अधिकार सीमा / रेफरल चेतावनी"
+    },
+    "readback": {
+      "title": "केस फाइल बनाने से पहले तथ्यों की पुष्टि",
+      "subtitle": "कृपया नीचे दर्ज सभी जानकारियाँ जांचें और पुष्टि करें:",
+      "confirmAll": "हाँ, सब सही है — केस फाइल बनाएं"
+    },
+    "panels": {
+      "conversationEyebrow": "लाइव वॉइस और चैट",
+      "conversationTitle": "नागरिक संवाद",
+      "boundaryNotice": "अधिकार सीमा / सुरक्षा नियम",
+      "whyAsked": "क्यों आवश्यक",
+      "understoodEyebrow": "पारदर्शी समझ",
+      "understoodTitle": "मैंने क्या समझा",
+      "understoodSubtitle": "यहाँ कोई भी तथ्य तुरंत सुधारा जा सकता है।",
+      "lastHeard": "ताज़ा संवाद",
+      "codeMixedBadge": "कोड-मिक्स",
+      "collectedFactsLabel": "दर्ज किए गए तथ्य",
+      "noFactsYet": "अभी कोई तथ्य दर्ज नहीं है। बोलें या विकल्प चुनें।",
+      "readinessEyebrow": "नियम आधारित प्रणाली",
+      "readinessTitle": "दस्तावेज़ चेकलिस्ट व स्रोत",
+      "pathwayLabel": "चिह्नित मार्ग",
+      "pathwayPending": "प्रारंभिक जानकारी की प्रतीक्षा...",
+      "nextStepPrefix": "अगला कदम:",
+      "unresolvedTitle": "अनिर्णित बिंदु (अधिकारी सत्यापन आवश्यक)",
+      "checklistLabel": "व्यक्तिगत दस्तावेज़ चेकलिस्ट",
+      "readyCount": "तैयार",
+      "checklistEmpty": "मार्ग तय होने पर चेकलिस्ट यहाँ दिखेगी।",
+      "sourcesLabel": "अनुमोदित स्रोत संदर्भ"
+    },
+    "docStatus": {
+      "have": "उपलब्ध",
+      "missing": "कमी / लाना है",
+      "conditional": "शर्त / सुधार आवश्यक"
+    },
+    "docButtons": {
+      "have": "मेरे पास है",
+      "missing": "नहीं है"
+    }
+  },
+  "auditPage": {
+    "backToNavigator": "नेविगेटर पर वापस जाएं",
+    "eyebrow": "निगरानी और पारदर्शिता",
+    "title": "नेविगेटर ऑडिट लॉग",
+    "subtitle": "हर मोड़ के संवाद, निकाले गए तथ्य, अवस्था परिवर्तन, स्रोत, अस्वीकार, समय और लागत का रिकॉर्ड।",
+    "refresh": "रिफ्रेश करें",
+    "exportJson": "ऑडिट JSON डाउनलोड",
+    "emptyTitle": "अभी कोई ऑडिट रिकॉर्ड नहीं है",
+    "emptyBody": "लाइव लॉग देखने के लिए पहले सेवा नेविगेटर स्क्रीन पर बातचीत करें।",
+    "metrics": {
+      "turns": "कुल संवाद",
+      "refusals": "अस्वीकार (Refusals)",
+      "escalations": "रेफरल (Escalations)",
+      "avgLatency": "औसत लेटेंसी",
+      "cost": "कुल अनुमानित लागत"
+    },
+    "filters": {
+      "all": "सभी संवाद",
+      "refusals": "केवल अस्वीकार",
+      "escalations": "केवल रेफरल"
+    },
+    "badges": {
+      "refusal": "अस्वीकार",
+      "escalation": "रेफरल"
+    },
+    "columns": {
+      "transcript": "नागरिक कथन",
+      "extractedFacts": "निकाले गए तथ्य",
+      "replyAndSources": "सहायक उत्तर",
+      "sources": "संदर्भित स्रोत"
+    }
   }
 }
