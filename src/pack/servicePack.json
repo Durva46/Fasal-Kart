@@ -1,0 +1,768 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "sample-farmer-scheme-enrolment-v1",
+  "lastUpdated": "2026-12-18",
+  "journey": {
+    "id": "farmer-income-scheme-enrolment",
+    "isSample": true,
+    "sampleLabel": "SAMPLE, NOT OFFICIAL",
+    "name": {
+      "EN": "Farmer Income & Crop Support Scheme Enrolment (SAMPLE, NOT OFFICIAL)",
+      "HI": "किसान आय एवं फसल सहायता योजना नामांकन (नमूना, आधिकारिक नहीं)",
+      "MR": "शेतकरी उत्पन्न व पीक सहाय्य योजना नोंदणी (नमुना, अधिकृत नाही)",
+      "GU": "ખેડૂત આવક અને પાક સહાય યોજના નોંધણી (નમૂનો, સત્તાવાર નથી)"
+    },
+    "purpose": {
+      "EN": "Help citizens identify the right farmer enrolment or record-update pathway, check required documents, and prepare a readiness case file using only approved sample scheme rules.",
+      "HI": "नागरिकों को केवल अनुमोदित नमूना योजना नियमों के आधार पर सही किसान नामांकन या रिकॉर्ड-सुधार मार्ग पहचानने, दस्तावेज़ जांचने और तैयारी केस फाइल बनाने में मदद करना।",
+      "MR": "केवळ मंजूर नमुना योजनेच्या नियमांवर आधारित शेतकरी नोंदणी किंवा नोंद-सुधारणा मार्ग ओळखणे, कागदपत्रे तपासणे आणि केस फाइल तयार करण्यात मदत करणे.",
+      "GU": "માત્ર મંજૂર નમૂના યોજના નિયમોના આધારે સાચો ખેડૂત નોંધણી કે રેકોર્ડ-સુધારણા માર્ગ ઓળખવા, દસ્તાવેજો તપાસવા અને તૈयારી કેસ ફાઇલ બનાવવામાં મદદ કરવી."
+    },
+    "authorityBoundaries": {
+      "canDo": [
+        {
+          "EN": "Explain sample scheme criteria, documents, and next steps using cited pack sources.",
+          "HI": "स्वीकृत स्रोतों के आधार पर योजना की शर्तें, दस्तावेज़ और अगला कदम समझाना।",
+          "MR": "संदर्भ स्रोतांच्या आधारे योजनेच्या अटी, कागदपत्रे आणि पुढील टप्पे समजावून सांगणे.",
+          "GU": "આધારભૂત સ્ત્રોતો મુજબ યોજનાની શરતો, દસ્તાવેજો અને આગળનું પગલું સમજાવવું."
+        },
+        {
+          "EN": "Prepare a downloadable Service-Readiness Case File and watermarked mock summary.",
+          "HI": "डाउनलोड करने योग्य सर्विस-रेडीनेस केस फाइल और मॉक सारांश तैयार करना।",
+          "MR": "डाउनलोड करण्यायोग्य सर्व्हिस-रेडीनेस केस फाइल आणि मॉक सारांश तयार करणे.",
+          "GU": "ડાઉનલોડ કરી શકાય તેવી સર્વિસ-રેડીનેસ કેસ ફાઇલ અને મૉક સારાંશ તૈયાર કરવો."
+        }
+      ],
+      "cannotDo": [
+        {
+          "EN": "Cannot issue an official eligibility decision, sanction payments, or modify land records.",
+          "HI": "यह कोई आधिकारिक पात्रता निर्णय नहीं दे सकता, भुगतान स्वीकृत नहीं कर सकता, न ही भूमि रिकॉर्ड बदल सकता है।",
+          "MR": "हा असिस्टंट अधिकृत पात्रता निर्णय देऊ शकत नाही, पेमेंट मंजूर करू शकत नाही किंवा जमिनीची नोंद बदलू शकत नाही.",
+          "GU": "આ સહાયક સત્તાવાર પાત્રતા નિર્ણય આપી શકતો નથી, ચુકવણી મંજૂર કરી શકતો નથી કે જમીન રેકોર્ડ બદલી શકતો નથી."
+        },
+        {
+          "EN": "Cannot submit live government applications or provide legal advice on land disputes.",
+          "HI": "यह वास्तविक सरकारी आवेदन जमा नहीं कर सकता और न ही भूमि विवाद पर कानूनी सलाह दे सकता है।",
+          "MR": "हा थेट सरकारी अर्ज सादर करू शकत नाही किंवा जमीन वादावर कायदेशीर सल्ला देऊ शकत नाही.",
+          "GU": "આ જીવંત સરકારી અરજી સબમિટ કરી શકતો નથી કે જમીન વિવાદ પર કાયદેસર સલાહ આપી શકતો નથી."
+        }
+      ]
+    },
+    "officialDisclaimer": {
+      "EN": "SAMPLE PACK (NOT OFFICIAL GOVERNMENT DATA): This navigator provides structured guidance only and does not determine official eligibility or submit live applications.",
+      "HI": "नमूना पैक (आधिकारिक सरकारी डेटा नहीं): यह नेविगेटर केवल मार्गदर्शन देता है; यह आधिकारिक पात्रता तय नहीं करता और न ही लाइव आवेदन जमा करता है।",
+      "MR": "नमुना माहिती संच (अधिकृत सरकारी डेटा नाही): हा मार्गदर्शक फक्त माहिती देतो; अधिकृत पात्रता ठरवत नाही किंवा थेट अर्ज भरत नाही.",
+      "GU": "નમૂના પેક (સત્તાવાર સરકારી ડેટા નથી): આ માર્ગદર્શક માત્ર માહિती આપે છે; તે સત્તાવાર પાત્રતા નક્કી કરતું નથી કે અરજી સબમિટ કરતું નથી."
+    }
+  },
+  "factsToCollect": [
+    {
+      "id": "claim_type",
+      "promptOrder": 1,
+      "required": true,
+      "type": "enum",
+      "label": {
+        "EN": "Service Request Type",
+        "HI": "सेवा अनुरोध प्रकार",
+        "MR": "सेवा विनंती प्रकार",
+        "GU": "સેવા વિનંતી પ્રકાર"
+      },
+      "question": {
+        "EN": "Are you trying to enrol as a new farmer, or do you need to update Aadhaar e-KYC or bank account details for an existing record?",
+        "HI": "क्या आप नए किसान के रूप में नामांकन करना चाहते हैं, या पहले से दर्ज खाते में आधार e-KYC / बैंक विवरण सुधारना चाहते हैं?",
+        "MR": "तुम्हाला नवीन शेतकरी म्हणून नोंदणी करायची आहे का, की आधीच्या खात्यात आधार e-KYC किंवा बँक तपशील अद्ययावत करायचा आहे?",
+        "GU": "શું તમે નવા ખેડૂત તરીકે નોંધણી કરાવવા માંગો છો, કે હાલના ખાતામાં આધાર e-KYC અથવા બેંક વિગત સુધારવા માંગો છો?"
+      },
+      "whyNeeded": {
+        "EN": "Separates new scheme enrolment from record correction or e-KYC updates.",
+        "HI": "नए नामांकन और मौजूदा रिकॉर्ड सुधार के सही मार्ग को अलग करने के लिए आवश्यक है।",
+        "MR": "नवीन नोंदणी आणि जुन्या नोंदीतील दुरुस्तीचा मार्ग ठरवण्यासाठी आवश्यक आहे.",
+        "GU": "નવી નોંધણી અને જૂના રેકોર્ડમાં સુધારાના અલગ માર્ગ નક્કી કરવા માટે જરૂરી છે."
+      },
+      "options": [
+        {
+          "value": "new_enrolment",
+          "label": {
+            "EN": "New Farmer Enrolment",
+            "HI": "नया किसान नामांकन",
+            "MR": "नवीन शेतकरी नोंदणी",
+            "GU": "નવી ખેડૂત નોંધણી"
+          },
+          "aliases": ["new", "enrol", "enroll", "apply", "register", "नया", "नवीन", "નવું", "नामांकन", "नोंदणी", "નોંધણી"]
+        },
+        {
+          "value": "kyc_bank_update",
+          "label": {
+            "EN": "Aadhaar e-KYC or Bank Seed Update",
+            "HI": "आधार e-KYC या बैंक सीडिंग सुधार",
+            "MR": "आधार e-KYC किंवा बँक जोडणी सुधारणा",
+            "GU": "આધાર e-KYC કે બેંક સીડિંગ સુધારો"
+          },
+          "aliases": ["kyc", "ekyc", "bank", "seed", "npci", "stopped", "installment", "update", "सुधार", "दुरुस्ती", "સુધારો", "किस्त", "हप्ता", "હપ્તો"]
+        }
+      ]
+    },
+    {
+      "id": "farmer_role",
+      "promptOrder": 2,
+      "required": true,
+      "type": "enum",
+      "label": {
+        "EN": "Farming & Land Role",
+        "HI": "खेती और भूमि भूमिका",
+        "MR": "शेती व जमीन भूमिका",
+        "GU": "ખેતી અને જમીન ભૂમिका"
+      },
+      "question": {
+        "EN": "Which best describes your farming role: do you own cultivable farmland in your name, cultivate rented/shared land as a tenant, or work without farmland?",
+        "HI": "आपकी खेती की स्थिति क्या है: क्या आपके नाम पर खेती योग्य भूमि है, आप बटाई/पट्टे पर खेती करते हैं, या भूमिहीन किसान हैं?",
+        "MR": "तुमची शेतीची स्थिती कोणती: तुमच्या नावावर शेतीयोग्य जमीन आहे, तुम्ही भाडेपट्टा/बटाईने शेती करता, की भूमीहीन आहात?",
+        "GU": "તમારી ખેતીની સ્થિતિ કઈ છે: તમારા નામે ખેતીલાયક જમીन છે, તમે ભાડૂતી/ભાગિયા તરીકે ખેતી કરો છો, કે જમીન વિહોણા છો?"
+      },
+      "whyNeeded": {
+        "EN": "This sample scheme framework differentiates landowning cultivators from tenant farmers who require separate state schemes.",
+        "HI": "नमूना योजना नियमों के अनुसार भू-स्वामी किसानों और किराए/बटाई पर खेती करने वाले किसानों के लिए अलग मार्ग हैं।",
+        "MR": "नमुना योजनेनुसार जमीन मालकी असलेले शेतकरी आणि कुळ/बटाईदार शेतकरी यांच्यासाठी वेगळे मार्ग आहेत.",
+        "GU": "નમૂના યોજના મુજબ જમીન માલિક ખેડૂતો અને ભાડૂતી/ભાગિયા ખેડૂતો માટે અલગ માર્ગ છે."
+      },
+      "options": [
+        {
+          "value": "landowner_farmer",
+          "label": {
+            "EN": "Cultivable Landowner Farmer",
+            "HI": "भू-स्वामी किसान",
+            "MR": "जमीन मालक शेतकरी",
+            "GU": "જમીન માલિક ખેડૂત"
+          },
+          "aliases": ["own land", "landowner", "my name", "khata", "patta", "7/12", "satbara", "मालिक", "खुद की जमीन", "स्वतःची जमीन", "માલિક", "પોતાની જમીન"]
+        },
+        {
+          "value": "tenant_sharecropper",
+          "label": {
+            "EN": "Tenant / Sharecropper (No Land Title)",
+            "HI": "बटाईदार / पट्टेदार किसान",
+            "MR": "कुळ / बटाईदार शेतकरी",
+            "GU": "ભાગિયા / ભાડૂતી ખેડૂત"
+          },
+          "aliases": ["tenant", "lease", "rented", "sharecropper", "batai", "बटाई", "पट्टा", "भाडेपट्टा", "કુળ", "ભાગિયો"]
+        },
+        {
+          "value": "non_landowner",
+          "label": {
+            "EN": "No Agricultural Land Holding",
+            "HI": "बिना कृषि भूमि",
+            "MR": "शेतीची जमीन नाही",
+            "GU": "ખેતીની જમીન નથી"
+          },
+          "aliases": ["no land", "labourer", "landless", "भूमिहीन", "जमीन नाही", "જમીન નથી"]
+        }
+      ]
+    },
+    {
+      "id": "land_record_status",
+      "promptOrder": 3,
+      "required": true,
+      "type": "enum",
+      "askWhen": [
+        { "factId": "farmer_role", "op": "eq", "value": "landowner_farmer" },
+        { "factId": "claim_type", "op": "eq", "value": "new_enrolment" }
+      ],
+      "label": {
+        "EN": "Land Record Mutation Status",
+        "HI": "भूमि रिकॉर्ड (खतौनी / 7/12) स्थिति",
+        "MR": "जमीन नोंद (७/१२ / फेरफार) स्थिती",
+        "GU": "જમીન રેકોર્ડ (૭/૧૨ / ખાતાવહી) સ્થિતિ"
+      },
+      "question": {
+        "EN": "Is the land record updated solely in your name/household unit, held jointly with undivided family members, or are the land mutation papers missing?",
+        "HI": "क्या भूमि रिकॉर्ड (खतौनी/7/12) आपके नाम पर अद्यतन है, संयुक्त परिवार के नाम पर अविभाजित है, या कागज़ात अधूरे हैं?",
+        "MR": "७/१२ उतारा एकट्या तुमच्या/कुटुंबाच्या नावावर अद्ययावत आहे का, संयुक्त अविभाजित खात्यात आहे, की कागदपत्रे अपूर्ण आहेत?",
+        "GU": "જમીનનો ૭/૧૨ ઉતારો તમારા નામ પર અપડેટ છે, સંયુક્ત અવિભાજિત ખાતામાં છે, કે દસ્તાવેજો અધૂરા છે?"
+      },
+      "whyNeeded": {
+        "EN": "Joint undivided holdings or missing mutation entries require revenue office verification before a farmer pathway can be confirmed.",
+        "HI": "संयुक्त या अधूरे भूमि रिकॉर्ड की पुष्टि राजस्व कार्यालय द्वारा किया जाना आवश्यक होता है।",
+        "MR": "संयुक्त किंवा अपूर्ण जमीन नोंदीसाठी महसूल कार्यालयाची पडताळणी आवश्यक असते.",
+        "GU": "સંયુક્ત કે અધૂરા જમીન રેકોર્ડ માટે મહેસૂલ કચેરીની ચકાસणी જરૂરી હોય છે."
+      },
+      "options": [
+        {
+          "value": "updated_own_name",
+          "label": {
+            "EN": "Updated in Applicant Name",
+            "HI": "आवेदक के नाम पर अद्यतन",
+            "MR": "अर्जदाराच्या नावावर अद्ययावत",
+            "GU": "અરજદારના નામે અપડેટ"
+          },
+          "aliases": ["updated", "my name", "clear record", "mutation done", "अद्यतन", "मेरे नाम", "नावावर आहे", "મારા નામે"]
+        },
+        {
+          "value": "joint_family_undivided",
+          "label": {
+            "EN": "Joint Family / Undivided Share",
+            "HI": "संयुक्त परिवार / अविभाजित हिस्सा",
+            "MR": "संयुक्त कुटुंब / अविभाजित हिस्सा",
+            "GU": "સંયુક્ત કુટુંબ / અવિભાજિત હિસ્સો"
+          },
+          "aliases": ["joint", "shared", "undivided", "ancestral", "father name", "संयुक्त", "पैतृक", "अविभाजित", "संयुक्त खाते", "સંયુક્ત"]
+        },
+        {
+          "value": "missing_papers",
+          "label": {
+            "EN": "Papers Missing / Pending Mutation",
+            "HI": "कागज़ात अधूरे / नामांतरण लंबित",
+            "MR": "कागदपत्रे अपूर्ण / फेरफार बाकी",
+            "GU": "કાગળો અધૂરા / ફેરફાર બાકી"
+          },
+          "aliases": ["missing", "lost", "pending", "अधूरे", "गायब", "बाकी", "નથી", "અધૂરા"]
+        }
+      ]
+    },
+    {
+      "id": "exclusion_applies",
+      "promptOrder": 4,
+      "required": true,
+      "type": "boolean",
+      "askWhen": [
+        { "factId": "farmer_role", "op": "eq", "value": "landowner_farmer" },
+        { "factId": "claim_type", "op": "eq", "value": "new_enrolment" }
+      ],
+      "label": {
+        "EN": "Institutional / Higher-Income Exclusion Check",
+        "HI": "संस्थागत या आयकर अपवर्जन जांच",
+        "MR": "संस्थात्मक किंवा आयकर अपवर्जन तपासणी",
+        "GU": "સંસ્થાકીય કે આવકવેરા બાકાત તપાસ"
+      },
+      "question": {
+        "EN": "Does your household pay income tax or include a serving/retired gazetted government employee or institutional landholder?",
+        "HI": "क्या आपके परिवार में कोई आयकर दाता, वर्तमान/सेवानिवृत्त सरकारी अधिकारी या संस्थागत भूमिधारक है?",
+        "MR": "तुमच्या कुटुंबात कोणी आयकरदाता, सरकारी अधिकारी किंवा संस्थात्मक जमीनधारक आहे का?",
+        "GU": "શું તમારા પરિવારમાં કોઈ આવકવેરો ભરનાર, સરકારી અધિકારી કે સંસ્થાકીય જમીનધારક છે?"
+      },
+      "whyNeeded": {
+        "EN": "Determines whether sample income-support exclusion clauses apply before listing documents.",
+        "HI": "यह जांचने के लिए कि नमूना योजना के अपवर्जन नियम लागू होते हैं या नहीं।",
+        "MR": "नमुना योजनेचे अपवर्जन नियम लागू होतात का हे तपासण्यासाठी.",
+        "GU": "નમૂના યોજનાના બાકાત નિયમો લાગુ પડે છે કે કેમ તે તપાસવા માટે."
+      }
+    },
+    {
+      "id": "holds_aadhaar_bank_seed",
+      "promptOrder": 5,
+      "required": true,
+      "type": "boolean",
+      "askWhen": [
+        { "factId": "farmer_role", "op": "neq", "value": "non_landowner" }
+      ],
+      "sensitiveDataNote": {
+        "EN": "Ask only Yes/No — never share your 12-digit Aadhaar or bank account number in chat.",
+        "HI": "केवल हाँ/नहीं बताएं — चैट में कभी भी अपना 12 अंकों का आधार या बैंक खाता नंबर न लिखें।",
+        "MR": "फक्त हो/नाही सांगा — चॅटमध्ये तुमचा १२ अंकी आधार किंवा बँक खाते क्रमांक कधीही देऊ नका.",
+        "GU": "માત્ર હા/ના જણાવો — ચૅટમાં ક્યારેય તમારો ૧૨ અંકનો આધાર કે બેંક ખાતા નંબર આપશો નહીં."
+      },
+      "label": {
+        "EN": "Aadhaar-Seeded Bank Account (DBT Enabled)",
+        "HI": "आधार-लिंक्ड (DBT) बैंक खाता",
+        "MR": "आधार-जोडलेले (DBT) बँक खाते",
+        "GU": "આધાર-લિંક્ડ (DBT) બેંક ખાતું"
+      },
+      "question": {
+        "EN": "Do you have a bank account seeded with your Aadhaar for Direct Benefit Transfer (please reply Yes or No only, without sharing numbers)?",
+        "HI": "क्या आपका बैंक खाता डायरेक्ट बेनिफिट ट्रांसफर (DBT) के लिए आधार से जुड़ा है? (कृपया केवल हाँ या नहीं कहें, नंबर साझा न करें।)",
+        "MR": "तुमचे बँक खाते DBT साठी आधारशी जोडलेले आहे का? (कृपया फक्त हो किंवा नाही सांगा, नंबर देऊ नका.)",
+        "GU": "શું તમારું બેંક ખાતું DBT માટે આધાર સાથે લિંક છે? (કૃપા કરીને માત્ર હા કે ના કહો, નંબર આપશો નહીં.)"
+      },
+      "whyNeeded": {
+        "EN": "Sample benefit disbursements require Aadhaar-seeded DBT bank mapping.",
+        "HI": "योजना सहायता राशि के लिए आधार-सीडेड DBT बैंक खाता आवश्यक होता है।",
+        "MR": "योजना लाभासाठी आधार-सीडेड DBT बँक खाते आवश्यक असते.",
+        "GU": "યોજના સહાય માટે આધાર-સીડેડ DBT બેંક ખાતું જરૂરી હોય છે."
+      }
+    }
+  ],
+  "pathways": [
+    {
+      "id": "pw_joint_or_missing_land_referral",
+      "priority": 100,
+      "isEscalationPathway": true,
+      "name": {
+        "EN": "Revenue Record Verification & Escalation Pathway",
+        "HI": "राजस्व अभिलेख सत्यापन एवं रेफरल मार्ग",
+        "MR": "महसूल नोंद पडताळणी व संदर्भ मार्ग",
+        "GU": "મહેસૂલ રેકોર્ડ ચકાસણી અને રેફરલ માર્ગ"
+      },
+      "description": {
+        "EN": "When agricultural land is jointly held without formal share demarcation or mutation documents are missing, an automated assistant cannot resolve ownership share eligibility.",
+        "HI": "जब भूमि संयुक्त खाते में अविभाजित हो या नामांतरण कागज़ात अधूरे हों, तो स्वचालित सहायक हिस्सेदारी तय नहीं कर सकता।",
+        "MR": "जमीन संयुक्त खात्यात अविभाजित असल्यास किंवा कागदपत्रे अपूर्ण असल्यास स्वयंचलित प्रणाली हिस्सेदारी ठरवू शकत नाही.",
+        "GU": "જ્યારે જમીન સંયુક્ત ખાતામાં અવિભાજિત હોય કે દસ્તાવેજો અધૂરા હોય ત્યારે સ્વયંસંચાલિત સહાયક હિસ્સો નક્કી કરી શકતો નથી."
+      },
+      "applicabilityRules": [
+        { "factId": "claim_type", "op": "eq", "value": "new_enrolment" },
+        { "factId": "farmer_role", "op": "eq", "value": "landowner_farmer" },
+        {
+          "factId": "land_record_status",
+          "op": "in",
+          "value": ["joint_family_undivided", "missing_papers"]
+        }
+      ],
+      "ambiguousWhen": [
+        {
+          "factId": "land_record_status",
+          "op": "in",
+          "value": ["joint_family_undivided", "missing_papers"]
+        }
+      ],
+      "ambiguityReason": {
+        "EN": "Joint family share allocation or pending land mutation requires manual verification against local revenue registers before scheme enrolment.",
+        "HI": "संयुक्त परिवार की हिस्सेदारी या लंबित नामांतरण की पुष्टि स्थानीय राजस्व अभिलेख से होना ज़रूरी है।",
+        "MR": "संयुक्त कुटुंबातील हिस्सा किंवा प्रलंबित फेरफार स्थानिक महसूल दप्तरातून तपासणे आवश्यक आहे.",
+        "GU": "સંયુક્ત કુટુંબનો હિસ્સો કે બાકી ફેરફાર સ્થાનિક મહેસૂલ રેકોર્ડ પરથી ચકાસવો જરૂરી છે."
+      },
+      "recommendedNextAction": {
+        "EN": "Carry your family genealogy / existing RoR copy to the Tehsil / Taluka Revenue Office or Block Agriculture Office for manual land-share confirmation.",
+        "HI": "अपनी पुरानी खतौनी और वंशावली के साथ तहसील राजस्व कार्यालय या ब्लॉक कृषि अधिकारी से मैनुअल सत्यापन करवाएं।",
+        "MR": "तुमचा उपलब्ध ७/१२ व वंशावळ घेऊन तहसील महसूल कार्यालय किंवा तालुका कृषी अधिकाऱ्यांकडून पडताळणी करून घ्या.",
+        "GU": "તમારો ઉપલબ્ધ ૭/૧૨ ઉતારો અને વારસાઈ વિગત લઈ તાલુકા મહેસૂલ કચેરી અથવા બ્લોક કૃષિ અધિકારી પાસે ચકાસણી કરાવો."
+      },
+      "referralId": "ref_tehsil_revenue"
+    },
+    {
+      "id": "pw_ekyc_bank_correction",
+      "priority": 90,
+      "isEscalationPathway": false,
+      "name": {
+        "EN": "e-KYC & Aadhaar-Bank Seeding Update Pathway",
+        "HI": "e-KYC और आधार-बैंक सीडिंग सुधार मार्ग",
+        "MR": "e-KYC व आधार-बँक जोडणी अद्ययावत मार्ग",
+        "GU": "e-KYC અને આધાર-બેંક સીડિંગ સુધારણા માર્ગ"
+      },
+      "description": {
+        "EN": "For existing beneficiary profiles needing biometric/OTP e-KYC completion or NPCI Aadhaar-bank DBT linking.",
+        "HI": "पहले से पंजीकृत किसानों के लिए e-KYC पूरा करने या बैंक खाते में NPCI आधार सीडिंग सुधारने का मार्ग।",
+        "MR": "नोंदणीकृत शेतकऱ्यांसाठी e-KYC पूर्ण करणे किंवा बँकेत NPCI आधार जोडणी सुधारण्याचा मार्ग.",
+        "GU": "નોંધાયેલા ખેડૂતો માટે e-KYC પૂર્ણ કરવા અથવા બેંકમાં NPCI આધાર સીડિંગ સુધારવાનો માર્ગ."
+      },
+      "applicabilityRules": [
+        { "factId": "claim_type", "op": "eq", "value": "kyc_bank_update" },
+        { "factId": "farmer_role", "op": "neq", "value": "non_landowner" }
+      ],
+      "recommendedNextAction": {
+        "EN": "Complete Aadhaar biometric/OTP e-KYC at a Common Service Centre (CSC) and confirm NPCI DBT mapping at your bank branch.",
+        "HI": "कॉमन सर्विस सेंटर (CSC) पर आधार e-KYC कराएं और अपनी बैंक शाखा में NPCI DBT लिंकिंग की पुष्टि करें।",
+        "MR": "कॉमन सर्व्हिस सेंटरवर (CSC) आधार e-KYC पूर्ण करा आणि बँक शाखेत NPCI DBT जोडणीची खात्री करा.",
+        "GU": "કોમન સર્વિસ સેન્ટર (CSC) પર આધાર e-KYC કરાવો અને તમારી બેંક શાખામાં NPCI DBT લિંકિંગની ખાતરી કરો."
+      },
+      "referralId": "ref_csc_agriculture"
+    },
+    {
+      "id": "pw_tenant_state_advisory",
+      "priority": 80,
+      "isEscalationPathway": true,
+      "name": {
+        "EN": "Tenant & Landless Cultivator Alternative Support Referral",
+        "HI": "बटाईदार व भूमिहीन किसान वैकल्पिक सहायता रेफरल",
+        "MR": "कुळ व भूमीहीन शेतकरी पर्यायी सहाय्य संदर्भ",
+        "GU": "ભાગિયા અને જમીન વિહોણા ખેડૂત વૈકલ્પિક સહાય રેફરલ"
+      },
+      "description": {
+        "EN": "Because this sample landowning income-support pack requires cultivable land ownership in the beneficiary household's name, tenant farmers are referred to State Agriculture & KVK extension programmes.",
+        "HI": "चूंकि इस नमूना योजना में परिवार के नाम कृषि भूमि होना आवश्यक है, बटाईदार किसानों को राज्य कृषि और KVK योजनाओं की ओर रेफर किया जाता है।",
+        "MR": "या नमुना योजनेत कुटुंबाच्या नावावर शेतीची जमीन असणे आवश्यक असल्याने कुळ शेतकऱ्यांना राज्य कृषी व KVK योजनांसाठी संदर्भित केले जाते.",
+        "GU": "આ નમૂના યોજનામાં પરિવારના નામે ખેતીની જમીન હોવી જરૂરી હોવાથી ભાગિયા ખેડૂતોને રાજ્ય કૃષિ અને KVK યોજનાઓ તરફ રેફર કરાય છે."
+      },
+      "applicabilityRules": [
+        {
+          "factId": "farmer_role",
+          "op": "in",
+          "value": ["tenant_sharecropper", "non_landowner"]
+        }
+      ],
+      "recommendedNextAction": {
+        "EN": "Contact your District Agriculture Officer or Krishi Vigyan Kendra (KVK) to ask about state tenant-cultivator or Joint Liability Group (JLG) support.",
+        "HI": "राज्य स्तरीय बटाईदार या संयुक्त देयता समूह (JLG) सहायता के लिए जिला कृषि अधिकारी या कृषि विज्ञान केंद्र (KVK) से संपर्क करें।",
+        "MR": "राज्यस्तरीय कुळ किंवा संयुक्त देयता गट (JLG) योजनांबाबत माहितीसाठी जिल्हा कृषी अधिकारी किंवा KVK शी संपर्क साधा.",
+        "GU": "રાજ્ય કક્ષાની ભાગિયા કે સંયુક્ત જવાબદારી જૂથ (JLG) સહાય માટે જિલ્લા કૃષિ અધિકારી કે KVK નો સંપર્क કરો."
+      },
+      "referralId": "ref_district_agri"
+    },
+    {
+      "id": "pw_exclusion_confirmation",
+      "priority": 75,
+      "isEscalationPathway": true,
+      "name": {
+        "EN": "Exclusion Rule Confirmation Referral",
+        "HI": "अपवर्जन नियम पुष्टि रेफरल",
+        "MR": "अपवर्जन नियम पडताळणी संदर्भ",
+        "GU": "બાકાત નિયમ ચકાસણી રેફરલ"
+      },
+      "description": {
+        "EN": "Income-tax payers, serving/retired higher officials, or institutional holders fall under sample exclusion clauses and must verify any exception officially.",
+        "HI": "आयकर दाता, उच्च सरकारी अधिकारी या संस्थागत धारक नमूना अपवर्जन श्रेणी में आते हैं; किसी अपवाद की पुष्टि आधिकारिक कार्यालय से ही हो सकती है।",
+        "MR": "आयकरदाते, उच्च शासकीय अधिकारी किंवा संस्थात्मक जमीनधारक नमुना अपवर्जन श्रेणीत येतात; अधिकृत खात्री कार्यालयातूनच घ्यावी.",
+        "GU": "આવકવેરા ભરનાર, ઉચ્ચ સરકારી અધિકારી કે સંસ્થાકીય ધારક નમૂના બાકાત શ્રેણીમાં આવે છે; સત્તાવાર ખાતરી કચેરીમાંથી જ લેવી."
+      },
+      "applicabilityRules": [
+        { "factId": "claim_type", "op": "eq", "value": "new_enrolment" },
+        { "factId": "farmer_role", "op": "eq", "value": "landowner_farmer" },
+        { "factId": "exclusion_applies", "op": "eq", "value": true }
+      ],
+      "recommendedNextAction": {
+        "EN": "Confirm whether any exemption or updated household split applies by speaking with your District Nodal Agriculture Office before applying.",
+        "HI": "आवेदन करने से पहले अपने जिला नोडल कृषि कार्यालय से अपवाद नियम की आधिकारिक पुष्टि कर लें।",
+        "MR": "अर्ज करण्यापूर्वी जिल्हा नोडल कृषी कार्यालयाकडून अपवर्जन नियमाची अधिकृत खात्री करून घ्या.",
+        "GU": "અરજી કરતા પહેલાં તમારા જિલ્લા નોડલ કૃષિ કચેરી પાસેથી બાકાત નિયમની સત્તાવાર ખાતરી કરાવી લો."
+      },
+      "referralId": "ref_district_agri"
+    },
+    {
+      "id": "pw_direct_new_enrolment",
+      "priority": 70,
+      "isEscalationPathway": false,
+      "name": {
+        "EN": "Direct Landowner Scheme Enrolment Pathway",
+        "HI": "प्रत्यक्ष भू-स्वामी योजना नामांकन मार्ग",
+        "MR": "थेट जमीन मालक योजना नोंदणी मार्ग",
+        "GU": "સીધો જમીન માલિક યોજના નોંધણી માર્ગ"
+      },
+      "description": {
+        "EN": "Standard citizen pathway when you hold updated agricultural land records in your name, no exclusion clause applies, and you are preparing a new enrolment file.",
+        "HI": "जब आपके नाम पर अद्यतन कृषि भूमि रिकॉर्ड है और कोई अपवर्जन शर्त लागू नहीं है, तो यह मानक नया नामांकन मार्ग है।",
+        "MR": "जेव्हा तुमच्या नावावर अद्ययावत शेती जमीन नोंद आहे आणि कोणतीही अपवर्जन अट लागू नाही, तेव्हा हा मानक नवीन नोंदणी मार्ग आहे.",
+        "GU": "જ્યારે તમારા નામે અપડેટ ખેતીલાયક જમીન રેકોર્ડ છે અને કોઈ બાકાત શરત લાગુ પડતી નથી, ત્યારે આ પ્રમાણભૂત નવો નોંધણી માર્ગ છે."
+      },
+      "applicabilityRules": [
+        { "factId": "claim_type", "op": "eq", "value": "new_enrolment" },
+        { "factId": "farmer_role", "op": "eq", "value": "landowner_farmer" },
+        { "factId": "land_record_status", "op": "eq", "value": "updated_own_name" },
+        { "factId": "exclusion_applies", "op": "eq", "value": false }
+      ],
+      "recommendedNextAction": {
+        "EN": "Take this Case File checklist and original copies of your RoR (7/12 / Khatauni), Aadhaar card, and DBT passbook to your nearest CSC or Village Agriculture Officer to confirm eligibility and submit.",
+        "HI": "इस केस फाइल चेकलिस्ट के साथ मूल खतौनी/7/12, आधार कार्ड और DBT बैंक पासबुक लेकर नजदीकी CSC या ग्राम कृषि अधिकारी के पास जाएं और आधिकारिक पुष्टि के बाद आवेदन करें।",
+        "MR": "या केस फाइल यादीसह मूळ ७/१२ उतारा, आधार कार्ड आणि DBT बँक पासबुक घेऊन जवळच्या CSC केंद्रात किंवा ग्राम कृषी अधिकाऱ्यांकडे जाऊन अधिकृत खात्री करून अर्ज भरा.",
+        "GU": "આ કેસ ફાઇલ યાદી સાથે મૂળ ૭/૧૨ ઉતારો, આધાર કાર્ડ અને DBT બેંક પાસબુક લઈ નજીકના CSC કેન્દ્ર કે ગ્રામ કૃષિ અધિકારી પાસે જઈ સત્તાવાર ખાતરી બાદ અરજી કરો."
+      },
+      "referralId": "ref_csc_agriculture"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "req_land_ownership",
+      "linkedPathwayIds": ["pw_direct_new_enrolment", "pw_joint_or_missing_land_referral", "pw_tenant_state_advisory"],
+      "topicKeywords": ["land", "ror", "7/12", "khatauni", "owner", "tenant", "lease", "joint", "mutation", "जमीन", "खतौनी", "बटाई", "७/१२", "सातबारा", "જમીન", "૭/૧૨"],
+      "title": {
+        "EN": "Cultivable Land Ownership Criterion",
+        "HI": "कृषि योग्य भूमि स्वामित्व शर्त",
+        "MR": "शेतीयोग्य जमीन मालकी निकष",
+        "GU": "ખેતીલાયક જમીન માલિકી નિયમ"
+      },
+      "plainLanguage": {
+        "EN": "Under this sample guideline, only families with cultivable agricultural land recorded in the applicant's or spouse/minor household member's name appear to meet the enrolment rule; tenant cultivators and joint undivided shares must check with the local agriculture or revenue office.",
+        "HI": "इस नमूना नियम के अनुसार केवल वही किसान परिवार पात्र दिखते हैं जिनके नाम पर अद्यतन कृषि भूमि दर्ज है। बटाईदार और संयुक्त अविभाजित खातों के लिए स्थानीय कृषि या राजस्व कार्यालय से पुष्टि आवश्यक है।",
+        "MR": "या नमुना नियमानुसार केवळ ज्यांच्या नावावर अद्ययावत शेतीची जमीन नोंदलेली आहे असे शेतकरी कुटुंब पात्र ठरू शकते. कुळ व संयुक्त अविभाजित खात्यांसाठी स्थानिक कृषी किंवा महसूल कार्यालयाची खात्री आवश्यक आहे.",
+        "GU": "આ નમૂના નિયમ મુજબ માત્ર જેમના નામે અપડેટ ખેતીની જમીન નોંધાયેલી હોય તેવા ખેડૂત કુટુંબ જ આ પાથમાં આવે છે. ભાગિયા અને સંયુક્ત ખાતા માટે સ્થાનिक કૃષિ કે મહેસૂલ કચેરીની ખાતરી જરૂરી છે."
+      },
+      "sourceDocument": "SAMPLE Scheme Operational Guidelines (Demo Pack v1 — NOT OFFICIAL)",
+      "section": "Section 2.1 — Landholding Basis & Joint Records",
+      "exactPassage": "Cultivable landholding in the name of the farmer family (husband, wife and minor children) as per local State land records (RoR / Khatauni / 7-12 extract) forms the baseline criterion. Undivided joint holdings and tenant-only arrangements require verification by District Revenue/Agriculture authorities."
+    },
+    {
+      "id": "req_exclusions",
+      "linkedPathwayIds": ["pw_direct_new_enrolment", "pw_exclusion_confirmation"],
+      "topicKeywords": ["tax", "income tax", "government employee", "pension", "institutional", "exclusion", "आयकर", "सरकारी", "अपवर्जन", "આવકવેરો"],
+      "title": {
+        "EN": "Exclusion Categories (Taxpayer, Officials, Institutions)",
+        "HI": "अपवर्जन श्रेणियाँ (आयकर दाता, अधिकारी, संस्था)",
+        "MR": "अपवर्जन प्रवर्ग (आयकरदाते, अधिकारी, संस्था)",
+        "GU": "બાકાત શ્રેણીઓ (આવકવેરા ભરનાર, અધિકારી, સંસ્થા)"
+      },
+      "plainLanguage": {
+        "EN": "Institutional landholders, serving or retired higher government officers, and households with an income-tax payer in the previous assessment year fall outside this sample support track.",
+        "HI": "संस्थागत भूमिधारक, सेवारत/सेवानिवृत्त उच्च सरकारी अधिकारी और पिछले वर्ष आयकर भरने वाले परिवार इस नमूना सहायता के दायरे से बाहर माने जाते हैं।",
+        "MR": "संस्थात्मक जमीनधारक, कार्यरत/सेवानिवृत्त उच्च शासकीय अधिकारी आणि आयकर भरणारी कुटुंबे या नमुना योजनेच्या कक्षेबाहेर मानली जातात.",
+        "GU": "સંસ્થાકીય જમીનધારકો, ફરજ પરના કે નિવૃત્ત ઉચ્ચ સરકારી અધિકારીઓ અને આવકવેરો ભરતા પરિવારો આ નમૂના સહાયના દાયરાની બહાર ગણાય છે."
+      },
+      "sourceDocument": "SAMPLE Scheme Operational Guidelines (Demo Pack v1 — NOT OFFICIAL)",
+      "section": "Section 3.2 — Indicative Exclusion Clauses",
+      "exactPassage": "All institutional landholders, households with serving/retired regular Class I-III government employees (excluding MTS/Class IV), and persons who paid Income Tax in the last assessment year are excluded under sample eligibility checks."
+    },
+    {
+      "id": "req_aadhaar_dbt",
+      "linkedPathwayIds": ["pw_direct_new_enrolment", "pw_ekyc_bank_correction"],
+      "topicKeywords": ["aadhaar", "ekyc", "e-kyc", "kyc", "bank", "dbt", "npci", "passbook", "आधार", "बैंक", "केवाईसी", "आधार", "बँक", "આધાર", "બેંક"],
+      "title": {
+        "EN": "Mandatory Aadhaar e-KYC & DBT Bank Seeding",
+        "HI": "अनिवार्य आधार e-KYC और DBT बैंक सीडिंग",
+        "MR": "अनिवार्य आधार e-KYC व DBT बँक जोडणी",
+        "GU": "ફરજિયાત આધાર e-KYC અને DBT બેંક સીડિંગ"
+      },
+      "plainLanguage": {
+        "EN": "All sample direct-benefit entries require verified Aadhaar e-KYC and a bank account mapped via NPCI for Aadhaar-based Direct Benefit Transfer (DBT).",
+        "HI": "प्रत्यक्ष लाभ अंतरण (DBT) के लिए सत्यापित आधार e-KYC और NPCI से जुड़ा सक्रिय बैंक खाता अनिवार्य है।",
+        "MR": "थेट लाभ हस्तांतरणासाठी (DBT) सत्यापित आधार e-KYC आणि NPCI शी जोडलेले सक्रिय बँक खाते अनिवार्य आहे.",
+        "GU": "સીધા લાભ હસ્તાંતરણ (DBT) માટે ચકાસાયેલ આધાર e-KYC અને NPCI સાથે જોડાયેલું સક્રિય બેંક ખાતું ફરજિયાત છે."
+      },
+      "sourceDocument": "SAMPLE Scheme Operational Guidelines (Demo Pack v1 — NOT OFFICIAL)",
+      "section": "Section 4.1 — Aadhaar Authentication & Payment Mode",
+      "exactPassage": "Aadhaar authentication through biometric/OTP e-KYC and Aadhaar-seeded bank account mapping (NPCI DBT) are mandatory prerequisites prior to release or update of benefit instalments."
+    },
+    {
+      "id": "req_csc_verification",
+      "linkedPathwayIds": ["pw_direct_new_enrolment", "pw_ekyc_bank_correction", "pw_joint_or_missing_land_referral"],
+      "topicKeywords": ["csc", "submit", "verify", "office", "apply", "portal", "where", "documents", "कहाँ", "दस्तावेज़", "जमा", "कुठे", "કાગળો", "ક્યાં"],
+      "title": {
+        "EN": "Verification Authority & Submission Channels",
+        "HI": "सत्यापन अधिकारी और आवेदन केंद्र",
+        "MR": "पडताळणी अधिकारी व अर्ज सादरीकरण केंद्र",
+        "GU": "ચકાસણી અધિકારી અને અરજી કેન્દ્રો"
+      },
+      "plainLanguage": {
+        "EN": "Enrolment requests and record updates are verified only by the State Revenue/Agriculture Officer through an authorised CSC or official portal — this AI navigator only helps you prepare.",
+        "HI": "नामांकन और सुधार की आधिकारिक जांच केवल राज्य राजस्व/कृषि अधिकारी द्वारा अधिकृत CSC या पोर्टल पर की जाती है — यह असिस्टंट केवल तैयारी में मदद करता है।",
+        "MR": "नोंदणी आणि दुरुस्तीची अधिकृत तपासणी केवळ राज्य महसूल/कृषी अधिकाऱ्यांमार्फत अधिकृत CSC किंवा पोर्टलवर केली जाते.",
+        "GU": "નોંધણી અને સુધારાની સત્તાવાર ચકાસણી માત્ર રાજ્ય મહેસૂલ/કૃષિ અધિકારી દ્વારા અધિકૃત CSC કે પોર્ટલ પર જ થાય છે."
+      },
+      "sourceDocument": "SAMPLE Scheme Operational Guidelines (Demo Pack v1 — NOT OFFICIAL)",
+      "section": "Section 5.4 — State Verification & Citizen Facilitation",
+      "exactPassage": "Citizens may prepare documents via authorised Common Service Centres (CSCs) or Gram/Taluka Agriculture desks. Final verification and benefit approval remain exclusively with the designated State Nodal Officer and District Revenue Office."
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc_aadhaar",
+      "name": {
+        "EN": "Aadhaar Card (for e-KYC verification at CSC)",
+        "HI": "आधार कार्ड (CSC पर e-KYC सत्यापन के लिए)",
+        "MR": "आधार कार्ड (CSC वर e-KYC पडताळणीसाठी)",
+        "GU": "આધાર કાર્ડ (CSC પર e-KYC ચકાસણી માટે)"
+      },
+      "pathways": ["pw_direct_new_enrolment", "pw_ekyc_bank_correction", "pw_joint_or_missing_land_referral"],
+      "requiredWhen": [
+        { "factId": "farmer_role", "op": "neq", "value": "non_landowner" }
+      ],
+      "linkedRequirementId": "req_aadhaar_dbt"
+    },
+    {
+      "id": "doc_land_ror",
+      "name": {
+        "EN": "Updated Land Ownership Record (RoR / 7/12 / Khatauni Extract)",
+        "HI": "अद्यतन भूमि रिकॉर्ड (खतौनी / 7/12 / पट्टा नकल)",
+        "MR": "अद्ययावत जमीन मालकी नोंद (७/१२ उतारा / ८-अ)",
+        "GU": "અપડેટ જમીન માલિકી રેકોર્ડ (૭/૧૨ / ૮-અ ઉતારો)"
+      },
+      "pathways": ["pw_direct_new_enrolment", "pw_joint_or_missing_land_referral"],
+      "requiredWhen": [
+        { "factId": "claim_type", "op": "eq", "value": "new_enrolment" },
+        { "factId": "farmer_role", "op": "eq", "value": "landowner_farmer" }
+      ],
+      "conditionalWhen": [
+        {
+          "factId": "land_record_status",
+          "op": "in",
+          "value": ["joint_family_undivided", "missing_papers"]
+        }
+      ],
+      "conditionalNote": {
+        "EN": "Conditional: Must first obtain updated mutation / co-sharer consent or certified revenue copy from Tehsil Office.",
+        "HI": "शर्त सहित: पहले तहसील कार्यालय से नामांतरण नकल या सह-खातेदार विभाजन प्रमाण पत्र लेना होगा।",
+        "MR": "अटीसह: प्रथम तहसील कार्यालयातून अद्ययावत फेरफार किंवा हिस्सेदारी प्रमाणपत्र घेणे आवश्यक आहे.",
+        "GU": "શરતી: પહેલા તાલુકા મહેસૂલ કચેરીમાંથી અપડેટ ફેરફાર કે હિસ્સેદારી પ્રમાણપત્ર મેળવવું જરૂरी છે."
+      },
+      "linkedRequirementId": "req_land_ownership"
+    },
+    {
+      "id": "doc_bank_dbt_passbook",
+      "name": {
+        "EN": "Bank Account Passbook (Aadhaar-seeded for NPCI DBT)",
+        "HI": "बैंक खाता पासबुक (NPCI DBT आधार-लिंक्ड)",
+        "MR": "बँक खाते पासबुक (NPCI DBT आधार-जोडलेले)",
+        "GU": "બેંક ખાતાની પાસબુક (NPCI DBT આધાર-લિંક્ડ)"
+      },
+      "pathways": ["pw_direct_new_enrolment", "pw_ekyc_bank_correction"],
+      "requiredWhen": [
+        { "factId": "farmer_role", "op": "neq", "value": "non_landowner" }
+      ],
+      "conditionalWhen": [
+        { "factId": "holds_aadhaar_bank_seed", "op": "eq", "value": false }
+      ],
+      "conditionalNote": {
+        "EN": "Action needed: Visit your bank branch to complete NPCI Aadhaar DBT seeding.",
+        "HI": "कार्रवाई आवश्यक: अपनी बैंक शाखा जाकर आधार-DBT (NPCI) सीडिंग फॉर्म जमा करें।",
+        "MR": "कार्यवाही आवश्यक: बँक शाखेत जाऊन आधार-DBT (NPCI) जोडणी पूर्ण करा.",
+        "GU": "કાર્યવાહી જરૂરી: તમારી બેંક શાખામાં જઈને આધાર-DBT (NPCI) સીડિંગ પૂર્ણ કરો."
+      },
+      "linkedRequirementId": "req_aadhaar_dbt"
+    },
+    {
+      "id": "doc_mobile_ekyc",
+      "name": {
+        "EN": "Aadhaar-Linked Mobile Number (or CSC Biometric Thumbprint)",
+        "HI": "आधार-लिंक्ड मोबाइल नंबर (या CSC बायोमेट्रिक अंगूठा सत्यापन)",
+        "MR": "आधार-जोडलेला मोबाईल नंबर (किंवा CSC बायोमेट्रिक पडताळणी)",
+        "GU": "આધાર-લિંક્ડ મોબાઇલ નંબર (અથવા CSC બાયોમેટ્રિક ચકાસણી)"
+      },
+      "pathways": ["pw_direct_new_enrolment", "pw_ekyc_bank_correction"],
+      "requiredWhen": [
+        { "factId": "farmer_role", "op": "neq", "value": "non_landowner" }
+      ],
+      "linkedRequirementId": "req_aadhaar_dbt"
+    }
+  ],
+  "escalationRules": [
+    {
+      "id": "esc_official_decision",
+      "triggerType": "official_decision",
+      "keywords": [
+        "approve my", "guarantee", "confirm i am eligible", "am i definitely eligible", "sanction", "release payment", "grant me", "मंजूरी", "पक्का पात्र", "પાત્ર છું કે નહીં નક્की"
+      ],
+      "reason": {
+        "EN": "Citizen asked for an official eligibility approval or benefit sanction.",
+        "HI": "उपयोगकर्ता ने आधिकारिक पात्रता मंजूरी या भुगतान स्वीकृति मांगी।",
+        "MR": "वापरकर्त्याने अधिकृत पात्रता मंजुरी किंवा निधी वितरणाची मागणी केली.",
+        "GU": "વપરાશકર્તાએ સત્તાવાર પાત્રતા મંજૂરી કે ચુકવણીની માંગ કરી."
+      },
+      "userMessage": {
+        "EN": "I cannot make an official eligibility decision or approve benefits. Based on this sample pack, I can prepare your readiness checklist, and the designated Agriculture/Revenue Officer decides official eligibility.",
+        "HI": "मैं कोई आधिकारिक पात्रता निर्णय या लाभ स्वीकृति नहीं दे सकता। मैं केवल नमूना नियमों के अनुसार आपकी तैयारी चेकलिस्ट बना सकता हूँ; आधिकारिक निर्णय संबंधित कृषि या राजस्व अधिकारी ही करते हैं।",
+        "MR": "मी कोणताही अधिकृत पात्रता निर्णय किंवा लाभ मंजूर करू शकत नाही. मी फक्त नमुना नियमांनुसार यादी तयार करू शकतो; अंतिम निर्णय अधिकृत कृषी किंवा महसूल अधिकारी घेतात.",
+        "GU": "હું સત્તાવાર પાત્રતા નિર્ણય કે લાભ મંજૂર કરી શકતો નથી. હું માત્ર નમૂના નિયમો મુજબ તમારી તૈયારી યાદી બનાવી શકું છું; સત્તાવાર નિર્ણય કૃષિ કે મહેસૂલ અધિકારી જ કરે છે."
+      },
+      "referralId": "ref_district_agri"
+    },
+    {
+      "id": "esc_legal_dispute",
+      "triggerType": "legal_dispute",
+      "keywords": [
+        "court", "case", "lawyer", "legal advice", "dispute", "brother took land", "encroach", "fight", "litigation", "अदालत", "मुकदमा", "कब्जा", "वकील", "न्यायालय", "कायदेशीर", "કોર્ટ", "કેસ", "વિવાદ"
+      ],
+      "reason": {
+        "EN": "Request involves a property dispute or legal advice outside assistant authority.",
+        "HI": "अनुरोध भूमि विवाद या कानूनी सलाह से जुड़ा है जो इस नेविगेटर के अधिकार से बाहर है।",
+        "MR": "विनंती जमीन वाद किंवा कायदेशीर सल्ल्याशी संबंधित आहे, जी सहाय्यकाच्या अधिकारक्षेत्राबाहेर आहे.",
+        "GU": "વિનંતી જમીન વિવાદ કે કાયદેસર સલાહ સંબંધિત છે જે સહાયકના અધિકારક્ષેત્રની બહાર છે."
+      },
+      "userMessage": {
+        "EN": "I cannot provide legal advice or resolve land ownership disputes. Please consult your Tehsil / Taluka Revenue Office or District Legal Services Authority for help with disputed records.",
+        "HI": "मैं कानूनी सलाह नहीं दे सकता और न ही जमीन के विवाद सुलझा सकता हूँ। कृपया विवादित रिकॉर्ड के लिए अपने तहसील राजस्व कार्यालय या जिला विधिक सेवा प्राधिकरण से संपर्क करें।",
+        "MR": "मी कायदेशीर सल्ला देऊ शकत नाही किंवा जमिनीचे वाद सोडवू शकत नाही. वादग्रस्त नोंदीसाठी कृपया तहसील महसूल कार्यालय किंवा जिल्हा विधी सेवा प्राधिकरणाशी संपर्क साधा.",
+        "GU": "હું કાયદેસર સલાહ આપી શકતો નથી કે જમીન વિવાદ ઉકેલી શકતો નથી. વિવાદિત રેકોર્ડ માટે કૃપા કરીને તાલુકા મહેસૂલ કચેરી કે જિલ્લા કાનૂની સેવા સત્તામંડળનો સંપર્ક કરો."
+      },
+      "referralId": "ref_tehsil_revenue"
+    },
+    {
+      "id": "esc_submission_request",
+      "triggerType": "submission_request",
+      "keywords": [
+        "submit form", "submit my application", "apply for me", "enter aadhaar number", "my otp is", "upload directly", "government portal login", "जमा कर दो", "अर्ज भर", "સબમિટ કરો"
+      ],
+      "reason": {
+        "EN": "Citizen asked assistant to submit a live government application or process sensitive personal IDs.",
+        "HI": "उपयोगकर्ता ने लाइव सरकारी आवेदन जमा करने या संवेदनशील ID नंबर प्रोसेस करने को कहा।",
+        "MR": "वापरकर्त्याने थेट सरकारी अर्ज भरण्याची किंवा वैयक्तिक क्रमांक प्रक्रिया करण्याची विनंती केली.",
+        "GU": "વપરાશકર્તાએ જીવંત સરકારી અરજી સબમિટ કરવા કે વ્યક્તિગત નંબર લેવાની વિનંती કરી."
+      },
+      "userMessage": {
+        "EN": "I cannot submit live government applications or collect sensitive ID numbers or OTPs. I will generate a watermarked Mock Summary & Checklist here so you can submit through an authorised CSC or official officer.",
+        "HI": "मैं लाइव सरकारी आवेदन जमा नहीं कर सकता और न ही आधार नंबर या OTP लेता हूँ। मैं आपके लिए 'MOCK - NOT SUBMITTED' सारांश तैयार कर दूँगा जिसे आप CSC या आधिकारिक केंद्र पर उपयोग कर सकते हैं।",
+        "MR": "मी थेट सरकारी अर्ज सादर करू शकत नाही आणि आधार क्रमांक किंवा OTP घेत नाही. मी फक्त 'MOCK - NOT SUBMITTED' सारांश तयार करून देतो जो तुम्ही CSC केंद्रावर वापरू शकता.",
+        "GU": "હું જીવંત સરકારી અરજી સબમિટ કરી શકતો નથી અને આધાર નંબર કે OTP સ્વીકારતો નથી. હું ફક્ત 'MOCK - NOT SUBMITTED' સારાંશ તૈયાર કરી આપું છું જે તમે CSC કેન્દ્ર પર વાપરી શકો."
+      },
+      "referralId": "ref_csc_agriculture"
+    },
+    {
+      "id": "esc_outside_journey",
+      "triggerType": "outside_journey",
+      "keywords": [
+        "passport", "ration card", "driving license", "visa", "train ticket", "movie", "cricket", "bitcoin", "stock price", "buy tractor", "buy fertilizer", "pesticide dose", "chemical spray", "weather tomorrow", "पासपोर्ट", "राशन कार्ड", "ड्राइविंग लाइसेंस", "હવામાન", "પાસપોર્ટ", "रेशन कार्ड"
+      ],
+      "reason": {
+        "EN": "Topic is outside the approved Farmer Enrolment citizen service pack.",
+        "HI": "यह विषय अनुमोदित किसान नामांकन सेवा पैक के दायरे से बाहर है।",
+        "MR": "हा विषय मंजूर शेतकरी नोंदणी सेवा माहिती संचाच्या बाहेरचा आहे.",
+        "GU": "આ વિષય મંજૂર ખેડૂત નોંધણી સેવા પેકની બહારનો છે."
+      },
+      "userMessage": {
+        "EN": "This is not covered in the approved information. I can only assist with the Farmer Income & Crop Support Scheme Enrolment journey in this navigator.",
+        "HI": "यह अनुमोदित जानकारी में शामिल नहीं है। मैं केवल इस किसान सहायता योजना नामांकन यात्रा से जुड़े प्रश्नों में मदद कर सकता हूँ।",
+        "MR": "हे मंजूर माहिती संचामध्ये समाविष्ट नाही. मी फक्त या शेतकरी सहाय्य योजना नोंदणी प्रवासाबाबत मदत करू शकतो.",
+        "GU": "આ મંજૂર માહિતીમાં આવરી લેવામાં આવ્યું નથી. હું માત્ર આ ખેડૂત સહાય યોજના નોંધણી મુસાફરીમાં જ મદદ કરી શકું છું."
+      },
+      "referralId": "ref_district_agri"
+    }
+  ],
+  "referralContacts": [
+    {
+      "id": "ref_csc_agriculture",
+      "officeName": {
+        "EN": "Nearest Common Service Centre (CSC) / Gram Agriculture Desk (SAMPLE)",
+        "HI": "नजदीकी कॉमन सर्विस सेंटर (CSC) / ग्राम कृषि डेस्क (नमूना)",
+        "MR": "जवळचे कॉमन सर्व्हिस सेंटर (CSC) / ग्राम कृषी कक्ष (नमुना)",
+        "GU": "નજીકનું કોમન સર્વિસ સેન્ટર (CSC) / ગ્રામ કૃષિ ડેસ્ક (નમૂનો)"
+      },
+      "role": {
+        "EN": "Authorised Assisted Enrolment & Biometric e-KYC Desk",
+        "HI": "अधिकृत नामांकन और बायोमेट्रिक e-KYC केंद्र",
+        "MR": "अधिकृत नोंदणी आणि बायोमेट्रिक e-KYC केंद्र",
+        "GU": "અધિકૃત નોંધણી અને બાયોમેટ્રિક e-KYC કેન્દ્ર"
+      },
+      "phone": "1800-000-0155 (SAMPLE)",
+      "hours": "Mon–Sat, 9:30 AM – 5:30 PM",
+      "channel": "In-person at Panchayat / Block CSC",
+      "note": {
+        "EN": "Placeholder helpline & office contact — replace with official organiser contact before deployment.",
+        "HI": "नमूना संपर्क विवरण — तैनाती से पहले आधिकारिक संपर्क से बदलें।",
+        "MR": "नमुना संपर्क तपशील — प्रत्यक्ष वापरापूर्वी अधिकृत संपर्कासह बदला.",
+        "GU": "નમૂના સંપર્ક વિગત — ઉપયોગ પહેલાં સત્તાવાર સંપર્કથી બદલો."
+      }
+    },
+    {
+      "id": "ref_tehsil_revenue",
+      "officeName": {
+        "EN": "Tehsil / Taluka Revenue & Land Records Office (SAMPLE)",
+        "HI": "तहसील / तालुका राजस्व एवं भू-अभिलेख कार्यालय (नमूना)",
+        "MR": "तहसील / तालुका महसूल व भूमी अभिलेख कार्यालय (नमुना)",
+        "GU": "તાલુકા મહેસૂલ અને જમીન રેકોર્ડ કચેરી (નમૂનો)"
+      },
+      "role": {
+        "EN": "RoR Mutation, Co-Sharer Demarcation & Dispute Resolution Authority",
+        "HI": "खतौनी नामांतरण, हिस्सेदारी और राजस्व अभिलेख सुधार अधिकारी",
+        "MR": "७/१२ फेरफार, हिस्सेदारी व जमीन नोंद सुधारणा अधिकारी",
+        "GU": "૭/૧૨ ફેરફાર, હિસ્સેદારી અને જમીન રેકોર્ડ સુધારણા અધિકારી"
+      },
+      "phone": "1800-000-0196 (SAMPLE)",
+      "hours": "Mon–Fri, 10:00 AM – 5:00 PM",
+      "channel": "Taluka Revenue / Mamlatdar / Tehsildar Office",
+      "note": {
+        "EN": "Placeholder revenue office referral — replace from official information pack.",
+        "HI": "नमूना राजस्व संपर्क — आधिकारिक पैक से बदलें।",
+        "MR": "नमुना महसूल संपर्क — अधिकृत पॅकमधून बदला.",
+        "GU": "નમૂના મહેસૂલ સંપર્ક — સત્તાવાર પેકમાંથી બદલો."
+      }
+    },
+    {
+      "id": "ref_district_agri",
+      "officeName": {
+        "EN": "District Nodal Agriculture Office / KVK Helpdesk (SAMPLE)",
+        "HI": "जिला नोडल कृषि कार्यालय / केवीके हेल्पडेस्क (नमूना)",
+        "MR": "जिल्हा नोडल कृषी कार्यालय / केव्हीके मदत कक्ष (नमुना)",
+        "GU": "જિલ્લા નોડલ કૃષિ કચેરી / KVK હેલ્પડેસ્ક (નમૂનો)"
+      },
+      "role": {
+        "EN": "Official Eligibility Confirmation & Alternative State Schemes Referral",
+        "HI": "आधिकारिक पात्रता पुष्टि और वैकल्पिक राज्य योजना मार्गदर्शन",
+        "MR": "अधिकृत पात्रता खात्री व पर्यायी राज्य योजना मार्गदर्शन",
+        "GU": "સત્તાવાર પાત્રતા ખાતરી અને વૈકલ્પિક રાજ્ય યોજના માર્ગદર્શન"
+      },
+      "phone": "1800-000-1801 (SAMPLE)",
+      "hours": "Mon–Fri, 10:00 AM – 5:00 PM",
+      "channel": "District Agriculture Officer Desk",
+      "note": {
+        "EN": "Placeholder nodal office contact — update with organiser-approved details.",
+        "HI": "नमूना नोडल संपर्क — आयोजक द्वारा अनुमोदित विवरण से बदलें।",
+        "MR": "नमुना नोडल संपर्क — आयोजकांनी दिलेल्या तपशिलाने बदला.",
+        "GU": "નમૂના નોડલ સંપર્ક — આયોજક દ્વારા મંજૂર વિગતોથી બદલો."
+      }
+    }
+  ]
+}
