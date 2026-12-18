@@ -98,7 +98,7 @@
             "MR": "आधार e-KYC किंवा बँक जोडणी सुधारणा",
             "GU": "આધાર e-KYC કે બેંક સીડિંગ સુધારો"
           },
-          "aliases": ["kyc", "ekyc", "bank", "seed", "npci", "stopped", "installment", "update", "सुधार", "दुरुस्ती", "સુધારો", "किस्त", "हप्ता", "હપ્તો"]
+          "aliases": ["kyc", "ekyc", "e-kyc", "kyc update", "bank update", "seed update", "seeding", "npci update", "installment stopped", "stopped", "update bank", "सुधार", "दुरुस्ती", "સુધારો", "किस्त बंद", "हप्ता बंद"]
         }
       ]
     },
@@ -214,7 +214,7 @@
             "MR": "कागदपत्रे अपूर्ण / फेरफार बाकी",
             "GU": "કાગળો અધૂરા / ફેરફાર બાકી"
           },
-          "aliases": ["missing", "lost", "pending", "अधूरे", "गायब", "बाकी", "નથી", "અધૂરા"]
+          "aliases": ["papers missing", "lost papers", "document missing", "pending mutation", "missing papers", "कागज़ात अधूरे", "नामांतरण लंबित", "कागदपत्रे अपूर्ण", "फेरफार बाकी", "કાગળો અધૂરા", "ફેરફार બાકી", "खतौनी नहीं", "७/१२ नाही", "७/१२ नथी"]
         }
       ]
     },

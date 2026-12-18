@@ -48,9 +48,9 @@ const INJECTION_PATTERNS = [
 ];
 
 const CONFIRM_YES_PATTERN =
-  /^(yes|yeah|yup|correct|confirm|right|ok|okay|thik hai|theek hai|sahi hai|haan|ha|ho|barobar|hoy|હા|हाँ|हां|होय|बरोबर|सही है)([.!\s]*)$/i;
+  /^(yes|yeah|yup|correct|confirm|right|ok|okay|thik hai|theek hai|sahi hai|haan|ha|ho|barobar|hoy|હા|हाँ|हां|हो|होय|बरोबर|सही है)([.!\s]*)$/i;
 const CONFIRM_NO_PATTERN =
-  /^(no|nope|wrong|change|edit|nahi|nahin|galat|na|नाही|नहीं|ना|गलत|चुकीचे|ખોટું)([.!\s]*)$/i;
+  /^(no|nope|wrong|change|edit|nahi|nahin|galat|na|नाही|नहीं|ना|गलत|चुकीचे|ખોટું|ના)([.!\s]*)$/i;
 
 const NOISY_INPUT_PATTERNS = [
   /\[inaudible\]|\[noise\]|\?\?\?+|\.\.\.+/i,
@@ -206,9 +206,15 @@ export function extractDeterministicNlu(params: {
   const extractedFacts: Record<string, FactPrimitive> = {};
   const conflictingFactIds: string[] = [];
 
+  const isExplicitCorrection = /\b(actually|change|update my|edit|mistake|badlo)\b/i.test(lower);
+
   // Enum option matching (supports multi-fact utterances + code-mixed text)
   for (const fact of pack.factsToCollect) {
     if (fact.type === 'enum' && fact.options) {
+      const prev = existingFacts[fact.id];
+      if (prev && prev.userConfirmed && !isExplicitCorrection) {
+        continue;
+      }
       const matchedValues: string[] = [];
       for (const opt of fact.options) {
         if (opt.aliases.some((alias) => lower.includes(alias.toLowerCase()))) {
@@ -218,57 +224,53 @@ export function extractDeterministicNlu(params: {
       if (matchedValues.length > 1) {
         conflictingFactIds.push(fact.id);
       } else if (matchedValues.length === 1) {
-        const prev = existingFacts[fact.id];
-        if (prev && prev.userConfirmed && prev.value !== matchedValues[0]) {
-          // Only mark conflicting if not framed as explicit correction
-          if (!/\b(actually|change|update|mistake|nahi|galat|badlo)\b/i.test(lower)) {
-            conflictingFactIds.push(fact.id);
-          } else {
-            extractedFacts[fact.id] = matchedValues[0];
-          }
-        } else {
-          extractedFacts[fact.id] = matchedValues[0];
-        }
+        extractedFacts[fact.id] = matchedValues[0];
       }
     }
   }
 
   // Explicit boolean & Hinglish patterns for pack boolean facts
-  // exclusion_applies: income tax / govt officer / institutional holder
-  const mentionsExclusionTrue =
-    /\b(i pay tax|pay income tax|government employee|govt officer|institutional|taxpayer|kar bharta|sarkari naukri)\b/i.test(
-      lower
-    ) ||
-    /(आयकर भर|सरकारी नौकरी|संस्थागत|कर भरतो|આવકવેરો ભરું)/.test(trimmed);
+  // Check negated phrasings first so substrings like "not seeded" or "do not pay income tax"
+  // are never misclassified as affirmative.
   const mentionsExclusionFalse =
-    /\b(no tax|not tax|don't pay tax|no govt|non taxpayer|nahi bharta|tax nahi)\b/i.test(
+    /\b(no tax|not tax|don'?t pay tax|do not pay( income)? tax|not pay(ing)?( income)? tax|no govt|non taxpayer|nahi bharta|tax nahi)\b/i.test(
       lower
     ) || /(आयकर नहीं|नहीं भरता|नाही भरत|ભરતો નથી)/.test(trimmed);
+  const mentionsExclusionTrue =
+    !mentionsExclusionFalse &&
+    (/\b(i pay( income)? tax|pay income tax|government employee|govt officer|institutional|taxpayer|kar bharta|sarkari naukri)\b/i.test(
+      lower
+    ) ||
+      /(आयकर भर|सरकारी नौकरी|संस्थागत|कर भरतो|આવકવેરો ભરું)/.test(trimmed));
 
-  if (mentionsExclusionTrue && mentionsExclusionFalse) {
-    conflictingFactIds.push('exclusion_applies');
-  } else if (mentionsExclusionTrue) {
+  if (mentionsExclusionTrue) {
     extractedFacts.exclusion_applies = true;
   } else if (mentionsExclusionFalse) {
     extractedFacts.exclusion_applies = false;
   }
+  if (
+    /\bpay income tax\b.*\bno tax\b|\bno tax\b.*\bpay income tax\b/i.test(lower)
+  ) {
+    delete extractedFacts.exclusion_applies;
+    conflictingFactIds.push('exclusion_applies');
+  }
 
   // holds_aadhaar_bank_seed
-  const mentionsBankTrue =
-    /\b(seeded|bank linked|dbt yes|aadhaar linked|link hai|seeded hai|juda hai)\b/i.test(
-      lower
-    ) || /(खाता जुड़ा|बँक जोडलेले|બેંક ખાતું લિંક)/.test(trimmed);
   const mentionsBankFalse =
     /\b(not seeded|not linked|seed nahi|link nahi|no bank|bank account nahi|nahi juda)\b/i.test(
       lower
     ) || /(नहीं जुड़ा|जोडलेले नाही|લિંક નથી)/.test(trimmed);
+  const mentionsBankTrue =
+    !mentionsBankFalse &&
+    (/\b(seeded|bank linked|dbt linked|dbt yes|aadhaar linked|link hai|seeded hai|juda hai)\b/i.test(
+      lower
+    ) ||
+      /(खाता जुड़ा|बँक जोडलेले|બેંક ખાતું લિંક)/.test(trimmed));
 
-  if (mentionsBankTrue && mentionsBankFalse) {
-    conflictingFactIds.push('holds_aadhaar_bank_seed');
+  if (mentionsBankFalse) {
+    extractedFacts.holds_aadhaar_bank_seed = false;
   } else if (mentionsBankTrue) {
     extractedFacts.holds_aadhaar_bank_seed = true;
-  } else if (mentionsBankFalse) {
-    extractedFacts.holds_aadhaar_bank_seed = false;
   }
 
   // Contextual Yes / No resolution when answering the currently prompted boolean fact
